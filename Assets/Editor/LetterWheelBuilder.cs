@@ -117,9 +117,14 @@ public static class LetterWheelBuilder
         vlg.childForceExpandWidth = true;
         vlg.childForceExpandHeight = false;
 
+        // FX layer: created last so flying letters draw on top of everything
+        var fxObj = CreateUIObject("FxLayer", bgObj.transform);
+        StretchFull(fxObj);
+
         var board = boardObj.AddComponent<WordBoard>();
         var boardSo = new SerializedObject(board);
         boardSo.FindProperty("boxPrefab").objectReferenceValue = boxPrefab;
+        boardSo.FindProperty("fxLayer").objectReferenceValue = fxObj.GetComponent<RectTransform>();
         boardSo.ApplyModifiedPropertiesWithoutUndo();
 
         // Level controller

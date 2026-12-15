@@ -45,8 +45,11 @@ public class LevelController : MonoBehaviour
         switch (targets.Submit(word, out int index))
         {
             case WordTargets.Result.Found:
-                board.Reveal(index, targets.Words[index]);
-                previewText.text = targets.AllFound ? "Level complete!" : "";
+                previewText.text = "";
+                board.Reveal(index, targets.Words[index], wheel.LastWordPositions, () =>
+                {
+                    if (targets.AllFound) previewText.text = "Level complete!";
+                });
                 break;
             case WordTargets.Result.AlreadyFound:
                 previewText.text = "Already found";

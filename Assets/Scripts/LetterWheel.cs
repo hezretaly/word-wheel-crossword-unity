@@ -45,6 +45,10 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
     private readonly List<Node> nodes = new List<Node>();
     private readonly WordChain chain = new WordChain();
     private readonly List<Vector2> linePoints = new List<Vector2>();
+    private readonly List<Vector3> lastWordPositions = new List<Vector3>();
+
+    /// <summary>World positions of the letters in the last submitted word, in spelling order.</summary>
+    public IReadOnlyList<Vector3> LastWordPositions => lastWordPositions;
 
     private RectTransform rectTransform;
     private Vector2 pointerLocal;
@@ -127,6 +131,8 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
         if (chain.IsEmpty) return;
 
         string word = BuildWord();
+        lastWordPositions.Clear();
+        foreach (int i in chain.Indices) lastWordPositions.Add(nodes[i].Rect.position);
         chain.Clear();
         RefreshVisuals();
         RefreshLine();

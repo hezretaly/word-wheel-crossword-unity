@@ -6,10 +6,10 @@ using UnityEngine;
 using UnityEngine.UI;
 
 /// <summary>
-/// Shows each target word as a row of letter boxes, empty until revealed.
-/// Revealed letters fly in from the wheel, then the row pops.
-/// Requirements: this object needs a VerticalLayoutGroup to stack the rows, and
-/// fxLayer should be a full-screen rect drawn on top of everything else.
+/// Shows the level's words as a crossword grid of letter boxes, empty until revealed.
+/// Revealed letters fly in from the wheel, then the word's boxes pop.
+/// Boxes are sized to fit this rect and centred in it.
+/// Requirements: fxLayer should be a full-screen rect drawn on top of everything else.
 /// </summary>
 public class WordBoard : MonoBehaviour
 {
@@ -18,8 +18,9 @@ public class WordBoard : MonoBehaviour
     [SerializeField] private RectTransform fxLayer;
 
     [Header("Layout (canvas units)")]
-    [SerializeField] private float boxSize = 90f;
-    [SerializeField] private float boxSpacing = 10f;
+    [SerializeField] private float maxBoxSize = 130f;
+    [SerializeField] private float boxSpacing = 8f;
+    [SerializeField] private float fontScale = 0.6f; // letter size relative to the box
 
     [Header("Colors")]
     [SerializeField] private Color emptyColor = Color.white;
@@ -30,7 +31,7 @@ public class WordBoard : MonoBehaviour
     [SerializeField] private float flightDuration = 0.35f;
     [SerializeField] private float letterDelay = 0.07f;
     [SerializeField] private AnimationCurve flightCurve = AnimationCurve.EaseInOut(0f, 0f, 1f, 1f);
-    [SerializeField] private float flightStartScale = 1.5f; // wheel letters are bigger than boxes
+    [SerializeField] private float flightStartScale = 1f; // relative to the box size
     [SerializeField] private float popDuration = 0.25f;
     [SerializeField] private float popScale = 1.15f;
 
@@ -41,92 +42,97 @@ public class WordBoard : MonoBehaviour
         public TMP_Text Label;
     }
 
-    private readonly List<Box[]> rows = new List<Box[]>();
-    private readonly List<RectTransform> rowRects = new List<RectTransform>();
+    private CrosswordLayout layout;
+    private Box[] boxes = new Box[0];
+    private float boxSize;
 
     // ---------- Public API ----------
 
-    public void Build(IReadOnlyList<string> words)
+    public void Build(CrosswordLayout newLayout)
     {
         StopAllCoroutines();
         foreach (Transform child in transform) Destroy(child.gameObject);
-        rows.Clear();
-        rowRects.Clear();
+        layout = newLayout;
+        boxes = new Box[layout.Cells.Count];
+        if (boxes.Length == 0) return;
 
-        foreach (string word in words)
+        // Make sure this rect's size is up to date before measuring it.
+        Canvas.ForceUpdateCanvases();
+        Rect area = ((RectTransform)transform).rect;
+
+        // Distance between box centres: as big as fits both ways, capped at maxBoxSize.
+        float step = Mathf.Min(
+            maxBoxSize + boxSpacing,
+            (area.width + boxSpacing) / layout.Cols,
+            (area.height + boxSpacing) / layout.Rows);
+        boxSize = step - boxSpacing;
+
+        // Top-left box centre, so the whole grid is centred on this rect.
+        Vector2 origin = new Vector2(-(layout.Cols - 1) * step * 0.5f, (layout.Rows - 1) * step * 0.5f);
+
+        for (int i = 0; i < boxes.Length; i++)
         {
-            var rowObj = new GameObject($"Row_{word}", typeof(RectTransform));
-            rowObj.transform.SetParent(transform, false);
-            rowObj.AddComponent<LayoutElement>().preferredHeight = boxSize;
+            CrosswordLayout.Cell cell = layout.Cells[i];
+            RectTransform rt = Instantiate(boxPrefab, transform);
+            rt.name = $"Box_{cell.Row}_{cell.Col}";
+            rt.anchorMin = new Vector2(0.5f, 0.5f);
+            rt.anchorMax = new Vector2(0.5f, 0.5f);
+            rt.sizeDelta = new Vector2(boxSize, boxSize);
+            rt.anchoredPosition = origin + new Vector2(cell.Col * step, -cell.Row * step);
 
-            var hlg = rowObj.AddComponent<HorizontalLayoutGroup>();
-            hlg.spacing = boxSpacing;
-            hlg.childAlignment = TextAnchor.MiddleCenter;
-            hlg.childControlWidth = true;
-            hlg.childControlHeight = true;
-            hlg.childForceExpandWidth = false;
-            hlg.childForceExpandHeight = false;
-
-            var boxes = new Box[word.Length];
-            for (int i = 0; i < word.Length; i++)
+            boxes[i] = new Box
             {
-                RectTransform rt = Instantiate(boxPrefab, rowObj.transform);
-                var le = rt.gameObject.AddComponent<LayoutElement>();
-                le.preferredWidth = boxSize;
-                le.preferredHeight = boxSize;
-
-                boxes[i] = new Box
-                {
-                    Rect = rt,
-                    Background = rt.GetComponent<Image>(),
-                    Label = rt.GetComponentInChildren<TMP_Text>()
-                };
-                boxes[i].Background.color = emptyColor;
-                boxes[i].Label.text = "";
-            }
-            rows.Add(boxes);
-            rowRects.Add((RectTransform)rowObj.transform);
+                Rect = rt,
+                Background = rt.GetComponent<Image>(),
+                Label = rt.GetComponentInChildren<TMP_Text>()
+            };
+            boxes[i].Background.color = emptyColor;
+            boxes[i].Label.fontSize = boxSize * fontScale;
+            boxes[i].Label.text = "";
         }
     }
 
     /// <summary>
-    /// Fills a row. With fromPositions (world space, one per letter) each letter flies
-    /// in from there first. onComplete runs after the row has popped.
+    /// Fills a word's boxes. With fromPositions (world space, one per letter) each letter
+    /// flies in from there first. onComplete runs after the boxes have popped.
     /// </summary>
-    public void Reveal(int rowIndex, string word, IReadOnlyList<Vector3> fromPositions = null, Action onComplete = null)
+    public void Reveal(int wordIndex, IReadOnlyList<Vector3> fromPositions = null, Action onComplete = null)
     {
         // Copy: the wheel reuses its list on the next swipe, possibly mid-animation.
         var from = fromPositions != null ? new List<Vector3>(fromPositions) : null;
-        StartCoroutine(RevealRoutine(rowIndex, word, from, onComplete));
+        StartCoroutine(RevealRoutine(wordIndex, from, onComplete));
     }
 
     // ---------- Animation ----------
 
-    private IEnumerator RevealRoutine(int rowIndex, string word, List<Vector3> from, Action onComplete)
+    private IEnumerator RevealRoutine(int wordIndex, List<Vector3> from, Action onComplete)
     {
-        Box[] boxes = rows[rowIndex];
+        IReadOnlyList<int> cellIndices = layout.CellsOf(wordIndex);
+        var wordBoxes = new List<Box>();
+        foreach (int c in cellIndices) wordBoxes.Add(boxes[c]);
 
-        if (from == null || from.Count != boxes.Length || fxLayer == null)
+        if (from == null || from.Count != wordBoxes.Count || fxLayer == null)
         {
-            for (int i = 0; i < boxes.Length; i++) Fill(boxes[i], word[i]);
+            for (int i = 0; i < wordBoxes.Count; i++) Fill(wordBoxes[i], LetterOf(cellIndices[i]));
         }
         else
         {
             int arrived = 0;
-            for (int i = 0; i < boxes.Length; i++)
+            for (int i = 0; i < wordBoxes.Count; i++)
             {
                 int index = i; // the lambda below must capture this letter's index, not the loop variable
-                StartCoroutine(FlyLetter(from[index], boxes[index], word[index], () =>
+                char letter = LetterOf(cellIndices[index]);
+                StartCoroutine(FlyLetter(from[index], wordBoxes[index], letter, () =>
                 {
-                    Fill(boxes[index], word[index]);
+                    Fill(wordBoxes[index], letter);
                     arrived++;
                 }));
                 yield return new WaitForSeconds(letterDelay);
             }
-            while (arrived < boxes.Length) yield return null;
+            while (arrived < wordBoxes.Count) yield return null;
         }
 
-        yield return Pop(rowRects[rowIndex]);
+        yield return Pop(wordBoxes);
         onComplete?.Invoke();
     }
 
@@ -139,6 +145,7 @@ public class WordBoard : MonoBehaviour
         flyer.GetComponent<Image>().color = filledColor;
         var label = flyer.GetComponentInChildren<TMP_Text>();
         label.color = filledTextColor;
+        label.fontSize = boxSize * fontScale;
         label.text = letter.ToString();
 
         for (float t = 0f; t < flightDuration; t += Time.deltaTime)
@@ -153,17 +160,19 @@ public class WordBoard : MonoBehaviour
         onArrived();
     }
 
-    private IEnumerator Pop(Transform target)
+    private IEnumerator Pop(List<Box> targets)
     {
         for (float t = 0f; t < popDuration; t += Time.deltaTime)
         {
             // Half a sine wave: 0 -> 1 -> 0, so the scale goes up and smoothly back.
             float k = Mathf.Sin(t / popDuration * Mathf.PI);
-            target.localScale = Vector3.one * Mathf.Lerp(1f, popScale, k);
+            foreach (Box b in targets) b.Rect.localScale = Vector3.one * Mathf.Lerp(1f, popScale, k);
             yield return null;
         }
-        target.localScale = Vector3.one;
+        foreach (Box b in targets) b.Rect.localScale = Vector3.one;
     }
+
+    private char LetterOf(int cellIndex) => layout.Cells[cellIndex].Letter;
 
     private void Fill(Box box, char letter)
     {

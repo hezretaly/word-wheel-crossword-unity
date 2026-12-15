@@ -1,9 +1,10 @@
+using System.Linq;
 using TMPro;
 using UnityEngine;
 
 /// <summary>
 /// Runs one level: feeds letters to the wheel, checks submitted words against
-/// the targets, and reveals found words on the board.
+/// the targets, and reveals found words on the crossword board.
 /// </summary>
 public class LevelController : MonoBehaviour
 {
@@ -14,7 +15,20 @@ public class LevelController : MonoBehaviour
 
     [Header("Level")]
     [SerializeField] private string letters = "STONE";
-    [SerializeField] private string[] words = { "ONE", "TEN", "NOTE", "TONE", "STONE" };
+
+    // Grid (row 0 is the top):
+    //   . S T O N E
+    //   . . O . O .
+    //   . . N E T .
+    //   O N E . E .
+    [SerializeField] private WordPlacement[] words =
+    {
+        new WordPlacement { word = "STONE", row = 0, col = 1, across = true },
+        new WordPlacement { word = "TONE", row = 0, col = 2, across = false },
+        new WordPlacement { word = "NOTE", row = 0, col = 4, across = false },
+        new WordPlacement { word = "NET", row = 2, col = 2, across = true },
+        new WordPlacement { word = "ONE", row = 3, col = 0, across = true },
+    };
 
     private WordTargets targets;
 
@@ -23,8 +37,8 @@ public class LevelController : MonoBehaviour
         wheel.WordChanged += OnWordChanged;
         wheel.WordSubmitted += OnWordSubmitted;
 
-        targets = new WordTargets(words);
-        board.Build(targets.Words);
+        targets = new WordTargets(words.Select(w => w.word));
+        board.Build(new CrosswordLayout(words));
         wheel.SetLetters(letters);
         previewText.text = "";
     }
@@ -46,7 +60,7 @@ public class LevelController : MonoBehaviour
         {
             case WordTargets.Result.Found:
                 previewText.text = "";
-                board.Reveal(index, targets.Words[index], wheel.LastWordPositions, () =>
+                board.Reveal(index, wheel.LastWordPositions, () =>
                 {
                     if (targets.AllFound) previewText.text = "Level complete!";
                 });

@@ -3,7 +3,7 @@ using System.Linq;
 
 /// <summary>
 /// Pure C# (no Unity types). The level's target words and which have been found.
-/// Words are stored upper-case, sorted shortest first, then alphabetically.
+/// Words are stored upper-case, in the order given, so indices match the level's placements.
 /// </summary>
 public class WordTargets
 {
@@ -18,13 +18,7 @@ public class WordTargets
 
     public WordTargets(IEnumerable<string> targets)
     {
-        words = targets
-            .Select(w => w.Trim().ToUpperInvariant())
-            .Where(w => w.Length > 0)
-            .Distinct()
-            .OrderBy(w => w.Length)
-            .ThenBy(w => w)
-            .ToList();
+        words = targets.Select(w => w.Trim().ToUpperInvariant()).ToList();
         found = new bool[words.Count];
     }
 

@@ -54,10 +54,10 @@ public static class LetterWheelBuilder
 
         // Preview text (word being spelled)
         var previewObj = CreateUIObject("Preview", bgObj.transform);
-        Place(previewObj, new Vector2(0.5f, 0.62f), new Vector2(900, 140));
+        Place(previewObj, new Vector2(0.5f, 0.47f), new Vector2(900, 120));
         var previewTxt = previewObj.AddComponent<TextMeshProUGUI>();
         previewTxt.text = "";
-        previewTxt.fontSize = 96;
+        previewTxt.fontSize = 80;
         previewTxt.fontStyle = FontStyles.Bold;
         previewTxt.color = new Color(0.12f, 0.12f, 0.15f);
         previewTxt.alignment = TextAlignmentOptions.Center;
@@ -65,7 +65,7 @@ public static class LetterWheelBuilder
 
         // Wheel: a faint disc that receives all pointer events
         var wheelObj = CreateUIObject("Wheel", bgObj.transform);
-        Place(wheelObj, new Vector2(0.5f, 0.34f), new Vector2(680, 680));
+        Place(wheelObj, new Vector2(0.5f, 0.27f), new Vector2(540, 540));
         var wheelImg = wheelObj.AddComponent<Image>();
         wheelImg.sprite = Circle();
         wheelImg.color = new Color(0.86f, 0.90f, 0.96f);
@@ -82,13 +82,13 @@ public static class LetterWheelBuilder
         var so = new SerializedObject(wheel);
         so.FindProperty("nodePrefab").objectReferenceValue = nodePrefab;
         so.FindProperty("line").objectReferenceValue = line;
-        so.FindProperty("radius").floatValue = 230f;
-        so.FindProperty("hitRadius").floatValue = 70f;
+        so.FindProperty("radius").floatValue = 185f;
+        so.FindProperty("hitRadius").floatValue = 65f;
         so.ApplyModifiedPropertiesWithoutUndo();
 
         // Shuffle button
         var btnObj = CreateUIObject("ShuffleButton", bgObj.transform);
-        Place(btnObj, new Vector2(0.5f, 0.1f), new Vector2(320, 110));
+        Place(btnObj, new Vector2(0.5f, 0.07f), new Vector2(320, 110));
         var btnImg = btnObj.AddComponent<Image>();
         btnImg.sprite = AssetDatabase.GetBuiltinExtraResource<Sprite>("UI/Skin/UISprite.psd");
         btnImg.type = Image.Type.Sliced;
@@ -102,20 +102,13 @@ public static class LetterWheelBuilder
         btnTxt.color = new Color(0.12f, 0.12f, 0.15f);
         btnTxt.alignment = TextAlignmentOptions.Center;
 
-        // Word board: rows of letter boxes are added at runtime by WordBoard
+        // Word board: the crossword grid area; boxes are placed in it at runtime by WordBoard
         var boardObj = CreateUIObject("WordBoard", bgObj.transform);
         var boardRect = boardObj.GetComponent<RectTransform>();
-        boardRect.anchorMin = new Vector2(0f, 0.67f);
-        boardRect.anchorMax = new Vector2(1f, 0.96f);
+        boardRect.anchorMin = new Vector2(0.04f, 0.52f);
+        boardRect.anchorMax = new Vector2(0.96f, 0.95f);
         boardRect.offsetMin = Vector2.zero;
         boardRect.offsetMax = Vector2.zero;
-        var vlg = boardObj.AddComponent<VerticalLayoutGroup>();
-        vlg.spacing = 14;
-        vlg.childAlignment = TextAnchor.MiddleCenter;
-        vlg.childControlWidth = true;
-        vlg.childControlHeight = true;
-        vlg.childForceExpandWidth = true;
-        vlg.childForceExpandHeight = false;
 
         // FX layer: created last so flying letters draw on top of everything
         var fxObj = CreateUIObject("FxLayer", bgObj.transform);
@@ -144,14 +137,14 @@ public static class LetterWheelBuilder
     private static RectTransform CreateNodePrefab()
     {
         var node = new GameObject("LetterNode", typeof(RectTransform), typeof(Image));
-        ((RectTransform)node.transform).sizeDelta = new Vector2(140, 140);
+        ((RectTransform)node.transform).sizeDelta = new Vector2(130, 130);
         node.GetComponent<Image>().sprite = Circle();
 
         var letObj = CreateUIObject("Letter", node.transform);
         StretchFull(letObj);
         var letTxt = letObj.AddComponent<TextMeshProUGUI>();
         letTxt.text = "A";
-        letTxt.fontSize = 72;
+        letTxt.fontSize = 80;
         letTxt.fontStyle = FontStyles.Bold;
         letTxt.alignment = TextAlignmentOptions.Center;
 
@@ -163,7 +156,7 @@ public static class LetterWheelBuilder
     private static RectTransform CreateBoxPrefab()
     {
         var box = new GameObject("LetterBox", typeof(RectTransform), typeof(Image));
-        ((RectTransform)box.transform).sizeDelta = new Vector2(90, 90);
+        ((RectTransform)box.transform).sizeDelta = new Vector2(130, 130);
         var img = box.GetComponent<Image>();
         img.sprite = RoundedBox();
         img.type = Image.Type.Sliced; // corners keep their shape at any box size
@@ -172,7 +165,7 @@ public static class LetterWheelBuilder
         StretchFull(letObj);
         var letTxt = letObj.AddComponent<TextMeshProUGUI>();
         letTxt.text = "A";
-        letTxt.fontSize = 56;
+        letTxt.fontSize = 78; // WordBoard rescales this to fit the actual box size
         letTxt.fontStyle = FontStyles.Bold;
         letTxt.alignment = TextAlignmentOptions.Center;
 

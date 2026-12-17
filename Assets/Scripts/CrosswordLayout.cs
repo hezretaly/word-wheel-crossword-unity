@@ -42,7 +42,7 @@ public class CrosswordLayout
 
         foreach (WordPlacement p in placements)
         {
-            string word = p.word.Trim().ToUpperInvariant();
+            string word = (p.word ?? "").Trim().ToUpperInvariant();
             var indices = new int[word.Length];
 
             for (int i = 0; i < word.Length; i++)

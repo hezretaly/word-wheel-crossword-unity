@@ -18,7 +18,7 @@ public class WordTargets
 
     public WordTargets(IEnumerable<string> targets)
     {
-        words = targets.Select(w => w.Trim().ToUpperInvariant()).ToList();
+        words = targets.Select(w => (w ?? "").Trim().ToUpperInvariant()).ToList();
         found = new bool[words.Count];
     }
 

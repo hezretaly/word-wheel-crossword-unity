@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -34,6 +35,7 @@ public class WordBoard : MonoBehaviour
     [SerializeField] private float flightStartScale = 1f; // relative to the box size
     [SerializeField] private float popDuration = 0.25f;
     [SerializeField] private float popScale = 1.15f;
+    [SerializeField] private float celebrateDelay = 0.04f; // between boxes in the level-complete wave
 
     private class Box
     {
@@ -101,6 +103,26 @@ public class WordBoard : MonoBehaviour
         // Copy: the wheel reuses its list on the next swipe, possibly mid-animation.
         var from = fromPositions != null ? new List<Vector3>(fromPositions) : null;
         StartCoroutine(RevealRoutine(wordIndex, from, onComplete));
+    }
+
+    /// <summary>Fills a word's boxes immediately, e.g. when resuming a saved level.</summary>
+    public void FillInstant(int wordIndex)
+    {
+        foreach (int c in layout.CellsOf(wordIndex)) Fill(boxes[c], LetterOf(c));
+    }
+
+    /// <summary>Level-complete wave: every box pops in turn, top-left to bottom-right.</summary>
+    public IEnumerator Celebrate()
+    {
+        IEnumerable<int> order = Enumerable.Range(0, boxes.Length)
+            .OrderBy(i => layout.Cells[i].Row + layout.Cells[i].Col);
+
+        foreach (int i in order)
+        {
+            StartCoroutine(Pop(new List<Box> { boxes[i] }));
+            yield return new WaitForSeconds(celebrateDelay);
+        }
+        yield return new WaitForSeconds(popDuration); // let the last pop finish
     }
 
     // ---------- Animation ----------

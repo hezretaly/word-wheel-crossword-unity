@@ -24,6 +24,10 @@ public static class GameBuilder
     private const string LevelButtonPrefabPath = "Assets/UI/LevelButton.prefab";
     private const string CirclePath = "Assets/UI/Circle.png";
     private const string ShuffleIconPath = "Assets/UI/ShuffleIcon.png";
+
+    // Written to both the hint button labels and LevelController, so they always agree.
+    private const int RandomHintCost = 5;
+    private const int PickHintCost = 10;
     private const string RoundedBoxPath = "Assets/UI/RoundedBox.png";
 
     private static readonly Color BackgroundColor = new Color(0.95f, 0.96f, 0.97f);
@@ -87,6 +91,20 @@ public static class GameBuilder
     {
         ProgressStore.DeleteAll();
         Debug.Log("Saved progress deleted.");
+    }
+
+    // For testing hints. Not in Play mode: the running game holds its own copy of the save.
+    [MenuItem("Tools/Add 50 Coins")]
+    public static void AddCoins()
+    {
+        if (EditorApplication.isPlaying)
+        {
+            Debug.LogWarning("Stop Play mode first.");
+            return;
+        }
+        ProgressStore.Coins += 50;
+        ProgressStore.Save();
+        Debug.Log($"Coins: {ProgressStore.Coins}");
     }
 
     // ---------- Levels ----------
@@ -153,9 +171,13 @@ public static class GameBuilder
         Place(titleObj, new Vector2(0.5f, 0.955f), new Vector2(500, 100));
         TMP_Text levelTitle = AddText(titleObj, "Level 1", 52, FontStyles.Bold, TextColor);
 
+        var coinObj = CreateUIObject("CoinCount", bgObj.transform);
+        Place(coinObj, new Vector2(0.86f, 0.955f), new Vector2(240, 90));
+        TMP_Text coinText = AddText(coinObj, "Coins 0", 36, FontStyles.Bold, AccentColor);
+
         var bonusObj = CreateUIObject("BonusCount", bgObj.transform);
-        Place(bonusObj, new Vector2(0.86f, 0.955f), new Vector2(240, 90));
-        TMP_Text bonusText = AddText(bonusObj, "Bonus 0", 36, FontStyles.Bold, AccentColor);
+        Place(bonusObj, new Vector2(0.5f, 0.922f), new Vector2(500, 50));
+        TMP_Text bonusText = AddText(bonusObj, "Bonus words 0", 28, FontStyles.Normal, TextColor);
 
         // Preview text (word being spelled, or feedback)
         var previewObj = CreateUIObject("Preview", bgObj.transform);
@@ -188,6 +210,12 @@ public static class GameBuilder
         Button shuffleBtn = CreateIconButton("ShuffleButton", bgObj.transform, ShuffleIcon(),
             new Vector2(0.5f, 0.07f), 150, Color.white, TextColor);
 
+        // Hint buttons either side of shuffle; the cost is part of the label
+        Button randomHintBtn = CreateRoundTextButton("RandomHintButton", bgObj.transform,
+            $"Hint\n<size=60%>{RandomHintCost} coins</size>", new Vector2(0.2f, 0.07f), 150, Color.white, TextColor);
+        Button pickHintBtn = CreateRoundTextButton("PickHintButton", bgObj.transform,
+            $"Pick\n<size=60%>{PickHintCost} coins</size>", new Vector2(0.8f, 0.07f), 150, Color.white, TextColor);
+
         // Word board: the crossword grid area; boxes are placed in it at runtime by WordBoard
         var boardObj = CreateUIObject("WordBoard", bgObj.transform);
         var boardRect = boardObj.GetComponent<RectTransform>();
@@ -214,6 +242,10 @@ public static class GameBuilder
         levelSo.FindProperty("catalog").objectReferenceValue = catalog;
         levelSo.FindProperty("wordList").objectReferenceValue = AssetDatabase.LoadAssetAtPath<TextAsset>(WordListPath);
         levelSo.FindProperty("bonusText").objectReferenceValue = bonusText;
+        levelSo.FindProperty("coinText").objectReferenceValue = coinText;
+        levelSo.FindProperty("pickHintButton").objectReferenceValue = pickHintBtn;
+        levelSo.FindProperty("randomHintCost").intValue = RandomHintCost;
+        levelSo.FindProperty("pickHintCost").intValue = PickHintCost;
         levelSo.FindProperty("wheel").objectReferenceValue = wheel;
         levelSo.FindProperty("board").objectReferenceValue = board;
         levelSo.FindProperty("previewText").objectReferenceValue = previewTxt;
@@ -222,6 +254,8 @@ public static class GameBuilder
         levelSo.ApplyModifiedPropertiesWithoutUndo();
 
         UnityEventTools.AddPersistentListener(shuffleBtn.onClick, level.OnShuffleClicked);
+        UnityEventTools.AddPersistentListener(randomHintBtn.onClick, level.OnRandomHintClicked);
+        UnityEventTools.AddPersistentListener(pickHintBtn.onClick, level.OnPickHintClicked);
         UnityEventTools.AddPersistentListener(topMenuBtn.onClick, level.OnMenuClicked);
         UnityEventTools.AddPersistentListener(panelMenuBtn.onClick, level.OnMenuClicked);
         UnityEventTools.AddPersistentListener(nextBtn.onClick, level.OnNextLevelClicked);
@@ -292,7 +326,12 @@ public static class GameBuilder
         TMP_Text progressText = AddText(progressObj, "0 of 10 levels complete", 44, FontStyles.Normal, TextColor);
 
         Button levelsBtn = CreateButton("LevelsButton", bgObj.transform, "Levels", 36,
-            new Vector2(0.85f, 0.955f), new Vector2(220, 90), SecondaryButtonColor, TextColor);
+            new Vector2(0.15f, 0.955f), new Vector2(220, 90), SecondaryButtonColor, TextColor);
+
+        // Same spot and style as the coin count in the game scene
+        var coinObj = CreateUIObject("CoinCount", bgObj.transform);
+        Place(coinObj, new Vector2(0.86f, 0.955f), new Vector2(240, 90));
+        TMP_Text coinText = AddText(coinObj, "Coins 0", 36, FontStyles.Bold, AccentColor);
 
         Button startBtn = CreateButton("StartButton", bgObj.transform, "Start Level 1", 64,
             new Vector2(0.5f, 0.12f), new Vector2(820, 180), AccentColor, Color.white);
@@ -352,6 +391,7 @@ public static class GameBuilder
         var so = new SerializedObject(menu);
         so.FindProperty("catalog").objectReferenceValue = catalog;
         so.FindProperty("progressText").objectReferenceValue = progressText;
+        so.FindProperty("coinText").objectReferenceValue = coinText;
         so.FindProperty("startLabel").objectReferenceValue = startBtn.GetComponentInChildren<TMP_Text>();
         so.FindProperty("levelListPanel").objectReferenceValue = listObj;
         so.FindProperty("levelGrid").objectReferenceValue = gridRect;
@@ -603,6 +643,23 @@ public static class GameBuilder
         iconImg.sprite = icon;
         iconImg.color = iconColor;
         iconImg.raycastTarget = false; // let taps reach the button
+        return btn;
+    }
+
+    // Round button with a text label.
+    private static Button CreateRoundTextButton(string name, Transform parent, string label,
+        Vector2 anchor, float size, Color color, Color textColor)
+    {
+        var btnObj = CreateUIObject(name, parent);
+        Place(btnObj, anchor, new Vector2(size, size));
+        var img = btnObj.AddComponent<Image>();
+        img.sprite = Circle();
+        img.color = color;
+        var btn = btnObj.AddComponent<Button>();
+
+        var txtObj = CreateUIObject("Text", btnObj.transform);
+        StretchFull(txtObj);
+        AddText(txtObj, label, 36, FontStyles.Bold, textColor);
         return btn;
     }
 

@@ -1,4 +1,5 @@
 using Unity.Scripting.LifecycleManagement;
+using UnityEngine;
 
 /// <summary>
 /// Carries the chosen level from the Menu scene to the Game scene. Static fields
@@ -13,4 +14,9 @@ public static partial class GameSession
     public const string GameScene = "Game";
 
     [AutoStaticsCleanup] public static int LevelIndex;
+
+    // Mobile builds run at 30 fps unless asked otherwise, which makes moving UI look choppy
+    // on a 60 Hz screen. Runs once at app start, before the first scene loads.
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    private static void SetFrameRate() => Application.targetFrameRate = 60;
 }

@@ -15,6 +15,7 @@ public class MenuController : MonoBehaviour
     [Header("Home")]
     [SerializeField] private LevelCatalog catalog;
     [SerializeField] private TMP_Text progressText;
+    [SerializeField] private TMP_Text coinText;
     [SerializeField] private TMP_Text startLabel;
 
     [Header("Level list")]
@@ -42,6 +43,7 @@ public class MenuController : MonoBehaviour
         }
 
         progressText.text = $"{completedCount} of {catalog.Count} levels complete";
+        coinText.text = $"Coins {ProgressStore.Coins}";
         if (currentIndex == catalog.Count)
             startLabel.text = "All levels done!";
         else

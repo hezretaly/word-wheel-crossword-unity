@@ -4,15 +4,18 @@ using System.Collections.Generic;
 using System.Linq;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.UI;
 
 /// <summary>
 /// Shows the level's words as a crossword grid of letter boxes, empty until revealed.
-/// Revealed letters fly in from the wheel, then the word's boxes pop.
+/// Revealed letters fly in from the wheel, then the word's boxes pop. Single letters can
+/// also be shown as hints, and tapping a box raises CellTapped.
 /// Boxes are sized to fit this rect and centred in it.
-/// Requirements: fxLayer should be a full-screen rect drawn on top of everything else.
+/// Requirements: fxLayer should be a full-screen rect drawn on top of everything else;
+/// the box prefab's Image must be a raycast target for taps to register.
 /// </summary>
-public class WordBoard : MonoBehaviour
+public class WordBoard : MonoBehaviour, IPointerClickHandler
 {
     [Header("References")]
     [SerializeField] private RectTransform boxPrefab;
@@ -27,6 +30,7 @@ public class WordBoard : MonoBehaviour
     [SerializeField] private Color emptyColor = Color.white;
     [SerializeField] private Color filledColor = new Color(0.2f, 0.6f, 1f);
     [SerializeField] private Color filledTextColor = Color.white;
+    [SerializeField] private Color hintTextColor = new Color(0.2f, 0.6f, 1f);
 
     [Header("Reveal animation (seconds)")]
     [SerializeField] private float flightDuration = 0.35f;
@@ -43,6 +47,9 @@ public class WordBoard : MonoBehaviour
         public Image Background;
         public TMP_Text Label;
     }
+
+    /// <summary>A box was tapped; the argument is its index into the layout's Cells.</summary>
+    public event Action<int> CellTapped;
 
     private CrosswordLayout layout;
     private Box[] boxes = new Box[0];
@@ -109,6 +116,24 @@ public class WordBoard : MonoBehaviour
     public void FillInstant(int wordIndex)
     {
         foreach (int c in layout.CellsOf(wordIndex)) Fill(boxes[c], LetterOf(c));
+    }
+
+    /// <summary>Shows one letter as a hint (coloured text on an empty box), with a pop if animate.</summary>
+    public void ShowLetter(int cellIndex, bool animate)
+    {
+        Box box = boxes[cellIndex];
+        box.Label.color = hintTextColor;
+        box.Label.text = LetterOf(cellIndex).ToString();
+        if (animate) StartCoroutine(Pop(new List<Box> { box }));
+    }
+
+    // Clicks on a box bubble up to this parent: uGUI sends the event to the nearest
+    // object in the hierarchy that handles it.
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        GameObject hit = eventData.pointerPressRaycast.gameObject;
+        int index = Array.FindIndex(boxes, b => b.Rect.gameObject == hit);
+        if (index >= 0) CellTapped?.Invoke(index);
     }
 
     /// <summary>Level-complete wave: every box pops in turn, top-left to bottom-right.</summary>

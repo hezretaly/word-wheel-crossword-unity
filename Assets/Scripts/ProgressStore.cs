@@ -11,23 +11,36 @@ public class LevelProgress
     public string signature; // LevelData.Signature when this progress was made
     public List<string> foundWords = new List<string>();
     public List<string> bonusWords = new List<string>();
+    public List<int> revealedCells = new List<int>(); // letters shown by hints, as layout cell indices
     public bool completed;
 }
 
 [Serializable]
 public class ProgressData
 {
+    public const int StartingCoins = 10;
+
+    // A brand-new save starts with a few coins so new players can try hints. JsonUtility
+    // runs this initializer before reading the file, so existing saves keep their balance.
+    public int coins = StartingCoins;
     public List<LevelProgress> levels = new List<LevelProgress>();
 }
 
 /// <summary>
-/// Saves per-level progress as JSON in Application.persistentDataPath, the folder that
+/// Saves per-level progress and the coin balance as JSON in Application.persistentDataPath, the folder that
 /// survives app updates on iOS and Android. Loaded on first use and cached in memory.
 /// </summary>
 public static partial class ProgressStore
 {
     // Reset on every Play (domain reload is disabled), so the file is re-read.
     [AutoStaticsCleanup] private static ProgressData data;
+
+    /// <summary>Coins for buying hints; shared by all levels. Call Save after changing it.</summary>
+    public static int Coins
+    {
+        get { Load(); return data.coins; }
+        set { Load(); data.coins = value; }
+    }
 
     private static string FilePath => Path.Combine(Application.persistentDataPath, "progress.json");
 
@@ -85,6 +98,7 @@ public static partial class ProgressStore
         {
             level.foundWords ??= new List<string>();
             level.bonusWords ??= new List<string>();
+            level.revealedCells ??= new List<int>();
         }
     }
 }

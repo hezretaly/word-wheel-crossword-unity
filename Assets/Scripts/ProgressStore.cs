@@ -8,7 +8,9 @@ using UnityEngine;
 public class LevelProgress
 {
     public string levelId;
+    public string signature; // LevelData.Signature when this progress was made
     public List<string> foundWords = new List<string>();
+    public List<string> bonusWords = new List<string>();
     public bool completed;
 }
 
@@ -29,19 +31,24 @@ public static partial class ProgressStore
 
     private static string FilePath => Path.Combine(Application.persistentDataPath, "progress.json");
 
-    /// <summary>Progress for a level, or null if it has never been played.</summary>
-    public static LevelProgress Find(string levelId)
+    /// <summary>
+    /// Progress for a level, or null if it has never been played. Progress saved for a
+    /// different version of the level (its words were changed) counts as never played.
+    /// </summary>
+    public static LevelProgress Find(LevelData level)
     {
         Load();
-        return data.levels.Find(l => l.levelId == levelId);
+        LevelProgress progress = data.levels.Find(l => l.levelId == level.name);
+        return progress != null && progress.signature == level.Signature ? progress : null;
     }
 
-    public static LevelProgress GetOrCreate(string levelId)
+    public static LevelProgress GetOrCreate(LevelData level)
     {
-        LevelProgress progress = Find(levelId);
+        LevelProgress progress = Find(level);
         if (progress == null)
         {
-            progress = new LevelProgress { levelId = levelId };
+            data.levels.RemoveAll(l => l.levelId == level.name); // drop stale progress
+            progress = new LevelProgress { levelId = level.name, signature = level.Signature };
             data.levels.Add(progress);
         }
         return progress;
@@ -72,5 +79,12 @@ public static partial class ProgressStore
             Debug.LogWarning($"Couldn't read saved progress, starting fresh: {e.Message}");
         }
         data ??= new ProgressData();
+
+        // Saves from older versions lack newer fields; make sure lists are never null.
+        foreach (LevelProgress level in data.levels)
+        {
+            level.foundWords ??= new List<string>();
+            level.bonusWords ??= new List<string>();
+        }
     }
 }

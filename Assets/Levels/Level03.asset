@@ -12,21 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: Level03
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: STAR
+  letters: ONET
   words:
-  - word: STAR
-    row: 0
+  - word: NOTE
+    row: 2
     col: 0
     across: 1
-  - word: SAT
+  - word: NOT
     row: 0
+    col: 2
+    across: 0
+  - word: ONE
+    row: 1
     col: 0
     across: 0
-  - word: RAT
+  - word: NET
     row: 0
-    col: 3
-    across: 0
-  - word: ART
-    row: 1
-    col: 3
+    col: 2
     across: 1

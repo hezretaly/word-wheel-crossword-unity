@@ -12,21 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: Level04
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: LIVE
+  letters: HIST
   words:
-  - word: LIVE
-    row: 0
+  - word: THIS
+    row: 2
     col: 0
     across: 1
-  - word: EVIL
+  - word: HIS
+    row: 0
+    col: 2
+    across: 1
+  - word: ITS
     row: 0
     col: 3
     across: 0
-  - word: VILE
-    row: 1
-    col: 3
-    across: 1
-  - word: LIE
-    row: 1
-    col: 5
+  - word: HIT
+    row: 0
+    col: 0
     across: 0

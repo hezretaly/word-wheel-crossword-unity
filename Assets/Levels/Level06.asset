@@ -12,25 +12,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: Level06
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: HEART
+  letters: TIEMS
   words:
-  - word: EARTH
-    row: 0
+  - word: ITEMS
+    row: 2
     col: 0
     across: 1
-  - word: HEART
+  - word: TIME
+    row: 1
+    col: 0
+    across: 0
+  - word: SITE
     row: 0
+    col: 1
+    across: 1
+  - word: SET
+    row: 2
     col: 4
     across: 0
-  - word: EAT
+  - word: ITEM
     row: 0
-    col: 0
-    across: 0
-  - word: HEAT
-    row: 2
-    col: 2
-    across: 1
-  - word: HAT
-    row: 2
     col: 2
     across: 0

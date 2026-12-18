@@ -12,25 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: Level10
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: MASTER
+  letters: CASERH
   words:
-  - word: STREAM
-    row: 0
+  - word: SEARCH
+    row: 4
+    col: 1
+    across: 1
+  - word: HAS
+    row: 2
     col: 0
     across: 1
-  - word: SMART
-    row: 0
-    col: 0
+  - word: EACH
+    row: 1
+    col: 6
     across: 0
-  - word: RAT
-    row: 0
+  - word: SHE
+    row: 2
     col: 2
     across: 0
-  - word: ARM
+  - word: CAR
     row: 0
     col: 4
     across: 0
-  - word: TEAMS
-    row: 4
-    col: 0
+  - word: CARE
+    row: 1
+    col: 3
     across: 1

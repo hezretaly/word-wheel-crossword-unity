@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: Level01
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: CAT
+  letters: HWO
   words:
-  - word: CAT
+  - word: WHO
     row: 0
     col: 0
     across: 1
-  - word: ACT
+  - word: HOW
     row: 0
     col: 1
     across: 0

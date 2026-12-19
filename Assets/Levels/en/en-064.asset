@@ -12,33 +12,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-064
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: DUORNG
+  letters: MDEWOA
   words:
-  - word: GROUND
+  - word: MEADOW
     row: 0
-    col: 1
-    across: 1
-  - word: ROUND
-    row: 0
-    col: 2
+    col: 0
     across: 0
-  - word: DOG
+  - word: MODE
     row: 2
-    col: 4
+    col: 3
+    across: 0
+  - word: DAME
+    row: 4
+    col: 3
     across: 1
-  - word: GOD
-    row: 2
+  - word: DOME
+    row: 1
     col: 6
     across: 0
-  - word: RUN
+  - word: DEMO
     row: 3
     col: 0
     across: 1
-  - word: OUR
+  - word: MAD
     row: 1
-    col: 0
-    across: 0
-  - word: UNDO
-    row: 0
     col: 4
-    across: 0
+    across: 1
+  - word: MADE
+    row: 0
+    col: 0
+    across: 1

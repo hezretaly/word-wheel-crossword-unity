@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-084
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: OTESIPD
+  letters: KWMANRO
   words:
-  - word: DEPOSIT
-    row: 0
-    col: 1
-    across: 1
-  - word: DOT
-    row: 3
-    col: 7
-    across: 0
-  - word: SPOT
-    row: 2
-    col: 3
-    across: 1
-  - word: TOPS
-    row: 2
-    col: 1
-    across: 0
-  - word: DEPOT
-    row: 5
-    col: 3
-    across: 1
-  - word: STOP
-    row: 0
-    col: 5
-    across: 0
-  - word: POET
+  - word: WORKMAN
     row: 3
     col: 0
     across: 1
-  - word: POSTED
+  - word: MOAN
+    row: 3
+    col: 4
+    across: 0
+  - word: MANOR
+    row: 6
+    col: 2
+    across: 1
+  - word: MORN
+    row: 0
+    col: 6
+    across: 0
+  - word: ROAM
+    row: 3
+    col: 2
+    across: 0
+  - word: ROWAN
+    row: 1
+    col: 0
+    across: 0
+  - word: WORM
+    row: 0
+    col: 1
+    across: 1
+  - word: RANK
     row: 0
     col: 3
     across: 0

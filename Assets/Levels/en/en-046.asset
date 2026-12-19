@@ -12,29 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-046
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: AGLON
+  letters: SETON
   words:
-  - word: ALONG
+  - word: STONE
+    row: 0
+    col: 2
+    across: 0
+  - word: NOSE
+    row: 1
+    col: 0
+    across: 0
+  - word: SENT
+    row: 0
+    col: 2
+    across: 1
+  - word: NOT
+    row: 1
+    col: 0
+    across: 1
+  - word: NET
     row: 3
     col: 2
     across: 1
-  - word: LOG
-    row: 2
+  - word: NEST
+    row: 0
     col: 4
     across: 0
-  - word: AGO
-    row: 2
-    col: 0
-    across: 1
-  - word: LOAN
-    row: 1
-    col: 2
-    across: 0
-  - word: LONG
-    row: 0
-    col: 6
-    across: 0
-  - word: GOAL
-    row: 0
-    col: 3
-    across: 1

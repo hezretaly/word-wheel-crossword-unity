@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-076
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: IWNTRE
+  letters: NALCDE
   words:
-  - word: WINTER
-    row: 0
-    col: 2
-    across: 0
-  - word: RENT
-    row: 5
-    col: 2
+  - word: CANDLE
+    row: 4
+    col: 1
     across: 1
-  - word: WINE
-    row: 0
-    col: 4
-    across: 1
-  - word: WENT
-    row: 0
-    col: 4
-    across: 0
-  - word: WIRE
-    row: 1
-    col: 0
-    across: 0
-  - word: WRITE
-    row: 1
+  - word: LANE
+    row: 2
     col: 0
     across: 1
-  - word: TWIN
-    row: 3
-    col: 4
+  - word: LEND
+    row: 6
+    col: 3
     across: 1
-  - word: NEW
-    row: 3
-    col: 7
+  - word: LAND
+    row: 1
+    col: 3
+    across: 1
+  - word: CLEAN
+    row: 0
+    col: 3
+    across: 0
+  - word: DANCE
+    row: 1
+    col: 1
+    across: 0
+  - word: END
+    row: 4
+    col: 6
+    across: 0
+  - word: AND
+    row: 0
+    col: 5
     across: 0

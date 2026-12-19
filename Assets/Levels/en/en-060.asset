@@ -12,33 +12,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-060
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: MIDLEA
+  letters: TENIOR
   words:
-  - word: MAILED
-    row: 0
-    col: 0
-    across: 0
-  - word: MILD
-    row: 0
-    col: 0
-    across: 1
-  - word: MEDAL
-    row: 2
+  - word: ORIENT
+    row: 3
     col: 2
     across: 1
-  - word: IDLE
+  - word: NOIR
+    row: 0
+    col: 3
+    across: 0
+  - word: TRIO
     row: 1
-    col: 4
-    across: 0
-  - word: LIME
-    row: 0
-    col: 2
-    across: 0
-  - word: LAID
-    row: 2
-    col: 6
-    across: 0
-  - word: DIAL
-    row: 5
     col: 0
     across: 1
+  - word: RITE
+    row: 0
+    col: 5
+    across: 0
+  - word: TENOR
+    row: 1
+    col: 0
+    across: 0
+  - word: INTRO
+    row: 5
+    col: 3
+    across: 1
+  - word: NITRO
+    row: 1
+    col: 7
+    across: 0

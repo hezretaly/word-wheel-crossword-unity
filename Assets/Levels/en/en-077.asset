@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-077
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: OMICNE
+  letters: AGENDR
   words:
-  - word: INCOME
+  - word: GARDEN
     row: 0
     col: 4
     across: 0
-  - word: ONCE
+  - word: RANGE
     row: 1
-    col: 7
+    col: 0
     across: 0
-  - word: COME
-    row: 5
-    col: 1
-    across: 1
-  - word: MEN
-    row: 3
+  - word: ANGER
+    row: 2
     col: 0
     across: 1
-  - word: NICE
+  - word: DANGER
     row: 0
-    col: 1
+    col: 7
     across: 0
-  - word: ICON
-    row: 1
-    col: 1
-    across: 1
-  - word: MICE
-    row: 4
+  - word: GRAND
+    row: 2
+    col: 2
+    across: 0
+  - word: NEAR
+    row: 5
     col: 4
     across: 1
-  - word: COIN
-    row: 2
+  - word: RANG
+    row: 0
+    col: 1
+    across: 1
+  - word: DANG
+    row: 3
     col: 4
     across: 1

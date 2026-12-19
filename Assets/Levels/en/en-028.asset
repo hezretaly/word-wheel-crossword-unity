@@ -12,25 +12,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-028
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: FCDAE
+  letters: DAWRN
   words:
-  - word: FACED
-    row: 0
-    col: 0
-    across: 0
-  - word: ACE
+  - word: DRAWN
     row: 0
     col: 3
     across: 0
-  - word: CAD
+  - word: WARD
     row: 0
+    col: 0
+    across: 1
+  - word: RAW
+    row: 2
+    col: 0
+    across: 0
+  - word: DARN
+    row: 2
     col: 2
     across: 1
-  - word: FED
-    row: 2
-    col: 2
-    across: 0
-  - word: CAFE
-    row: 2
+  - word: WARN
+    row: 4
     col: 0
     across: 1

@@ -12,33 +12,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-058
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: RBIETM
+  letters: EALNSI
   words:
-  - word: TIMBER
+  - word: SALINE
+    row: 3
+    col: 0
+    across: 1
+  - word: SNAIL
     row: 0
+    col: 3
+    across: 0
+  - word: SLAIN
+    row: 0
+    col: 3
+    across: 1
+  - word: ISLE
+    row: 5
     col: 4
-    across: 0
-  - word: TRIBE
-    row: 4
-    col: 0
     across: 1
-  - word: TIMER
+  - word: SANE
     row: 2
-    col: 2
-    across: 1
-  - word: TRIM
+    col: 7
+    across: 0
+  - word: LENS
+    row: 2
+    col: 5
+    across: 0
+  - word: AISLE
     row: 1
-    col: 6
-    across: 0
-  - word: MERIT
-    row: 0
     col: 0
-    across: 0
-  - word: BITE
-    row: 0
-    col: 2
-    across: 1
-  - word: BIT
-    row: 0
-    col: 2
     across: 0

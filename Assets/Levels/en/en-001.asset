@@ -15,14 +15,14 @@ MonoBehaviour:
   letters: NWO
   words:
   - word: OWN
+    row: 0
+    col: 2
+    across: 0
+  - word: WON
     row: 2
     col: 0
     across: 1
   - word: NOW
     row: 0
     col: 0
-    across: 1
-  - word: WON
-    row: 0
-    col: 2
     across: 0

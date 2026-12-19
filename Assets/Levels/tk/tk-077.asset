@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-077
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: WOGTAS
+  letters: WGOTSA
   words:
   - word: SOWGAT
-    row: 2
-    col: 0
-    across: 1
-  - word: OTAG
-    row: 1
-    col: 7
+    row: 0
+    col: 2
     across: 0
-  - word: SAG
-    row: 4
-    col: 5
+  - word: OTAG
+    row: 5
+    col: 1
     across: 1
+  - word: SAG
+    row: 3
+    col: 6
+    across: 0
   - word: GOW
-    row: 4
+    row: 2
     col: 0
     across: 1
   - word: WAGT
     row: 0
-    col: 3
+    col: 4
     across: 0
   - word: SOWAT
     row: 0
-    col: 1
+    col: 2
     across: 1
   - word: SOG
-    row: 2
+    row: 0
     col: 0
     across: 0
   - word: TAS
-    row: 2
-    col: 5
-    across: 0
+    row: 3
+    col: 4
+    across: 1

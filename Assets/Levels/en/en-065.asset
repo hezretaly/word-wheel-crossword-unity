@@ -12,33 +12,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-065
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: EALERD
+  letters: RREETF
   words:
-  - word: DEALER
+  - word: FERRET
     row: 0
-    col: 6
+    col: 2
     across: 0
-  - word: LEADER
-    row: 5
-    col: 1
+  - word: REFER
+    row: 0
+    col: 0
     across: 1
-  - word: DEAL
+  - word: REEF
+    row: 0
+    col: 4
+    across: 0
+  - word: FEE
+    row: 3
+    col: 4
+    across: 1
+  - word: FRET
+    row: 4
+    col: 0
+    across: 1
+  - word: TREE
     row: 2
     col: 1
-    across: 0
-  - word: LEAD
-    row: 3
-    col: 0
     across: 1
-  - word: DEER
-    row: 0
-    col: 0
-    across: 1
-  - word: READ
-    row: 0
-    col: 3
-    across: 0
-  - word: ELDER
+  - word: FEET
     row: 1
-    col: 3
-    across: 1
+    col: 6
+    across: 0

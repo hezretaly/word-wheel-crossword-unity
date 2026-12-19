@@ -12,33 +12,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-068
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: BMAERL
+  letters: IUTCSR
   words:
-  - word: MARBLE
-    row: 0
-    col: 3
-    across: 0
-  - word: BEAM
+  - word: RUSTIC
     row: 0
     col: 0
     across: 0
-  - word: AMBER
+  - word: CRUST
     row: 5
     col: 0
     across: 1
-  - word: BARE
-    row: 1
-    col: 5
+  - word: RUST
+    row: 3
+    col: 3
+    across: 1
+  - word: STIR
+    row: 2
+    col: 6
     across: 0
-  - word: BLAME
-    row: 0
+  - word: SUIT
+    row: 2
     col: 0
     across: 1
-  - word: LAMB
+  - word: CITRUS
     row: 0
-    col: 7
+    col: 3
     across: 0
-  - word: REALM
-    row: 2
+  - word: CUT
+    row: 0
     col: 3
     across: 1

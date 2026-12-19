@@ -12,29 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-054
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: CAPEES
+  letters: NAUTRB
   words:
-  - word: ESCAPE
+  - word: TURBAN
     row: 3
     col: 0
     across: 1
-  - word: EASE
-    row: 5
-    col: 0
-    across: 1
-  - word: PACE
+  - word: URBAN
+    row: 0
+    col: 4
+    across: 0
+  - word: BRAT
     row: 0
     col: 0
     across: 0
-  - word: CAPE
-    row: 2
+  - word: NUT
+    row: 0
     col: 3
-    across: 0
-  - word: SPEC
+    across: 1
+  - word: BARN
     row: 1
-    col: 5
+    col: 2
     across: 0
-  - word: PEACE
-    row: 0
+  - word: RUB
+    row: 1
     col: 0
     across: 1

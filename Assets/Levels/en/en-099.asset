@@ -12,41 +12,45 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-099
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: ICESTKR
+  letters: TSPEEMT
   words:
-  - word: STICKER
+  - word: TEMPEST
     row: 0
-    col: 1
-    across: 1
-  - word: RISK
-    row: 4
     col: 3
     across: 0
-  - word: RISE
-    row: 2
-    col: 1
-    across: 1
-  - word: STICK
+  - word: PEST
     row: 6
+    col: 0
+    across: 1
+  - word: TEMPT
+    row: 0
     col: 3
     across: 1
-  - word: STRIKE
+  - word: TEMP
     row: 0
-    col: 1
-    across: 0
-  - word: SICK
-    row: 7
-    col: 0
-    across: 1
-  - word: SKIRT
-    row: 4
-    col: 0
-    across: 1
-  - word: TRICK
-    row: 2
     col: 7
     across: 0
-  - word: CREST
+  - word: STEEP
+    row: 5
+    col: 3
+    across: 1
+  - word: STEM
+    row: 2
+    col: 0
+    across: 1
+  - word: TEST
     row: 0
-    col: 4
+    col: 0
+    across: 0
+  - word: STEP
+    row: 4
+    col: 1
+    across: 0
+  - word: SEEM
+    row: 4
+    col: 6
+    across: 0
+  - word: MEET
+    row: 0
+    col: 5
     across: 0

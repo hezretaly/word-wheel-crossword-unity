@@ -12,25 +12,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-032
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: EARTW
+  letters: GRBEA
   words:
-  - word: WATER
+  - word: BARGE
     row: 0
-    col: 1
-    across: 0
-  - word: RATE
-    row: 1
     col: 0
     across: 1
-  - word: WEAR
+  - word: BAG
+    row: 1
+    col: 5
+    across: 0
+  - word: BAR
+    row: 0
+    col: 0
+    across: 0
+  - word: GRAB
     row: 0
     col: 3
     across: 0
-  - word: RAW
+  - word: BEG
     row: 3
-    col: 3
-    across: 1
-  - word: WET
-    row: 0
     col: 3
     across: 1

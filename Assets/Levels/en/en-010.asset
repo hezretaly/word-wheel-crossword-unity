@@ -12,21 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-010
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: TESA
+  letters: SEIT
   words:
-  - word: SEAT
+  - word: SITE
     row: 2
+    col: 1
+    across: 1
+  - word: TIE
+    row: 0
+    col: 4
+    across: 0
+  - word: ITS
+    row: 0
+    col: 1
+    across: 0
+  - word: SIT
+    row: 0
     col: 0
     across: 1
-  - word: SEA
-    row: 0
-    col: 2
-    across: 0
-  - word: SAT
-    row: 0
-    col: 2
-    across: 1
-  - word: EAST
-    row: 0
-    col: 0
-    across: 0

@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-080
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: PCROPE
+  letters: NSKLEI
   words:
-  - word: COPPER
-    row: 3
-    col: 2
-    across: 1
-  - word: POP
-    row: 5
-    col: 5
-    across: 1
-  - word: CORP
-    row: 2
-    col: 0
-    across: 0
-  - word: CROP
-    row: 2
-    col: 7
-    across: 0
-  - word: POPE
-    row: 5
-    col: 0
-    across: 1
-  - word: PREP
+  - word: SILKEN
     row: 0
-    col: 5
-    across: 0
-  - word: ROPE
-    row: 2
     col: 3
     across: 0
-  - word: COPE
+  - word: SILK
     row: 0
+    col: 3
+    across: 1
+  - word: SINK
+    row: 3
+    col: 0
+    across: 1
+  - word: LINK
+    row: 2
+    col: 1
+    across: 0
+  - word: LINKS
+    row: 0
+    col: 5
+    across: 0
+  - word: SIN
+    row: 4
+    col: 5
+    across: 1
+  - word: SKIN
+    row: 5
+    col: 0
+    across: 1
+  - word: LINE
+    row: 2
     col: 3
     across: 1

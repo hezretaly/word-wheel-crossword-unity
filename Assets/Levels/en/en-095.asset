@@ -12,41 +12,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-095
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: NEIDEFD
+  letters: NRATDOO
   words:
-  - word: DEFINED
-    row: 5
+  - word: TORNADO
+    row: 0
+    col: 2
+    across: 0
+  - word: DONOR
+    row: 6
+    col: 1
+    across: 1
+  - word: TOAD
+    row: 3
+    col: 4
+    across: 1
+  - word: DART
+    row: 2
     col: 0
     across: 1
-  - word: FEED
+  - word: ONTO
     row: 0
-    col: 7
-    across: 0
-  - word: FINE
+    col: 0
+    across: 1
+  - word: TARO
     row: 1
     col: 4
     across: 1
-  - word: DEFINE
-    row: 2
-    col: 3
-    across: 0
-  - word: ENDED
+  - word: ODOR
     row: 3
-    col: 3
-    across: 1
-  - word: INDEED
-    row: 7
-    col: 0
-    across: 1
-  - word: DID
-    row: 0
-    col: 0
-    across: 1
-  - word: FIND
-    row: 0
     col: 5
     across: 0
-  - word: DEFEND
+  - word: ROAD
     row: 0
+    col: 7
+    across: 0
+  - word: DOOR
+    row: 2
     col: 0
     across: 0

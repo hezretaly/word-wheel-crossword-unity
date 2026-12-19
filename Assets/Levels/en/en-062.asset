@@ -12,33 +12,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-062
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: TGFLIH
+  letters: ELSEWA
   words:
-  - word: FLIGHT
+  - word: WEASEL
     row: 0
-    col: 4
+    col: 3
     across: 0
-  - word: FIGHT
-    row: 2
+  - word: SALE
+    row: 0
+    col: 5
+    across: 0
+  - word: EASE
+    row: 1
+    col: 0
+    across: 1
+  - word: LAW
+    row: 5
     col: 3
     across: 1
-  - word: FIT
+  - word: SAW
     row: 0
-    col: 7
+    col: 1
     across: 0
-  - word: HIT
+  - word: ELSE
     row: 4
-    col: 4
-    across: 1
-  - word: FIG
-    row: 3
-    col: 2
-    across: 0
-  - word: LIFT
-    row: 0
-    col: 2
-    across: 1
-  - word: LIGHT
-    row: 5
     col: 0
+    across: 1
+  - word: WAS
+    row: 0
+    col: 3
     across: 1

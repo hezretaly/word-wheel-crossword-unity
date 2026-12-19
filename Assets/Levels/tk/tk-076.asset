@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-076
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "BAR\xDDAM"
+  letters: "\xDDBMAAR"
   words:
   - word: "BA\xDDRAM"
     row: 0
@@ -27,22 +27,22 @@ MonoBehaviour:
     col: 1
     across: 0
   - word: "\xDDAMA"
-    row: 4
+    row: 1
     col: 0
     across: 1
   - word: "\xDDARA"
-    row: 1
-    col: 0
-    across: 1
-  - word: "BA\xDD"
-    row: 0
-    col: 3
-    across: 1
-  - word: "\xDDABA"
     row: 2
     col: 3
     across: 1
-  - word: BAR
+  - word: "BA\xDD"
     row: 1
     col: 6
     across: 0
+  - word: "\xDDABA"
+    row: 4
+    col: 0
+    across: 1
+  - word: BAR
+    row: 0
+    col: 3
+    across: 1

@@ -12,29 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-044
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: LTARE
+  letters: PCAEH
   words:
-  - word: ALTER
+  - word: PEACH
     row: 0
-    col: 3
-    across: 0
-  - word: TALE
-    row: 2
-    col: 3
+    col: 0
     across: 1
-  - word: TEAR
+  - word: CAPE
+    row: 0
+    col: 6
+    across: 0
+  - word: HEAP
     row: 4
     col: 0
     across: 1
-  - word: ALERT
-    row: 0
-    col: 0
-    across: 0
-  - word: LATE
+  - word: PACE
     row: 2
-    col: 5
-    across: 0
-  - word: LATER
-    row: 0
-    col: 2
+    col: 0
     across: 1
+  - word: ACHE
+    row: 3
+    col: 3
+    across: 1
+  - word: CHEAP
+    row: 0
+    col: 3
+    across: 0

@@ -12,41 +12,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: ru-090
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "\u0420\u0421\u0422\u041A\u041E\u0420\u0415"
+  letters: "\u041D\u0410\u042B\u0414\u0419\u0420\u0415"
   words:
-  - word: "\u041E\u0420\u041A\u0415\u0421\u0422\u0420"
+  - word: "\u0414\u0410\u0420\u0415\u041D\u042B\u0419"
     row: 0
     col: 0
-    across: 1
-  - word: "\u0421\u0415\u041A\u0422\u041E\u0420"
-    row: 0
-    col: 4
     across: 0
-  - word: "\u0420\u0415\u041A\u0422\u041E\u0420"
-    row: 2
-    col: 2
-    across: 1
-  - word: "\u041A\u041E\u0420\u0422"
-    row: 4
-    col: 0
-    across: 0
-  - word: "\u0420\u041E\u041A\u0415\u0420"
+  - word: "\u0420\u042B\u041D\u0414\u0410"
     row: 2
     col: 7
     across: 0
-  - word: "\u041A\u041E\u0420\u0421\u0415\u0422"
-    row: 0
+  - word: "\u041D\u0410\u0420\u0414\u042B"
+    row: 3
+    col: 4
+    across: 0
+  - word: "\u0420\u0415\u0414\u0410\u041D"
+    row: 2
     col: 2
     across: 0
-  - word: "\u041E\u0422\u0415\u041A"
-    row: 4
+  - word: "\u0414\u0420\u0410\u041D\u042B\u0419"
+    row: 0
+    col: 0
+    across: 1
+  - word: "\u0420\u0415\u0419\u0414"
+    row: 5
     col: 4
     across: 1
-  - word: "\u041E\u0421\u0422\u0415\u0420"
-    row: 5
+  - word: "\u041D\u0415\u0414\u0420\u0410"
+    row: 4
     col: 0
     across: 1
-  - word: "\u0422\u0420\u0415\u041A"
+  - word: "\u041D\u0410\u0420\u042B"
+    row: 3
+    col: 4
+    across: 1
+  - word: "\u0414\u042B\u0420\u0410"
     row: 7
-    col: 0
+    col: 3
     across: 1

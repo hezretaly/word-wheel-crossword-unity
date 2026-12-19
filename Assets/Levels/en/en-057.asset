@@ -12,33 +12,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-057
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: ACHKER
+  letters: MEARIG
   words:
-  - word: HACKER
-    row: 2
+  - word: MIRAGE
+    row: 5
     col: 0
     across: 1
-  - word: ARCH
+  - word: MARE
+    row: 3
+    col: 0
+    across: 1
+  - word: GRAM
     row: 0
-    col: 2
+    col: 0
+    across: 1
+  - word: GRIM
+    row: 0
+    col: 0
     across: 0
-  - word: RACK
+  - word: MEGA
     row: 2
-    col: 5
+    col: 3
     across: 0
-  - word: CAKE
+  - word: AIM
     row: 1
-    col: 7
-    across: 0
-  - word: ACRE
-    row: 4
     col: 4
     across: 1
-  - word: HACK
-    row: 2
-    col: 0
+  - word: IMAGE
+    row: 1
+    col: 5
     across: 0
-  - word: REACH
-    row: 0
-    col: 0
-    across: 1

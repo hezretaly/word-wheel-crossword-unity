@@ -12,45 +12,45 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-102
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: DRKRYAS
+  letters: "\xC4ILK\u015ERI"
   words:
-  - word: SARKDYR
-    row: 0
+  - word: "\u015E\xC4RIKLI"
+    row: 1
+    col: 0
+    across: 0
+  - word: "KIRI\u015E"
+    row: 1
+    col: 2
+    across: 0
+  - word: "ILI\u015E"
+    row: 6
+    col: 4
+    across: 1
+  - word: LIRIK
+    row: 3
+    col: 4
+    across: 0
+  - word: "K\xC4\u015EIR"
+    row: 5
     col: 0
     across: 1
-  - word: YKRAR
+  - word: "I\u015ELIK"
     row: 7
     col: 0
     across: 1
-  - word: DAR
-    row: 0
-    col: 4
-    across: 0
-  - word: RYSAR
-    row: 0
-    col: 2
-    across: 0
-  - word: KADR
+  - word: "I\u015EIK"
     row: 4
     col: 4
-    across: 0
-  - word: SAK
-    row: 0
-    col: 0
-    across: 0
-  - word: SARYK
-    row: 4
-    col: 0
     across: 1
-  - word: SYRDA
-    row: 2
-    col: 2
-    across: 1
-  - word: SAKY
+  - word: "I\u015EIL"
     row: 4
-    col: 0
-    across: 0
-  - word: ASYK
-    row: 2
     col: 6
     across: 0
+  - word: "\u015E\xC4RIK"
+    row: 0
+    col: 7
+    across: 0
+  - word: "K\xC4R"
+    row: 1
+    col: 2
+    across: 1

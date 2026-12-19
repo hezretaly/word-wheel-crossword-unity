@@ -12,41 +12,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-094
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "E\u015EI\xDCGNL"
+  letters: "NGLI\u015EE\xDC"
   words:
   - word: "G\xDCNE\u015ELI"
-    row: 1
-    col: 1
-    across: 1
+    row: 0
+    col: 0
+    across: 0
   - word: "G\xDCL"
-    row: 3
-    col: 5
+    row: 4
+    col: 2
     across: 1
   - word: GELIN
     row: 2
-    col: 0
+    col: 4
     across: 0
   - word: ELIN
     row: 3
-    col: 0
+    col: 4
     across: 1
   - word: "I\u015ELEN"
+    row: 6
+    col: 0
+    across: 1
+  - word: "G\xDCNI"
+    row: 0
+    col: 0
+    across: 1
+  - word: "I\u015ELE"
+    row: 5
+    col: 4
+    across: 1
+  - word: "G\xDCN"
     row: 1
     col: 7
     across: 0
-  - word: "G\xDCNI"
-    row: 0
-    col: 2
-    across: 0
-  - word: "I\u015ELE"
-    row: 5
-    col: 0
-    across: 1
-  - word: "G\xDCN"
-    row: 5
-    col: 5
-    across: 1
   - word: GEL
-    row: 0
-    col: 4
+    row: 4
+    col: 2
     across: 0

@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-079
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: MNAYHM
+  letters: ANMHMY
   words:
   - word: MYHMAN
     row: 0
-    col: 5
+    col: 6
     across: 0
   - word: YNAM
-    row: 2
-    col: 0
-    across: 0
-  - word: HANY
     row: 0
-    col: 7
+    col: 3
+    across: 1
+  - word: HANY
+    row: 1
+    col: 2
     across: 0
   - word: MANY
-    row: 2
-    col: 3
-    across: 0
+    row: 5
+    col: 4
+    across: 1
   - word: YMAM
     row: 2
+    col: 4
+    across: 0
+  - word: HAN
+    row: 3
+    col: 0
+    across: 0
+  - word: HANYM
+    row: 3
     col: 0
     across: 1
-  - word: HAN
-    row: 2
-    col: 5
-    across: 1
-  - word: HANYM
-    row: 0
-    col: 1
-    across: 1
   - word: YNHA
-    row: 4
-    col: 2
+    row: 2
+    col: 4
     across: 1

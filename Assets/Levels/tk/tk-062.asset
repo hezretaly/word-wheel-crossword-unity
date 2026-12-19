@@ -12,23 +12,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-062
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "ANMDE\xDD"
+  letters: "\xDDAMEND"
   words:
   - word: "ME\xDDDAN"
     row: 2
     col: 0
     across: 1
   - word: DEM
-    row: 2
-    col: 3
-    across: 0
-  - word: MEN
-    row: 2
+    row: 0
     col: 0
     across: 0
-  - word: DAN
+  - word: MEN
     row: 0
     col: 5
+    across: 0
+  - word: DAN
+    row: 2
+    col: 3
     across: 0
   - word: "MA\xDD"
     row: 0
@@ -38,7 +38,7 @@ MonoBehaviour:
     row: 0
     col: 0
     across: 1
-  - word: "ME\xDD"
+  - word: NEM
     row: 4
     col: 3
     across: 1

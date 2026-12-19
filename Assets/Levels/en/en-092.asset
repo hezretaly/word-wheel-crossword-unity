@@ -12,41 +12,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-092
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: OHTSIGN
+  letters: MILEATC
   words:
-  - word: HOSTING
-    row: 0
-    col: 4
-    across: 0
-  - word: NIGHT
-    row: 3
-    col: 0
-    across: 1
-  - word: THING
-    row: 0
-    col: 0
-    across: 0
-  - word: SONG
-    row: 2
-    col: 4
-    across: 1
-  - word: INTO
+  - word: CLIMATE
     row: 4
-    col: 4
-    across: 1
-  - word: HIS
-    row: 1
     col: 0
     across: 1
-  - word: NOT
+  - word: MAIL
+    row: 0
+    col: 1
+    across: 1
+  - word: METAL
+    row: 0
+    col: 1
+    across: 0
+  - word: CLAIM
     row: 2
+    col: 4
+    across: 0
+  - word: MILE
+    row: 6
+    col: 4
+    across: 1
+  - word: ICE
+    row: 1
+    col: 5
+    across: 1
+  - word: CALM
+    row: 4
+    col: 0
+    across: 0
+  - word: CAME
+    row: 1
     col: 6
     across: 0
-  - word: THIS
-    row: 0
-    col: 3
-    across: 1
-  - word: NIGHTS
-    row: 6
-    col: 2
+  - word: MELT
+    row: 7
+    col: 0
     across: 1

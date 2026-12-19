@@ -12,25 +12,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-029
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: IYARD
+  letters: AELID
   words:
-  - word: DIARY
+  - word: IDEAL
     row: 0
-    col: 1
-    across: 0
-  - word: YARD
-    row: 0
-    col: 5
-    across: 0
-  - word: DAIRY
-    row: 0
-    col: 1
-    across: 1
-  - word: RAID
-    row: 2
-    col: 0
-    across: 1
-  - word: DRY
-    row: 2
     col: 3
     across: 0
+  - word: AID
+    row: 3
+    col: 3
+    across: 1
+  - word: DIAL
+    row: 4
+    col: 0
+    across: 1
+  - word: LAD
+    row: 1
+    col: 5
+    across: 0
+  - word: LAID
+    row: 1
+    col: 0
+    across: 1

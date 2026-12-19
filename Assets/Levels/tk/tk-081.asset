@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-081
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: PAARHAT
+  letters: PAAARHT
   words:
   - word: PARAHAT
-    row: 0
-    col: 1
-    across: 0
-  - word: RAHAT
     row: 3
     col: 0
     across: 1
+  - word: RAHAT
+    row: 2
+    col: 1
+    across: 0
   - word: HAP
     row: 5
     col: 0
     across: 1
   - word: HAPA
-    row: 1
-    col: 0
-    across: 1
-  - word: TARP
-    row: 3
-    col: 4
-    across: 0
-  - word: HATA
     row: 0
     col: 3
     across: 0
+  - word: TARP
+    row: 3
+    col: 6
+    across: 0
+  - word: HATA
+    row: 3
+    col: 4
+    across: 0
   - word: HARP
-    row: 0
+    row: 6
     col: 3
     across: 1
   - word: PARH
     row: 0
-    col: 6
-    across: 0
+    col: 0
+    across: 1

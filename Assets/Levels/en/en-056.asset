@@ -12,33 +12,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-056
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: RDEGNA
+  letters: RTDESE
   words:
-  - word: DANGER
-    row: 0
-    col: 3
-    across: 0
-  - word: AGED
-    row: 0
-    col: 0
-    across: 1
-  - word: EARN
-    row: 5
-    col: 1
-    across: 1
-  - word: DRAG
+  - word: DESERT
     row: 3
-    col: 0
+    col: 2
     across: 1
-  - word: ANGER
+  - word: RESET
     row: 1
+    col: 4
+    across: 0
+  - word: STEED
+    row: 5
     col: 3
     across: 1
-  - word: GEAR
+  - word: STEER
     row: 1
-    col: 5
+    col: 0
+    across: 1
+  - word: SEED
+    row: 1
+    col: 0
     across: 0
-  - word: GRADE
+  - word: REED
     row: 0
-    col: 7
+    col: 2
+    across: 0
+  - word: DEER
+    row: 0
+    col: 6
     across: 0

@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEditor;
+using UnityEditor.Build;
 using UnityEditor.Events;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -10,11 +11,17 @@ using Unity.Scripting.LifecycleManagement;
 
 /// <summary>
 /// Tools > Build Game: imports each language's Assets/Data/<code>/levels.json into level assets,
-/// then regenerates the sprites, prefabs, Menu and Game scenes, and the build scene list.
+/// applies the app name, icon and orientation, then regenerates the sprites, prefabs, Menu
+/// and Game scenes, and the build scene list.
 /// Safe to re-run, but hand edits to the level assets and the two scenes are overwritten.
 /// </summary>
 public static class GameBuilder
 {
+    // The app's name on the home screen and in the menu title (the same in every language).
+    private const string GameName = "Söz Bul";
+    // 1024x1024, no transparency (Apple rejects icons with alpha); Unity scales it to each size.
+    private const string AppIconPath = "Assets/Images/icon.jpeg";
+
     private const string UiFolder = "Assets/UI";
     private const string LevelsFolder = "Assets/Levels";
     private const string ScenesFolder = "Assets/Scenes";
@@ -102,6 +109,7 @@ public static class GameBuilder
         EnsureFolder(LevelsFolder);
         EnsureFolder(ScenesFolder);
 
+        ApplyPlayerSettings();
         CreateLevels();
         CreateSoundLibrary();
         CreateNodePrefab();
@@ -145,6 +153,33 @@ public static class GameBuilder
         ProgressStore.Coins += 50;
         ProgressStore.Save();
         Debug.Log($"Coins: {ProgressStore.Coins}");
+    }
+
+    // ---------- App settings ----------
+
+    // Project Settings > Player: name, icon and orientation, kept here so a rebuild
+    // restores them. (The iOS bundle identifier is set by hand and left alone.)
+    private static void ApplyPlayerSettings()
+    {
+        PlayerSettings.productName = GameName;
+        // Portrait only: the layout is designed for a tall screen.
+        PlayerSettings.defaultInterfaceOrientation = UIOrientation.Portrait;
+
+        if (AssetImporter.GetAtPath(AppIconPath) is TextureImporter importer
+            && (importer.textureCompression != TextureImporterCompression.Uncompressed || importer.mipmapEnabled))
+        {
+            importer.textureCompression = TextureImporterCompression.Uncompressed; // icons are resampled per size; keep full quality
+            importer.mipmapEnabled = false;
+            importer.SaveAndReimport();
+        }
+        var icon = AssetDatabase.LoadAssetAtPath<Texture2D>(AppIconPath);
+        if (icon == null)
+        {
+            Debug.LogWarning($"No app icon at {AppIconPath}.");
+            return;
+        }
+        // The "Default Icon": every platform without its own override (iOS here) uses it.
+        PlayerSettings.SetIcons(NamedBuildTarget.Unknown, new[] { icon }, IconKind.Any);
     }
 
     // ---------- Levels ----------
@@ -412,7 +447,7 @@ public static class GameBuilder
         // Home: title, progress, a small Levels button, and the big Start button
         var titleObj = CreateUIObject("Title", bgObj.transform);
         Place(titleObj, new Vector2(0.5f, 0.68f), new Vector2(1000, 200));
-        AddText(titleObj, "Word Wheel", 120, FontStyles.Bold, TextColor);
+        AddText(titleObj, GameName, 120, FontStyles.Bold, TextColor);
 
         var progressObj = CreateUIObject("Progress", bgObj.transform);
         Place(progressObj, new Vector2(0.5f, 0.59f), new Vector2(900, 80));

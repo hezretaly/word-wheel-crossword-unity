@@ -12,25 +12,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-037
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: INRMO
+  letters: AFOLT
   words:
-  - word: MINOR
+  - word: FLOAT
     row: 0
-    col: 4
+    col: 3
     across: 0
-  - word: IRON
-    row: 2
-    col: 1
+  - word: FLAT
+    row: 4
+    col: 0
     across: 1
-  - word: NOR
+  - word: FAT
     row: 0
-    col: 2
+    col: 5
     across: 0
-  - word: MIN
+  - word: LOFT
+    row: 2
+    col: 2
+    across: 1
+  - word: LOAF
     row: 0
     col: 0
     across: 1
-  - word: ION
-    row: 2
-    col: 1
-    across: 0

@@ -12,45 +12,45 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-103
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: RNIGABA
+  letters: ECEPSIL
   words:
-  - word: BARGAIN
-    row: 1
-    col: 2
-    across: 0
-  - word: BANG
-    row: 4
-    col: 4
-    across: 0
-  - word: BRAIN
-    row: 2
-    col: 0
-    across: 1
-  - word: BAN
-    row: 0
-    col: 4
-    across: 0
-  - word: BAG
-    row: 3
-    col: 5
-    across: 1
-  - word: BRING
-    row: 2
-    col: 0
-    across: 0
-  - word: GRAB
+  - word: ECLIPSE
     row: 7
-    col: 4
+    col: 0
     across: 1
-  - word: AGAIN
-    row: 5
+  - word: PIECE
+    row: 3
+    col: 0
+    across: 0
+  - word: SLIP
+    row: 3
     col: 2
     across: 1
-  - word: BIG
+  - word: CLIP
     row: 0
+    col: 7
+    across: 0
+  - word: EPIC
+    row: 5
     col: 4
     across: 1
-  - word: BARN
-    row: 2
+  - word: PEEL
+    row: 1
+    col: 4
+    across: 1
+  - word: LICE
+    row: 4
     col: 6
+    across: 0
+  - word: PILES
+    row: 0
+    col: 0
+    across: 1
+  - word: SPIEL
+    row: 3
+    col: 2
+    across: 0
+  - word: SPLICE
+    row: 0
+    col: 4
     across: 0

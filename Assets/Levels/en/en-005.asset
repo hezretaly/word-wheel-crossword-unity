@@ -12,17 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-005
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: DIAE
+  letters: IRAN
   words:
-  - word: IDEA
+  - word: RAIN
     row: 0
     col: 0
     across: 1
-  - word: AID
-    row: 0
-    col: 3
-    across: 0
-  - word: DIE
+  - word: AIR
     row: 0
     col: 1
     across: 0
+  - word: RAN
+    row: 2
+    col: 1
+    across: 1

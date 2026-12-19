@@ -12,29 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-041
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: ADHSE
+  letters: PIRPE
   words:
-  - word: SHADE
+  - word: PIPER
+    row: 0
+    col: 2
+    across: 1
+  - word: PREP
+    row: 1
+    col: 0
+    across: 0
+  - word: PIER
+    row: 0
+    col: 4
+    across: 0
+  - word: PIPE
+    row: 0
+    col: 2
+    across: 0
+  - word: RIP
     row: 2
-    col: 2
-    across: 1
-  - word: SHED
-    row: 0
-    col: 0
-    across: 0
-  - word: DASH
-    row: 0
-    col: 2
-    across: 0
-  - word: SAD
-    row: 0
     col: 0
     across: 1
-  - word: HEAD
+  - word: RIPE
     row: 0
-    col: 4
+    col: 6
     across: 0
-  - word: HAD
-    row: 0
-    col: 4
-    across: 1

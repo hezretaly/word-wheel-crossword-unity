@@ -12,29 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-055
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: RWSHEO
+  letters: GVLARE
   words:
-  - word: SHOWER
+  - word: GRAVEL
     row: 0
+    col: 1
+    across: 0
+  - word: GAVEL
+    row: 0
+    col: 6
+    across: 0
+  - word: RAVE
+    row: 3
     col: 3
-    across: 0
-  - word: WORSE
-    row: 5
-    col: 1
     across: 1
-  - word: HERO
+  - word: RAGE
     row: 2
+    col: 4
+    across: 0
+  - word: GLARE
+    row: 5
     col: 0
     across: 1
-  - word: WHOSE
-    row: 1
-    col: 5
-    across: 0
-  - word: HOSE
+  - word: GEAR
     row: 0
     col: 1
     across: 1
-  - word: SHOW
-    row: 1
-    col: 0
-    across: 0

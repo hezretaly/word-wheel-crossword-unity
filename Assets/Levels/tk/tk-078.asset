@@ -12,20 +12,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-078
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "TKA\u015ELY"
+  letters: "KTA\u015EYL"
   words:
   - word: "\u015EATLYK"
-    row: 3
-    col: 2
-    across: 1
-  - word: ATYL
     row: 0
-    col: 2
+    col: 5
+    across: 0
+  - word: ATYL
+    row: 4
+    col: 3
     across: 1
   - word: "ATY\u015E"
     row: 0
     col: 2
-    across: 0
+    across: 1
   - word: "A\u015EYK"
     row: 0
     col: 7
@@ -33,16 +33,16 @@ MonoBehaviour:
   - word: "\u015EAT"
     row: 1
     col: 0
-    across: 1
+    across: 0
   - word: ALTY
-    row: 2
-    col: 5
+    row: 0
+    col: 2
     across: 0
   - word: ALT
-    row: 3
-    col: 3
-    across: 0
+    row: 2
+    col: 0
+    across: 1
   - word: ATLY
-    row: 5
-    col: 2
+    row: 2
+    col: 4
     across: 1

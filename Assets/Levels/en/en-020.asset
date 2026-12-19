@@ -12,21 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-020
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: KINS
+  letters: MPAL
   words:
-  - word: SINK
-    row: 3
+  - word: LAMP
+    row: 0
     col: 0
     across: 1
-  - word: SKIN
+  - word: PAL
+    row: 2
+    col: 2
+    across: 1
+  - word: MAP
     row: 0
     col: 2
     across: 0
-  - word: INK
-    row: 1
-    col: 0
-    across: 1
-  - word: SIN
+  - word: LAP
     row: 0
-    col: 2
-    across: 1
+    col: 0
+    across: 0

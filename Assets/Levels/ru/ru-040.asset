@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: ru-040
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "\u041A\u0418\u0411\u041B\u041E"
+  letters: "\u041E\u0418\u041A\u041B\u0411"
   words:
   - word: "\u041E\u0411\u041B\u0418\u041A"
     row: 0
@@ -31,9 +31,9 @@ MonoBehaviour:
     col: 0
     across: 0
   - word: "\u0418\u0411\u041E"
-    row: 3
-    col: 3
-    across: 1
+    row: 1
+    col: 5
+    across: 0
   - word: "\u041B\u0418\u0411\u041E"
     row: 0
     col: 0

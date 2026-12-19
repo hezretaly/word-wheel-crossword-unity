@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-083
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: REEAHTT
+  letters: ECETARR
   words:
-  - word: THEATER
+  - word: TERRACE
     row: 0
-    col: 5
+    col: 0
     across: 0
-  - word: THEATRE
+  - word: ERECT
     row: 0
-    col: 1
-    across: 1
-  - word: TREAT
-    row: 2
     col: 3
     across: 1
-  - word: THREAT
+  - word: CATERER
+    row: 1
+    col: 2
+    across: 0
+  - word: CATER
     row: 0
+    col: 6
+    across: 0
+  - word: RARE
+    row: 2
+    col: 4
+    across: 0
+  - word: CREATE
+    row: 7
     col: 1
-    across: 0
-  - word: THREE
-    row: 2
-    col: 7
-    across: 0
-  - word: TEETH
-    row: 2
-    col: 3
-    across: 0
-  - word: HERE
-    row: 3
+    across: 1
+  - word: CAREER
+    row: 5
     col: 0
     across: 1
-  - word: THERE
-    row: 5
-    col: 3
+  - word: RETRACE
+    row: 3
+    col: 0
     across: 1

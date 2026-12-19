@@ -12,29 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-050
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: MEALC
+  letters: EIGRD
   words:
-  - word: CAMEL
+  - word: RIDGE
     row: 0
-    col: 3
+    col: 2
     across: 0
-  - word: CAME
-    row: 1
+  - word: GRID
+    row: 0
     col: 0
     across: 0
-  - word: MALE
+  - word: DIG
     row: 3
     col: 0
     across: 1
-  - word: MEAL
-    row: 2
-    col: 3
+  - word: RIDE
+    row: 0
+    col: 2
     across: 1
-  - word: CALM
-    row: 0
-    col: 6
+  - word: RED
+    row: 2
+    col: 4
     across: 0
-  - word: LACE
-    row: 0
-    col: 1
+  - word: DIRE
+    row: 2
+    col: 2
     across: 1

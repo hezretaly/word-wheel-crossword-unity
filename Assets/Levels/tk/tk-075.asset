@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-075
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "\xC7RZAAP"
+  letters: ZMIEKS
   words:
-  - word: "\xC7APRAZ"
+  - word: KEMSIZ
+    row: 3
+    col: 1
+    across: 1
+  - word: SEMIZ
+    row: 6
+    col: 0
+    across: 1
+  - word: EKIZ
+    row: 0
+    col: 6
+    across: 0
+  - word: MIZE
     row: 0
     col: 2
     across: 0
-  - word: "\xC7ARP"
-    row: 0
-    col: 4
-    across: 1
-  - word: ZARP
+  - word: ESKIZ
     row: 2
-    col: 7
-    across: 0
-  - word: "\xC7APAR"
-    row: 0
     col: 4
     across: 0
-  - word: PARZ
-    row: 2
-    col: 4
-    across: 1
-  - word: "PAR\xC7A"
-    row: 3
-    col: 0
-    across: 1
-  - word: "\xC7ARA"
-    row: 1
-    col: 1
-    across: 1
-  - word: APAR
-    row: 2
+  - word: KEM
+    row: 0
     col: 0
     across: 0
+  - word: MIS
+    row: 4
+    col: 0
+    across: 0
+  - word: KEMIS
+    row: 0
+    col: 0
+    across: 1

@@ -12,21 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-016
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: GEAT
+  letters: YSAE
   words:
-  - word: GATE
+  - word: EASY
     row: 0
-    col: 2
+    col: 1
     across: 0
-  - word: AGE
-    row: 3
+  - word: SAY
+    row: 2
+    col: 1
+    across: 1
+  - word: YES
+    row: 0
     col: 0
     across: 1
-  - word: GET
-    row: 0
-    col: 2
-    across: 1
-  - word: TAG
-    row: 2
-    col: 2
-    across: 1
+  - word: AYE
+    row: 1
+    col: 3
+    across: 0

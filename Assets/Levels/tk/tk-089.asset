@@ -12,41 +12,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-089
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "LKI\xC7NEI"
+  letters: HNWALOA
   words:
-  - word: "IN\xC7ELIK"
-    row: 1
-    col: 2
+  - word: HOWALAN
+    row: 0
+    col: 1
     across: 0
-  - word: NIKEL
-    row: 2
-    col: 0
-    across: 0
-  - word: "NI\xC7IK"
-    row: 1
-    col: 7
-    across: 0
-  - word: "IKILEN\xC7"
-    row: 7
+  - word: HOWLA
+    row: 0
     col: 1
     across: 1
-  - word: "IN\xC7EL"
+  - word: HAWA
     row: 3
     col: 0
     across: 1
-  - word: INIL
-    row: 0
-    col: 4
+  - word: AHAL
+    row: 3
+    col: 3
     across: 0
-  - word: KINE
+  - word: AHWAL
     row: 0
+    col: 5
+    across: 0
+  - word: NAHAL
+    row: 1
+    col: 7
+    across: 0
+  - word: HALWA
+    row: 4
     col: 3
     across: 1
-  - word: "LEN\xC7"
+  - word: LAWA
     row: 5
-    col: 2
+    col: 0
     across: 1
-  - word: INLI
+  - word: OWNA
     row: 2
     col: 4
     across: 1

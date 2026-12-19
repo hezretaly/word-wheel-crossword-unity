@@ -12,45 +12,45 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-104
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: VCOERDI
+  letters: MOLRGEN
   words:
-  - word: DIVORCE
-    row: 1
-    col: 2
-    across: 0
-  - word: OVER
-    row: 7
-    col: 4
-    across: 1
-  - word: VIDEO
-    row: 1
-    col: 0
-    across: 1
-  - word: CODE
-    row: 3
-    col: 4
-    across: 1
-  - word: VOICE
-    row: 0
-    col: 4
-    across: 0
-  - word: VOID
-    row: 0
-    col: 4
-    across: 1
-  - word: RICE
-    row: 6
-    col: 0
-    across: 1
-  - word: DICE
+  - word: MONGREL
     row: 0
     col: 7
     across: 0
-  - word: COVE
-    row: 4
-    col: 1
+  - word: LONG
+    row: 7
+    col: 0
     across: 1
-  - word: DROVE
-    row: 3
-    col: 6
+  - word: GONE
+    row: 5
+    col: 4
+    across: 1
+  - word: LEG
+    row: 0
+    col: 5
     across: 0
+  - word: NOEL
+    row: 4
+    col: 5
+    across: 0
+  - word: OGRE
+    row: 4
+    col: 0
+    across: 1
+  - word: GNOME
+    row: 0
+    col: 3
+    across: 0
+  - word: GOLEM
+    row: 0
+    col: 3
+    across: 1
+  - word: MOREL
+    row: 3
+    col: 0
+    across: 0
+  - word: MORGEN
+    row: 2
+    col: 2
+    across: 1

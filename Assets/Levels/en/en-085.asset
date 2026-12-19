@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-085
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: EVGLOTA
+  letters: TRSIANA
   words:
-  - word: VOLTAGE
-    row: 3
+  - word: ARTISAN
+    row: 0
+    col: 2
+    across: 0
+  - word: SATIN
+    row: 2
     col: 0
     across: 1
-  - word: VAT
-    row: 5
-    col: 2
+  - word: TIARA
+    row: 0
+    col: 0
     across: 1
-  - word: GAVE
-    row: 0
-    col: 1
+  - word: ARIA
+    row: 4
+    col: 5
+    across: 0
+  - word: SARI
+    row: 7
+    col: 4
     across: 1
-  - word: VOLT
-    row: 0
-    col: 3
-    across: 0
-  - word: VOTE
-    row: 0
-    col: 6
-    across: 0
-  - word: OVAL
+  - word: STAIR
     row: 2
     col: 0
     across: 0
-  - word: ALTO
-    row: 3
-    col: 4
+  - word: STAIN
+    row: 0
+    col: 7
     across: 0
-  - word: LOVE
-    row: 3
+  - word: STRAIN
+    row: 4
     col: 2
-    across: 0
+    across: 1

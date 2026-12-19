@@ -12,19 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-058
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "YK\xDDRDA"
+  letters: "YRKDA\xDD"
   words:
   - word: "\xDDAKDYR"
     row: 0
     col: 3
     across: 0
   - word: ADYK
-    row: 1
-    col: 3
-    across: 1
+    row: 0
+    col: 5
+    across: 0
   - word: YRAK
     row: 0
-    col: 0
+    col: 7
     across: 0
   - word: "\xDDARYK"
     row: 5
@@ -35,10 +35,10 @@ MonoBehaviour:
     col: 0
     across: 1
   - word: AKDYR
-    row: 0
-    col: 6
-    across: 0
-  - word: DARY
-    row: 3
+    row: 1
     col: 3
     across: 1
+  - word: DARY
+    row: 1
+    col: 0
+    across: 0

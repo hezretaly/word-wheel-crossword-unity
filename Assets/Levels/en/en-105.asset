@@ -12,45 +12,45 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-105
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: ETRIONU
+  letters: TALLBSA
   words:
-  - word: ROUTINE
-    row: 5
-    col: 1
-    across: 1
-  - word: INTRO
+  - word: BALLAST
     row: 1
+    col: 4
+    across: 0
+  - word: ALBA
+    row: 3
+    col: 1
+    across: 0
+  - word: ATLAS
+    row: 7
+    col: 3
+    across: 1
+  - word: SLAB
+    row: 0
+    col: 0
+    across: 0
+  - word: BASALT
+    row: 3
+    col: 0
+    across: 1
+  - word: BASAL
+    row: 5
+    col: 3
+    across: 1
+  - word: BATS
+    row: 1
+    col: 4
+    across: 1
+  - word: ALAS
+    row: 0
     col: 2
     across: 0
-  - word: OUTER
-    row: 2
+  - word: STALL
+    row: 1
     col: 7
     across: 0
-  - word: INTER
-    row: 3
-    col: 4
-    across: 0
-  - word: TUNE
+  - word: STAB
     row: 0
-    col: 4
-    across: 1
-  - word: TONER
-    row: 7
-    col: 0
-    across: 1
-  - word: UNTO
-    row: 0
-    col: 5
-    across: 0
-  - word: TRIO
-    row: 3
-    col: 2
-    across: 1
-  - word: TUNER
-    row: 0
-    col: 0
-    across: 0
-  - word: UNIT
-    row: 1
     col: 0
     across: 1

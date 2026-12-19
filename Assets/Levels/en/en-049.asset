@@ -12,29 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-049
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: SALEF
+  letters: ORTNH
   words:
-  - word: FALSE
+  - word: THORN
+    row: 0
+    col: 4
+    across: 0
+  - word: NOR
+    row: 2
+    col: 6
+    across: 0
+  - word: NORTH
     row: 0
     col: 1
     across: 0
-  - word: SAFE
-    row: 3
+  - word: HORN
+    row: 4
     col: 1
     across: 1
-  - word: SELF
-    row: 0
-    col: 3
-    across: 0
-  - word: SALE
+  - word: HOT
     row: 1
     col: 0
     across: 1
-  - word: SEAL
-    row: 0
+  - word: TORN
+    row: 2
     col: 3
     across: 1
-  - word: LEAF
-    row: 0
-    col: 6
-    across: 0

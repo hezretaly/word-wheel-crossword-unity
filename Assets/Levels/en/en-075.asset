@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-075
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: EYEFLR
+  letters: AERCNP
   words:
-  - word: FREELY
-    row: 0
+  - word: PRANCE
+    row: 4
+    col: 0
+    across: 1
+  - word: PACER
+    row: 1
     col: 5
     across: 0
-  - word: REEL
+  - word: PECAN
     row: 0
     col: 3
     across: 0
-  - word: REEF
+  - word: CAPER
     row: 2
     col: 0
     across: 0
-  - word: FLYER
-    row: 3
-    col: 2
-    across: 1
-  - word: FLY
-    row: 0
-    col: 5
-    across: 1
-  - word: FEE
-    row: 3
-    col: 2
-    across: 0
-  - word: EYE
-    row: 1
-    col: 1
-    across: 1
-  - word: FEEL
-    row: 5
+  - word: RECAP
+    row: 6
     col: 0
+    across: 1
+  - word: REAP
+    row: 0
+    col: 0
+    across: 1
+  - word: PEAR
+    row: 1
+    col: 7
+    across: 0
+  - word: CRANE
+    row: 2
+    col: 3
     across: 1

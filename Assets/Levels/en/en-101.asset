@@ -12,45 +12,45 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-101
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: ADSEIVD
+  letters: NBEUSMA
   words:
-  - word: ADVISED
-    row: 2
-    col: 0
-    across: 1
-  - word: ASIDE
-    row: 0
-    col: 2
-    across: 1
-  - word: ADVISE
-    row: 0
-    col: 2
-    across: 0
-  - word: DAD
-    row: 2
-    col: 6
-    across: 0
-  - word: SAVED
-    row: 4
-    col: 2
-    across: 1
-  - word: VISA
-    row: 4
-    col: 4
-    across: 0
-  - word: VIA
+  - word: SUNBEAM
     row: 7
+    col: 0
+    across: 1
+  - word: MUSE
+    row: 5
+    col: 3
+    across: 1
+  - word: AMUSE
+    row: 1
+    col: 3
+    across: 1
+  - word: BEAU
+    row: 0
+    col: 7
+    across: 0
+  - word: NUMB
+    row: 0
+    col: 0
+    across: 1
+  - word: BEAN
+    row: 3
     col: 2
     across: 1
-  - word: SAVE
-    row: 1
-    col: 0
+  - word: MENU
+    row: 4
+    col: 1
     across: 0
-  - word: SAID
-    row: 6
+  - word: ABUSE
+    row: 3
     col: 4
-    across: 1
-  - word: ADD
-    row: 5
-    col: 7
+    across: 0
+  - word: BASE
+    row: 0
+    col: 3
+    across: 0
+  - word: USE
+    row: 0
+    col: 1
     across: 0

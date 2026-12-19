@@ -12,45 +12,45 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-099
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: LKEMRIT
+  letters: "\u015EGAGRUA"
   words:
-  - word: METRLIK
-    row: 7
+  - word: "GARAGU\u015E"
+    row: 0
     col: 1
     across: 1
-  - word: RITM
-    row: 4
+  - word: "GU\u015EA"
+    row: 0
     col: 1
     across: 0
-  - word: KERT
-    row: 4
+  - word: GARGA
+    row: 2
     col: 3
-    across: 0
-  - word: MEKIR
+    across: 1
+  - word: "GUR\u015EA"
     row: 0
     col: 5
     across: 0
-  - word: MERTLIK
-    row: 1
+  - word: "A\u015EGAR"
+    row: 2
     col: 7
     across: 0
-  - word: ITER
-    row: 5
-    col: 1
-    across: 1
-  - word: LITR
+  - word: "GA\u015EA"
     row: 3
-    col: 4
+    col: 0
     across: 1
-  - word: TELIM
-    row: 0
-    col: 1
+  - word: "\u015EAR"
+    row: 6
+    col: 5
     across: 1
-  - word: ERIK
-    row: 0
-    col: 2
+  - word: "GU\u015E"
+    row: 5
+    col: 0
     across: 0
-  - word: EKIL
+  - word: "GARA\u015E"
     row: 2
+    col: 3
+    across: 0
+  - word: GUGAR
+    row: 5
     col: 0
     across: 1

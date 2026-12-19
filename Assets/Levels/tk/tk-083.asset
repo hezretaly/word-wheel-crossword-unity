@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-083
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "LYOA\xDD\xC7G"
+  letters: "L\xC7AY\xDDGO"
   words:
   - word: "\xDDOLAG\xC7Y"
-    row: 0
-    col: 4
-    across: 0
+    row: 4
+    col: 0
+    across: 1
   - word: "\xC7A\xDDYL"
     row: 6
-    col: 1
+    col: 0
     across: 1
   - word: "GO\xC7"
-    row: 0
-    col: 2
-    across: 0
-  - word: "GO\xDDY"
     row: 2
     col: 0
+    across: 1
+  - word: "GO\xDDY"
+    row: 1
+    col: 6
     across: 0
   - word: "\xC7YG"
     row: 0
     col: 0
-    across: 1
+    across: 0
   - word: "\xDDOGAL"
-    row: 4
-    col: 2
-    across: 1
-  - word: "GA\xC7YL"
     row: 2
-    col: 0
-    across: 1
+    col: 4
+    across: 0
+  - word: "GA\xC7YL"
+    row: 0
+    col: 2
+    across: 0
   - word: "\xC7AGYL"
     row: 0
-    col: 6
-    across: 0
+    col: 0
+    across: 1

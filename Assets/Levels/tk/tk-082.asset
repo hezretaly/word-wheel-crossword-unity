@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-082
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "M\xC7IDIRE"
+  letters: "\xC7EIRIMD"
   words:
   - word: "DEMIR\xC7I"
     row: 0
-    col: 3
+    col: 6
     across: 0
   - word: EMDIR
-    row: 0
-    col: 1
+    row: 3
+    col: 3
     across: 1
   - word: "\xC7EM"
     row: 4
     col: 1
     across: 0
   - word: "I\xC7ERI"
+    row: 1
+    col: 3
+    across: 0
+  - word: "I\xC7IM"
+    row: 6
+    col: 4
+    across: 1
+  - word: "I\xC7IR"
     row: 4
     col: 0
     across: 1
-  - word: "I\xC7IM"
-    row: 2
-    col: 0
-    across: 1
-  - word: "I\xC7IR"
-    row: 6
-    col: 3
-    across: 1
   - word: RIM
     row: 0
-    col: 5
+    col: 1
     across: 0
   - word: DIRI
     row: 1
     col: 0
-    across: 0
+    across: 1

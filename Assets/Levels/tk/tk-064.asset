@@ -12,15 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-064
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "OKAT\xDDN"
+  letters: "OT\xDDANK"
   words:
   - word: "TO\xDDNAK"
-    row: 0
-    col: 6
-    across: 0
+    row: 2
+    col: 2
+    across: 1
   - word: NOKAT
     row: 0
-    col: 2
+    col: 1
     across: 1
   - word: OKAT
     row: 2
@@ -31,13 +31,13 @@ MonoBehaviour:
     col: 0
     across: 0
   - word: TANK
-    row: 5
-    col: 3
-    across: 1
+    row: 0
+    col: 5
+    across: 0
   - word: "TOKA\xDD"
-    row: 2
-    col: 2
-    across: 1
+    row: 0
+    col: 7
+    across: 0
   - word: "O\xDDNA"
     row: 4
     col: 0

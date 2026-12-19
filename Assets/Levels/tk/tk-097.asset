@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-097
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "AYLY\xDDG\u015E"
+  letters: "YY\xDDALG\u015E"
   words:
   - word: "\xDDAGY\u015ELY"
     row: 0
@@ -31,16 +31,16 @@ MonoBehaviour:
     col: 7
     across: 0
   - word: "\xDDAGY\u015E"
-    row: 6
-    col: 1
+    row: 1
+    col: 3
     across: 1
   - word: "GY\u015E"
     row: 0
-    col: 0
-    across: 1
+    col: 6
+    across: 0
   - word: "\xDDA\u015EYL"
-    row: 1
-    col: 3
+    row: 6
+    col: 1
     across: 1
   - word: "\xDDAG\u015EY"
     row: 3

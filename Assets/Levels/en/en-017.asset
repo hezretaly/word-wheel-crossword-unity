@@ -12,21 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-017
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: TRPO
+  letters: SOTP
   words:
-  - word: PORT
-    row: 0
-    col: 1
-    across: 1
-  - word: PRO
-    row: 0
-    col: 1
-    across: 0
-  - word: TOP
-    row: 0
-    col: 4
-    across: 0
-  - word: POT
+  - word: SPOT
     row: 2
     col: 0
     across: 1
+  - word: TOP
+    row: 0
+    col: 1
+    across: 0
+  - word: STOP
+    row: 0
+    col: 0
+    across: 1
+  - word: POT
+    row: 0
+    col: 3
+    across: 0

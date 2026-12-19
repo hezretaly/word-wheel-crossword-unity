@@ -12,41 +12,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-098
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "AA\u0147RGKY"
+  letters: "KAYAGR\u0147"
   words:
   - word: "GARA\u0147KY"
     row: 0
-    col: 0
+    col: 3
     across: 0
   - word: AKAR
-    row: 2
-    col: 4
-    across: 1
+    row: 0
+    col: 6
+    across: 0
   - word: "GYRA\u0147"
-    row: 1
-    col: 2
+    row: 2
+    col: 1
     across: 0
   - word: "A\u0147RYK"
-    row: 3
+    row: 6
     col: 0
     across: 1
   - word: GYR
-    row: 1
-    col: 2
+    row: 5
+    col: 5
     across: 1
   - word: "A\u0147RY"
-    row: 5
-    col: 4
-    across: 1
+    row: 3
+    col: 7
+    across: 0
   - word: AGYRA
-    row: 2
-    col: 6
-    across: 0
+    row: 3
+    col: 3
+    across: 1
   - word: ARAK
-    row: 0
-    col: 4
-    across: 0
+    row: 1
+    col: 3
+    across: 1
   - word: AGYR
-    row: 0
-    col: 4
+    row: 2
+    col: 0
     across: 1

@@ -12,17 +12,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-008
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: KIDS
+  letters: DLAE
   words:
-  - word: DISK
-    row: 1
+  - word: LEAD
+    row: 2
     col: 0
     across: 1
-  - word: SKI
+  - word: DEAL
+    row: 0
+    col: 0
+    across: 1
+  - word: LED
     row: 0
     col: 3
-    across: 0
-  - word: KID
-    row: 0
-    col: 1
     across: 0

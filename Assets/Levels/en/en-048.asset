@@ -12,29 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-048
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: WHROT
+  letters: ATIRL
   words:
-  - word: WORTH
-    row: 0
-    col: 5
-    across: 0
-  - word: ROW
-    row: 4
-    col: 1
-    across: 1
-  - word: TWO
-    row: 0
-    col: 1
-    across: 0
-  - word: HOW
+  - word: TRAIL
     row: 2
     col: 0
     across: 1
-  - word: WHO
-    row: 2
-    col: 2
-    across: 0
-  - word: THROW
+  - word: TAIL
     row: 0
-    col: 1
+    col: 3
+    across: 1
+  - word: LIT
+    row: 0
+    col: 0
+    across: 0
+  - word: LIAR
+    row: 0
+    col: 6
+    across: 0
+  - word: TRIAL
+    row: 0
+    col: 3
+    across: 0
+  - word: RAIL
+    row: 4
+    col: 0
     across: 1

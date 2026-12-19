@@ -12,41 +12,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-097
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: UREACLN
+  letters: RBIOATL
   words:
-  - word: NUCLEAR
-    row: 0
+  - word: ORBITAL
+    row: 1
     col: 3
     across: 0
-  - word: CLEAN
+  - word: ORAL
     row: 0
-    col: 5
-    across: 0
-  - word: RULE
-    row: 4
-    col: 0
+    col: 4
     across: 1
-  - word: CLEAR
+  - word: LAIR
     row: 0
-    col: 0
-    across: 0
-  - word: LEARN
-    row: 3
-    col: 3
-    across: 1
-  - word: CURE
-    row: 6
-    col: 1
-    across: 1
-  - word: CAN
-    row: 0
-    col: 5
-    across: 1
-  - word: UNCLE
-    row: 2
     col: 7
     across: 0
-  - word: CLAN
-    row: 0
+  - word: ABORT
+    row: 6
+    col: 3
+    across: 1
+  - word: TAILOR
+    row: 4
+    col: 1
+    across: 1
+  - word: BOAR
+    row: 2
     col: 0
     across: 1
+  - word: RATIO
+    row: 0
+    col: 5
+    across: 0
+  - word: BOIL
+    row: 7
+    col: 0
+    across: 1
+  - word: BOLT
+    row: 1
+    col: 1
+    across: 0

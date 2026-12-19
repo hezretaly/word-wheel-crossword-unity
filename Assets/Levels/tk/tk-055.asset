@@ -12,29 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-055
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "\xDDADAKN"
+  letters: "ESE\u015ELP"
   words:
-  - word: "\xDDANDAK"
-    row: 0
-    col: 0
-    across: 1
-  - word: DANA
-    row: 4
+  - word: "SEPLE\u015E"
+    row: 1
     col: 1
     across: 1
-  - word: "\xDDAK"
-    row: 1
-    col: 6
-    across: 0
-  - word: "\xDDADA"
+  - word: SEP
     row: 2
-    col: 3
-    across: 1
-  - word: "\xDDAKA"
-    row: 0
     col: 0
     across: 0
-  - word: "DA\xDDAN"
+  - word: PESEL
     row: 0
-    col: 3
+    col: 2
+    across: 0
+  - word: ESEL
+    row: 3
+    col: 0
+    across: 1
+  - word: PES
+    row: 4
+    col: 4
+    across: 1
+  - word: "\u015EELPE"
+    row: 0
+    col: 5
     across: 0

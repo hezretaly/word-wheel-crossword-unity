@@ -12,29 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: en-039
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: ILDVE
+  letters: PALNE
   words:
-  - word: LIVED
+  - word: PANEL
     row: 0
-    col: 1
+    col: 2
+    across: 1
+  - word: LEAP
+    row: 0
+    col: 0
     across: 0
-  - word: EVIL
+  - word: PLEA
+    row: 3
+    col: 0
+    across: 1
+  - word: PALE
+    row: 0
+    col: 2
+    across: 0
+  - word: LEAN
     row: 0
     col: 6
     across: 0
-  - word: DEVIL
-    row: 4
-    col: 1
-    across: 1
-  - word: LED
+  - word: NAP
     row: 0
-    col: 3
+    col: 4
     across: 0
-  - word: DIVE
-    row: 1
-    col: 0
-    across: 1
-  - word: LIVE
-    row: 0
-    col: 3
-    across: 1

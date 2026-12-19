@@ -12,37 +12,37 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-073
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: "T\xC7EKIL"
+  letters: "NLEEK\xC7"
   words:
-  - word: "KI\xC7ELT"
+  - word: "EKLEN\xC7"
     row: 0
     col: 1
     across: 0
-  - word: "\xC7ETI"
-    row: 3
+  - word: "\xC7ENE"
+    row: 0
     col: 0
     across: 1
-  - word: "\xC7ILE"
-    row: 1
-    col: 0
-    across: 1
-  - word: "E\xC7IL"
-    row: 2
+  - word: "EN\xC7E"
+    row: 0
     col: 6
     across: 0
-  - word: "\xC7ETKI"
-    row: 0
+  - word: EKLEN
+    row: 3
     col: 3
     across: 1
-  - word: ETLI
-    row: 5
+  - word: "LEN\xC7"
+    row: 1
+    col: 4
+    across: 1
+  - word: ELEK
+    row: 2
     col: 0
     across: 1
-  - word: "\xC7EKI"
-    row: 0
-    col: 3
-    across: 0
-  - word: "KI\xC7EL"
+  - word: "KE\xC7E"
     row: 2
     col: 3
+    across: 0
+  - word: "\xC7LEN"
+    row: 5
+    col: 1
     across: 1

@@ -12,41 +12,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
   m_Name: tk-088
   m_EditorClassIdentifier: Assembly-CSharp::LevelData
-  letters: AHALOWN
+  letters: LOMRNAA
   words:
-  - word: HOWALAN
+  - word: NORMALA
     row: 7
     col: 0
     across: 1
-  - word: HOWLA
-    row: 3
-    col: 3
-    across: 0
-  - word: HAWA
-    row: 0
-    col: 2
-    across: 0
-  - word: ANHA
-    row: 0
-    col: 0
-    across: 1
-  - word: AHAL
-    row: 0
-    col: 0
-    across: 0
-  - word: AHWAL
-    row: 3
-    col: 2
-    across: 1
-  - word: NAHAL
-    row: 0
+  - word: NORMAL
+    row: 2
     col: 5
     across: 0
-  - word: HALWA
+  - word: MORAL
+    row: 4
+    col: 3
+    across: 1
+  - word: MARAL
+    row: 0
+    col: 7
+    across: 0
+  - word: NORMA
+    row: 1
+    col: 3
+    across: 0
+  - word: ARMAN
+    row: 3
+    col: 0
+    across: 0
+  - word: OLAM
+    row: 0
+    col: 4
+    across: 1
+  - word: MALA
     row: 5
     col: 0
     across: 1
-  - word: LAWA
+  - word: AMAN
     row: 1
-    col: 4
+    col: 0
     across: 1

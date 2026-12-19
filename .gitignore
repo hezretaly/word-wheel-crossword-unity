@@ -47,3 +47,7 @@ ignore.conf
 
 # macOS
 .DS_Store
+
+# Level generator output (previews, compiled spellcheck helper)
+/Tools/LevelGen/out/
+__pycache__/

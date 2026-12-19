@@ -1,0 +1,4567 @@
+{
+ "levels": [
+  {
+   "letters": "TÝA",
+   "words": [
+    {
+     "word": "AÝT",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "TAÝ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÝAT",
+     "row": 0,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "RGAA",
+   "words": [
+    {
+     "word": "GARA",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GAR",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "AGA",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "GAÇA",
+   "words": [
+    {
+     "word": "AGAÇ",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÇAGA",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "GAÇ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "AALM",
+   "words": [
+    {
+     "word": "ALMA",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "MAL",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "AMAL",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "AYRÝ",
+   "words": [
+    {
+     "word": "AÝYR",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ÝARY",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "AÝRY",
+     "row": 2,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "AÝAS",
+   "words": [
+    {
+     "word": "ÝASA",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AÝA",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "SAÝ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ŞHAA",
+   "words": [
+    {
+     "word": "ŞAHA",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ŞAH",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "AŞA",
+     "row": 0,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "RYAS",
+   "words": [
+    {
+     "word": "SARY",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SYR",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ASYR",
+     "row": 0,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "OÝGA",
+   "words": [
+    {
+     "word": "GOÝA",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GAÝ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ÝAG",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "GOÝ",
+     "row": 2,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "AAÝL",
+   "words": [
+    {
+     "word": "AÝLA",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ÝALA",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ALA",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AÝAL",
+     "row": 0,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "TÝAS",
+   "words": [
+    {
+     "word": "SAÝT",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SAT",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "AST",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ÝAS",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "RTKE",
+   "words": [
+    {
+     "word": "TERK",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "RET",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "TER",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ERK",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ALUZ",
+   "words": [
+    {
+     "word": "UZAL",
+     "row": 1,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ZAL",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ULA",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "UZA",
+     "row": 1,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "KDOA",
+   "words": [
+    {
+     "word": "DOKA",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "DAK",
+     "row": 3,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "KOD",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "OKA",
+     "row": 1,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "IÇEG",
+   "words": [
+    {
+     "word": "GEÇI",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GIÇ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ÇIG",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "GEÇ",
+     "row": 2,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "DNII",
+   "words": [
+    {
+     "word": "DINI",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "INDI",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "DIN",
+     "row": 1,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "INI",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "TGBA",
+   "words": [
+    {
+     "word": "BAGT",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "BAT",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "BAG",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "GAT",
+     "row": 2,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "TÝÜS",
+   "words": [
+    {
+     "word": "SÜÝT",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ÜST",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SÜÝ",
+     "row": 1,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "TÜÝ",
+     "row": 3,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "RAÇA",
+   "words": [
+    {
+     "word": "AÇAR",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ARA",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ARÇA",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÇAR",
+     "row": 1,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ÝNAA",
+   "words": [
+    {
+     "word": "AÝNA",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ÝAN",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AÝAN",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ÝANA",
+     "row": 0,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "YATÝG",
+   "words": [
+    {
+     "word": "ÝAGTY",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÝAGY",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "AÝGYT",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "GATY",
+     "row": 4,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ÖKÇRE",
+   "words": [
+    {
+     "word": "ÇÖREK",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "KÖÇE",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "KÖR",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÇÖK",
+     "row": 0,
+     "col": 4,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "REDEP",
+   "words": [
+    {
+     "word": "PERDE",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "DEP",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "DEPE",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "DER",
+     "row": 3,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "MAHRY",
+   "words": [
+    {
+     "word": "HAMYR",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "HAR",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ARY",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "AHYR",
+     "row": 2,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "AAZGN",
+   "words": [
+    {
+     "word": "GAZAN",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "GAZNA",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GANA",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "AZAN",
+     "row": 0,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "SNBYA",
+   "words": [
+    {
+     "word": "SABYN",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "SYNA",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SYN",
+     "row": 4,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "BAS",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "SAN",
+     "row": 1,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ALOÝN",
+   "words": [
+    {
+     "word": "OÝNAL",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "OÝAN",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "OÝLA",
+     "row": 4,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "OÝLAN",
+     "row": 2,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "NAL",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ŞIEGR",
+   "words": [
+    {
+     "word": "GERIŞ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ŞER",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ŞIRE",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ŞIR",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "EGIR",
+     "row": 0,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "GTRAA",
+   "words": [
+    {
+     "word": "AGTAR",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AGAR",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "TAR",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "GATA",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ART",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "YGARL",
+   "words": [
+    {
+     "word": "GARYL",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "YGAL",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ALGY",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "GARY",
+     "row": 1,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "GYRA",
+     "row": 0,
+     "col": 5,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "DAÝER",
+   "words": [
+    {
+     "word": "DERÝA",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÝARD",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ERA",
+     "row": 1,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ÝAR",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÝER",
+     "row": 1,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ÝGAAL",
+   "words": [
+    {
+     "word": "AÝLAG",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GALA",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "GAL",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ÝAL",
+     "row": 4,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "GAÝA",
+     "row": 0,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "BALKY",
+   "words": [
+    {
+     "word": "BALYK",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AKYL",
+     "row": 2,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "BAL",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "LAK",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "BAK",
+     "row": 0,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "YLGSA",
+   "words": [
+    {
+     "word": "SALGY",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GYS",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "SYLAG",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "YLGA",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SYLA",
+     "row": 0,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "TGBAA",
+   "words": [
+    {
+     "word": "BATGA",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "GABA",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "GABAT",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ATA",
+     "row": 4,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ABAT",
+     "row": 2,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "LAYSH",
+   "words": [
+    {
+     "word": "HALYS",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "HASY",
+     "row": 3,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "YHLAS",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ALYS",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "HASYL",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "IRNGE",
+   "words": [
+    {
+     "word": "ERGIN",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "EGIN",
+     "row": 1,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "INE",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "NIRE",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "EGRI",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "YLŞAD",
+   "words": [
+    {
+     "word": "DAŞLY",
+     "row": 3,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ALYŞ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "DAŞ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ŞALY",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ADYL",
+     "row": 1,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "PARAS",
+   "words": [
+    {
+     "word": "SARPA",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ARPA",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "PARA",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "SAR",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SAPA",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "SARP",
+     "row": 0,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "DELIG",
+   "words": [
+    {
+     "word": "DILEG",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "IDEG",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "DEL",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "EGDI",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "EGIL",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "DILE",
+     "row": 0,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "APLTA",
+   "words": [
+    {
+     "word": "PALTA",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "PATA",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "TAPLA",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "LAP",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "APAT",
+     "row": 1,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "TALA",
+     "row": 1,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ENRDI",
+   "words": [
+    {
+     "word": "INDER",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "IRDEN",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "INDE",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "INER",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "DIRE",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "DERI",
+     "row": 0,
+     "col": 5,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "LAÝAÇ",
+   "words": [
+    {
+     "word": "ÇAÝLA",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ALÇA",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ALAÇ",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÇALA",
+     "row": 1,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "LAÝ",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ÇAÝ",
+     "row": 1,
+     "col": 5,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ILPSE",
+   "words": [
+    {
+     "word": "SEPIL",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ELIP",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "PILE",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "EPIL",
+     "row": 1,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ESLI",
+     "row": 4,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "PIL",
+     "row": 0,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "KEIMS",
+   "words": [
+    {
+     "word": "KESIM",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "SEKI",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SIM",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "MESI",
+     "row": 1,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "KIMSE",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "MES",
+     "row": 4,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ÝYLNA",
+   "words": [
+    {
+     "word": "ÝYLAN",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "AÝYN",
+     "row": 3,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ALYN",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ÝYLA",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "AÝY",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÝALY",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "RKUAG",
+   "words": [
+    {
+     "word": "GURAK",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "UGRA",
+     "row": 1,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "GUR",
+     "row": 0,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "GURA",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "RAK",
+     "row": 2,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "GARK",
+     "row": 0,
+     "col": 4,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "TZAON",
+   "words": [
+    {
+     "word": "TOZAN",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ZAT",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ZONA",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "TOZ",
+     "row": 2,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "TOZA",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AZOT",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "LÇYAN",
+   "words": [
+    {
+     "word": "LAÇYN",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ÇYN",
+     "row": 4,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ÇALYN",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ÇALY",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ÇAL",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "AÇYL",
+     "row": 2,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "KRAYT",
+   "words": [
+    {
+     "word": "TAKYR",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "AKT",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ARTYK",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "KART",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "KARY",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ATYR",
+     "row": 1,
+     "col": 5,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ÖEGELK",
+   "words": [
+    {
+     "word": "KÖLEGE",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GÖL",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "EKLE",
+     "row": 4,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ELE",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "GÖK",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "KÖL",
+     "row": 2,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "YÝAKLM",
+   "words": [
+    {
+     "word": "ÝALKYM",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ÝAKYL",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "AÝLYK",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ÝAKYM",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "KYL",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÝYK",
+     "row": 0,
+     "col": 4,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "AZÝNLA",
+   "words": [
+    {
+     "word": "ÝAZLAN",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ZAÝA",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÝAZLA",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "AÝAZ",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "NALA",
+     "row": 4,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "NAÝZA",
+     "row": 0,
+     "col": 5,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ÝADAKN",
+   "words": [
+    {
+     "word": "ÝANDAK",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "DANA",
+     "row": 4,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ÝAK",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ÝADA",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ÝAKA",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "DAÝAN",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ESEŞLP",
+   "words": [
+    {
+     "word": "SEPLEŞ",
+     "row": 1,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "SEP",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "PESEL",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ESEL",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "PES",
+     "row": 4,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ŞELPE",
+     "row": 0,
+     "col": 5,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "UNMADR",
+   "words": [
+    {
+     "word": "DURMAN",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "DUMAN",
+     "row": 6,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "MUNDA",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "DURNA",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "DURA",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "URAN",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "URNA",
+     "row": 1,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "YGSRLA",
+   "words": [
+    {
+     "word": "RYSGAL",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ASGYR",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "AGYL",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SARGY",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "SYRA",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "YSGA",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "SALYR",
+     "row": 0,
+     "col": 7,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "YRKDAÝ",
+   "words": [
+    {
+     "word": "ÝAKDYR",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ADYK",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "YRAK",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ÝARYK",
+     "row": 5,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ARYK",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AKDYR",
+     "row": 1,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "DARY",
+     "row": 1,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ŞARLOA",
+   "words": [
+    {
+     "word": "ŞOLARA",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ORAL",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ŞARLA",
+     "row": 5,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ARAL",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ARLA",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ŞORLA",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ALAR",
+     "row": 0,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "TARDÝY",
+   "words": [
+    {
+     "word": "AÝTDYR",
+     "row": 3,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ÝATDYR",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "DARTY",
+     "row": 5,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ÝARTY",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ÝYRT",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "DART",
+     "row": 3,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "AÝYRT",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ŞLAOÝD",
+   "words": [
+    {
+     "word": "ÝOLDAŞ",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "DOL",
+     "row": 3,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ÝOLA",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ŞAÝ",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÝOL",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ÝAŞ",
+     "row": 3,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ŞOL",
+     "row": 3,
+     "col": 5,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ÝAMEND",
+   "words": [
+    {
+     "word": "MEÝDAN",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "DEM",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "MEN",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "DAN",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "MAÝ",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "DAM",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "NEM",
+     "row": 4,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "YSAKLN",
+   "words": [
+    {
+     "word": "SALKYN",
+     "row": 5,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ANYK",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ASYL",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "KYN",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "SAL",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SANLY",
+     "row": 3,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "KLAS",
+     "row": 0,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "OTÝANK",
+   "words": [
+    {
+     "word": "TOÝNAK",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "NOKAT",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "OKAT",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "TOÝ",
+     "row": 3,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "TANK",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "TOKAÝ",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "OÝNA",
+     "row": 4,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "RAINGT",
+   "words": [
+    {
+     "word": "GRANIT",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "NAGT",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "TIN",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "TIR",
+     "row": 2,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "GAN",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "GIT",
+     "row": 3,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "GANT",
+     "row": 2,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "APLANG",
+   "words": [
+    {
+     "word": "GAPLAN",
+     "row": 3,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "AGLA",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "PLAN",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "GAPLA",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "GALP",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "GAP",
+     "row": 0,
+     "col": 5,
+     "across": true
+    },
+    {
+     "word": "GAPAN",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "EETBNL",
+   "words": [
+    {
+     "word": "BELENT",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "TEN",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "BENT",
+     "row": 5,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ELT",
+     "row": 0,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "BELET",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ENE",
+     "row": 3,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ELEN",
+     "row": 0,
+     "col": 4,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "NGYÝLY",
+   "words": [
+    {
+     "word": "ÝYLGYN",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ÝYGYN",
+     "row": 5,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "GYÝYL",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÝYGY",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "GYN",
+     "row": 1,
+     "col": 5,
+     "across": true
+    },
+    {
+     "word": "ÝYLYN",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ÝYLY",
+     "row": 0,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "GLKYAD",
+   "words": [
+    {
+     "word": "DAGLYK",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "DAGYL",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "DAGLY",
+     "row": 6,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "GALK",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "AGDYK",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "DAKYL",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "DAGY",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "DAG",
+     "row": 2,
+     "col": 5,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ÝGYTAP",
+   "words": [
+    {
+     "word": "ÝAPGYT",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ÝAPY",
+     "row": 1,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ÝATGY",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GAÝT",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "TYP",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "GAÝYP",
+     "row": 3,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "AÝYP",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "GAPY",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "LÝZAYA",
+   "words": [
+    {
+     "word": "AÝAZLY",
+     "row": 3,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "AÝYL",
+     "row": 1,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "YZLA",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "AZAL",
+     "row": 5,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "YZA",
+     "row": 3,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ÝAZYL",
+     "row": 1,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ÝAZ",
+     "row": 3,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ÝYL",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "PASLYA",
+   "words": [
+    {
+     "word": "SAPALY",
+     "row": 4,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "SAPYL",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "SAPLA",
+     "row": 6,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "PALAS",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "SYPAL",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SYPALA",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "SYPA",
+     "row": 2,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "SALA",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "NLEEKÇ",
+   "words": [
+    {
+     "word": "EKLENÇ",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ÇENE",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ENÇE",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "EKLEN",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "LENÇ",
+     "row": 1,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ELEK",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "KEÇE",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ÇLEN",
+     "row": 5,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "LEKTIÇ",
+   "words": [
+    {
+     "word": "KIÇELT",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÇETI",
+     "row": 3,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ÇILE",
+     "row": 3,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "EÇIL",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ÇETKI",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ETLI",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÇEKI",
+     "row": 6,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "KIÇEL",
+     "row": 3,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ZMIEKS",
+   "words": [
+    {
+     "word": "KEMSIZ",
+     "row": 3,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "SEMIZ",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "EKIZ",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "MIZE",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ESKIZ",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "KEM",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "MIS",
+     "row": 4,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "KEMIS",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ÝBMAAR",
+   "words": [
+    {
+     "word": "BAÝRAM",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "MAÝA",
+     "row": 5,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ABRAÝ",
+     "row": 1,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ÝAMA",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÝARA",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "BAÝ",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ÝABA",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "BAR",
+     "row": 0,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "WGOTSA",
+   "words": [
+    {
+     "word": "SOWGAT",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "OTAG",
+     "row": 5,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "SAG",
+     "row": 3,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "GOW",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "WAGT",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "SOWAT",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "SOG",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "TAS",
+     "row": 3,
+     "col": 4,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "KTAŞYL",
+   "words": [
+    {
+     "word": "ŞATLYK",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ATYL",
+     "row": 4,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ATYŞ",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "AŞYK",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ŞAT",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ALTY",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ALT",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ATLY",
+     "row": 2,
+     "col": 4,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ANMHMY",
+   "words": [
+    {
+     "word": "MYHMAN",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "YNAM",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "HANY",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "MANY",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "YMAM",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "HAN",
+     "row": 3,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "HANYM",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "YNHA",
+     "row": 2,
+     "col": 4,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ELEKÝH",
+   "words": [
+    {
+     "word": "HEÝKEL",
+     "row": 5,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "HEK",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÝEL",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "EÝLE",
+     "row": 1,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ÝEKE",
+     "row": 2,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ÝELEK",
+     "row": 1,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "EÝE",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "HELEÝ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "PAAARHT",
+   "words": [
+    {
+     "word": "PARAHAT",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "RAHAT",
+     "row": 2,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "HAP",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "HAPA",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "TARP",
+     "row": 3,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "HATA",
+     "row": 3,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "HARP",
+     "row": 6,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "PARH",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ÇEIRIMD",
+   "words": [
+    {
+     "word": "DEMIRÇI",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "EMDIR",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ÇEM",
+     "row": 4,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "IÇERI",
+     "row": 1,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "IÇIM",
+     "row": 6,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "IÇIR",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "RIM",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "DIRI",
+     "row": 1,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "LÇAYÝGO",
+   "words": [
+    {
+     "word": "ÝOLAGÇY",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÇAÝYL",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GOÇ",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GOÝY",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ÇYG",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ÝOGAL",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "GAÇYL",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ÇAGYL",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "EITNEÇS",
+   "words": [
+    {
+     "word": "SENETÇI",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SENET",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ÇETIN",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ÇET",
+     "row": 3,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "INÇE",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "SENE",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ESEN",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SEN",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "PAÝTATG",
+   "words": [
+    {
+     "word": "PAÝTAGT",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "TAGAT",
+     "row": 2,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ÝATA",
+     "row": 2,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "AGAT",
+     "row": 6,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ÝAP",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "PAGTA",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "PAÝ",
+     "row": 0,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "TAGTA",
+     "row": 0,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "REASONT",
+   "words": [
+    {
+     "word": "SENATOR",
+     "row": 1,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ORAN",
+     "row": 6,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ESTON",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SENAT",
+     "row": 3,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "SENA",
+     "row": 1,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "SORT",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "SONAR",
+     "row": 7,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SERT",
+     "row": 5,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "SER",
+     "row": 2,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "AHARGON",
+   "words": [
+    {
+     "word": "GORHANA",
+     "row": 7,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "GANHOR",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ARAN",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "GARAN",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "GARNA",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ANHA",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GON",
+     "row": 1,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ARGA",
+     "row": 4,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "GAHAR",
+     "row": 5,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "LOMRNAA",
+   "words": [
+    {
+     "word": "NORMALA",
+     "row": 7,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "NORMAL",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "MORAL",
+     "row": 4,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "MARAL",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "NORMA",
+     "row": 1,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ARMAN",
+     "row": 3,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "OLAM",
+     "row": 0,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "MALA",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AMAN",
+     "row": 1,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "HNWALOA",
+   "words": [
+    {
+     "word": "HOWALAN",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "HOWLA",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "HAWA",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AHAL",
+     "row": 3,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "AHWAL",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "NAHAL",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "HALWA",
+     "row": 4,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "LAWA",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "OWNA",
+     "row": 2,
+     "col": 4,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ILEKÇIN",
+   "words": [
+    {
+     "word": "INÇELIK",
+     "row": 1,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "NIKEL",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "NIÇIK",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "IKILENÇ",
+     "row": 6,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "INÇEL",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "INIL",
+     "row": 4,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "KINE",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "INLI",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ÇILIK",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "TNRÜOAG",
+   "words": [
+    {
+     "word": "GÜNORTA",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "GOR",
+     "row": 4,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ORGAN",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ORNA",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "TOR",
+     "row": 3,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "GORAN",
+     "row": 6,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "GORA",
+     "row": 0,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ORTA",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "GÜR",
+     "row": 0,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "KMARAET",
+   "words": [
+    {
+     "word": "KERAMAT",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "TEMA",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AMAT",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "MATA",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "KARTA",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "MART",
+     "row": 4,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "METR",
+     "row": 3,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ARKA",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "MERT",
+     "row": 2,
+     "col": 5,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "LTAAKYZ",
+   "words": [
+    {
+     "word": "AZATLYK",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "AZALT",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "KAZA",
+     "row": 3,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "TALAK",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "KAZY",
+     "row": 3,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "AZYK",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "AZLYK",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AZAT",
+     "row": 1,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "AKLA",
+     "row": 6,
+     "col": 4,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "NGLIŞEÜ",
+   "words": [
+    {
+     "word": "GÜNEŞLI",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "GÜL",
+     "row": 4,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "GELIN",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ELIN",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "IŞLEN",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GÜNI",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "IŞLE",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "GÜN",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "GEL",
+     "row": 4,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "SAÝAYTH",
+   "words": [
+    {
+     "word": "SYÝAHAT",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "SAÝA",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ÝASY",
+     "row": 2,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "HASA",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "TAHÝA",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "HAÝAT",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AÝAT",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "HAÝSY",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "SAHY",
+     "row": 0,
+     "col": 4,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "TAALPEN",
+   "words": [
+    {
+     "word": "PLANETA",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "TANAP",
+     "row": 2,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "TALAN",
+     "row": 3,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ETAP",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "LENTA",
+     "row": 7,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ATLAN",
+     "row": 1,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "PANEL",
+     "row": 5,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "PENA",
+     "row": 4,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "TANA",
+     "row": 0,
+     "col": 6,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "YYÝALGŞ",
+   "words": [
+    {
+     "word": "ÝAGYŞLY",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ŞAÝY",
+     "row": 4,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "GAŞ",
+     "row": 5,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "GYŞLA",
+     "row": 3,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ÝAGYŞ",
+     "row": 1,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "GYŞ",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ÝAŞYL",
+     "row": 6,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ÝAGŞY",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "YLGAŞ",
+     "row": 0,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "KAYAGRŇ",
+   "words": [
+    {
+     "word": "GARAŇKY",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "AKAR",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "GYRAŇ",
+     "row": 2,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "AŇRYK",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GYR",
+     "row": 5,
+     "col": 5,
+     "across": true
+    },
+    {
+     "word": "AŇRY",
+     "row": 3,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "AGYRA",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ARAK",
+     "row": 1,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "AGYR",
+     "row": 2,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ŞGAGRUA",
+   "words": [
+    {
+     "word": "GARAGUŞ",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "GUŞA",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "GARGA",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "GURŞA",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "AŞGAR",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "GAŞA",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ŞAR",
+     "row": 6,
+     "col": 5,
+     "across": true
+    },
+    {
+     "word": "GUŞ",
+     "row": 5,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "GARAŞ",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "GUGAR",
+     "row": 5,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "RDMÝAAA",
+   "words": [
+    {
+     "word": "MAÝADAR",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AÝRA",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "DARA",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ARAM",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "DAÝA",
+     "row": 4,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ARADA",
+     "row": 3,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ÝARMA",
+     "row": 3,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "DAR",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "MAÝDA",
+     "row": 7,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "DAMAR",
+     "row": 1,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ÝGABULA",
+   "words": [
+    {
+     "word": "BULAGAÝ",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "BUGA",
+     "row": 4,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "BUGLA",
+     "row": 4,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "GUBA",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "UÝAL",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "BAÝA",
+     "row": 7,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GAÝAL",
+     "row": 6,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "BUG",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ÝAGLA",
+     "row": 3,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "UÝA",
+     "row": 5,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ÄILKŞRI",
+   "words": [
+    {
+     "word": "ŞÄRIKLI",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "KIRIŞ",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ILIŞ",
+     "row": 6,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "LIRIK",
+     "row": 3,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "KÄŞIR",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "IŞLIK",
+     "row": 7,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "IŞIK",
+     "row": 4,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "IŞIL",
+     "row": 4,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ŞÄRIK",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "KÄR",
+     "row": 1,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "YALLAŇD",
+   "words": [
+    {
+     "word": "AŇLADYL",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ALDA",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "DAŇY",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "AŇLA",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "AŇLY",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "DAŇ",
+     "row": 2,
+     "col": 5,
+     "across": true
+    },
+    {
+     "word": "ALAŇ",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ADAL",
+     "row": 3,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "DAŇYL",
+     "row": 4,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ADA",
+     "row": 0,
+     "col": 6,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ABLDAGY",
+   "words": [
+    {
+     "word": "GABADYL",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ABDAL",
+     "row": 4,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "GABAL",
+     "row": 3,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "GADA",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "BALA",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ADAGLY",
+     "row": 6,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ADAG",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "BADA",
+     "row": 1,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "DAGA",
+     "row": 3,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "BADAL",
+     "row": 0,
+     "col": 7,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ŞAGLUAK",
+   "words": [
+    {
+     "word": "GUŞAKLA",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "AŞAK",
+     "row": 6,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ULAG",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "UKLA",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "GALAK",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "AGLAŞ",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "AGLAK",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ULAŞ",
+     "row": 4,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ŞUGLA",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "LAGŞA",
+     "row": 3,
+     "col": 3,
+     "across": true
+    }
+   ]
+  }
+ ]
+}

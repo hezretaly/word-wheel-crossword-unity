@@ -172,6 +172,7 @@ public class WordBoard : MonoBehaviour, IPointerClickHandler
                 StartCoroutine(FlyLetter(from[index], wordBoxes[index], letter, () =>
                 {
                     Fill(wordBoxes[index], letter);
+                    AudioManager.Play(Sound.LetterLand);
                     arrived++;
                 }));
                 yield return new WaitForSeconds(letterDelay);

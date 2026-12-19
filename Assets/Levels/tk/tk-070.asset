@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
+  m_Name: tk-070
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  letters: "GAYP\xDDT"
+  words:
+  - word: "\xDDAPGYT"
+    row: 0
+    col: 3
+    across: 0
+  - word: "\xDDAPY"
+    row: 3
+    col: 5
+    across: 0
+  - word: "\xDDATGY"
+    row: 1
+    col: 0
+    across: 0
+  - word: "GA\xDDT"
+    row: 3
+    col: 3
+    across: 1
+  - word: TYP
+    row: 5
+    col: 3
+    across: 1
+  - word: "GA\xDDYP"
+    row: 0
+    col: 1
+    across: 1
+  - word: "A\xDDYP"
+    row: 2
+    col: 0
+    across: 1
+  - word: GAPY
+    row: 4
+    col: 0
+    across: 1

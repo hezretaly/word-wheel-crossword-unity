@@ -1,0 +1,94 @@
+{
+  "worlds": [
+    {
+      "id": 1,
+      "key": "garden",
+      "name": "Bag",
+      "palette": ["#2E7D32", "#A5D6A7"],
+      "words": [
+        "BAG", "GÜL", "SUW", "DAŞ", "GÜN", "BAL", "NAR", "TUT", "ARY", "GUŞ",
+        "ÝAZ", "ÇÖP", "KÖK", "GÖK", "HOZ", "ÝEL", "ÝER", "GÖL", "OBA", "ALMA",
+        "ERIK", "ÜZÜM", "LÄLE", "AGAÇ", "ŞAHA", "DÄNE", "DERE", "GÜÝZ", "IGDE",
+        "KÄDI", "TURP", "SARY", "GARA", "ARPA", "DARY", "ATYZ", "EKIN"
+      ]
+    },
+    {
+      "id": 2,
+      "key": "home",
+      "name": "Öý",
+      "palette": ["#BF360C", "#FFCC80"],
+      "words": [
+        "OTAG", "GAPY", "ÜÇEK", "ÇYRA", "STOL", "STUL", "HALY", "KEÇE", "OJAK",
+        "AÇAR", "KÄSE", "SÜÝT", "AÝNA", "ŞKAF", "ÜTÜK", "KÖŞK", "ÇATY", "ODUN",
+        "ÝYLY", "DIWAR", "HOWLY", "GAZAN", "TABAK", "GAŞYK", "ÇEMÇE", "ÇÖREK",
+        "SAÇAK", "PERDE", "KÜÝZE", "SABYN", "SÜPSE", "BÖREK", "PALAW", "ŞEKER",
+        "KÖMÜR", "PEÇKA", "TÄMIZ", "ÝAGTY", "GAPAK", "SÜTÜN", "HAMYR", "HAMAM"
+      ]
+    },
+    {
+      "id": 3,
+      "key": "coast",
+      "name": "Deňiz",
+      "palette": ["#00695C", "#80DEEA"],
+      "words": [
+        "DEŇIZ", "KENAR", "UMMAN", "BALYK", "GAÝYK", "DERÝA", "AKABA", "SAHYL",
+        "BURUN", "ŞEMAL", "TUPAN", "GUMLY", "DUZLY", "SUWLY", "BUZLY", "DAŞLY",
+        "AÝLAG", "BATGA", "ÇEŞME", "BULAK", "BÖWET", "HOWUZ", "GEÇIT", "GÖLÇE",
+        "BATYK", "ÝÜZME"
+      ]
+    },
+    {
+      "id": 4,
+      "key": "desert",
+      "name": "Çöl",
+      "palette": ["#E65100", "#FFE082"],
+      "words": [
+        "SÄHRA", "GURAK", "JÖWZA", "GÜNEŞ", "ÝOLÇY", "ÝYLAN", "KEÝIK", "TILKI",
+        "ŞAGAL", "LAÇYN", "SYÇAN", "SAZAK", "TOÝUN", "TAKYR", "ÇOPAN", "ÇADIR",
+        "TOZAN", "KERWEN", "SALGYM", "BÜRGÜT", "ÝANDAK", "ÇERKEZ", "SUWSYZ",
+        "ÇÄGELI", "GÖÇMEN", "GÖZBAŞ", "GUÝULY", "DÜZLÜK", "ÝALKYM", "ALAWLY",
+        "KÖLEGE"
+      ]
+    },
+    {
+      "id": 5,
+      "key": "mountain",
+      "name": "Dag",
+      "palette": ["#1B5E20", "#90A4AE"],
+      "words": [
+        "DAGLYK", "GAÝALY", "MERMER", "GRANIT", "BUZLUK", "ÝAPGYT", "ÝYLGYN",
+        "HOZLYK", "BÜRGÜT", "GAPLAN", "SUWSAR", "DAGDAN", "KÖLEGE", "ARASSA",
+        "SALKYN", "AÝAZLY", "DAŞLYK", "BELENT", "ÝOKARY", "JÖWHER", "TOÝNAK",
+        "PERWAZ", "DERELI", "ARÇALY", "ÇUŇŇUR", "JOŞGUN", "ÝOLDAŞ", "GÜLZAR",
+        "MEÝDAN", "AKYMLY"
+      ]
+    },
+    {
+      "id": 6,
+      "key": "city",
+      "name": "Şäher",
+      "palette": ["#4A148C", "#CE93D8"],
+      "words": [
+        "MEÝDAN", "MINARA", "KÜMMET", "BÜRÜNÇ", "HALYÇY", "MYHMAN", "BAÝRAM",
+        "ŞATLYK", "SOWGAT", "KERPIÇ", "ZERGÄR", "HEÝKEL", "SUNGAT", "ŞAÝOLY",
+        "GÄMIÇI", "PAÝTAGT", "DERWEZE", "GEÇELGE", "SENETÇI", "DEMIRÇI",
+        "TIKINÇI", "KÜÝZEÇI", "AÝAKGAP", "ÇÖREKÇI", "BAZARÇY", "ŞÄHERÇE",
+        "DOSTLYK", "PARAHAT", "GALAÝÇY", "DÜKANÇY", "ÝOLAGÇY", "AÝDYMÇY",
+        "SAZANDA"
+      ]
+    },
+    {
+      "id": 7,
+      "key": "cosmos",
+      "name": "Asman",
+      "palette": ["#0D1B4C", "#7986CB"],
+      "words": [
+        "PLANETA", "GARAŇKY", "HARASAT", "TÜWELEÝ", "ÝAGYŞLY", "BULUTLY",
+        "GÜNEŞLI", "ŞEMALLY", "DUMANLY", "GANATLY", "AZATLYK", "ÖWÜSGIN",
+        "TUTULMA", "GÜNORTA", "TEGELEK", "KERAMAT", "MYLAÝYM", "AÝLANMA",
+        "TYLLAÝY", "KÜMÜŞLI", "PARAHAT", "MIZEMEZ", "ÝAŞAÝYŞ", "SYÝAHAT",
+        "ARZUWLY"
+      ]
+    }
+  ]
+}

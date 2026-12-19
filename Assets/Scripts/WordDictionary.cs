@@ -2,8 +2,9 @@ using System;
 using System.Collections.Generic;
 
 /// <summary>
-/// Pure C# (no Unity types). The set of valid English words, used to accept bonus words
-/// that aren't in the crossword. Built from a word list with one word per line.
+/// Pure C# (no Unity types). The set of valid words in one language, used to accept bonus
+/// words that aren't in the crossword. Built from a word list with one word per line.
+/// ToUpperInvariant matches the generator's uppercasing (Turkmen i -> I, not İ).
 /// </summary>
 public class WordDictionary
 {

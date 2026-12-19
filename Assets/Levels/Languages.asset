@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a4b94611d5544d45be05fbf670f2176, type: 3}
+  m_Name: Languages
+  m_EditorClassIdentifier: Assembly-CSharp::LanguageCatalog
+  languages:
+  - code: en
+    displayName: English
+    levels: {fileID: 11400000, guid: ebdf16b38aabb43cf952b67cfa9709df, type: 2}
+    words: {fileID: 4900000, guid: f1fc51d4edfe94069acab67aa609841b, type: 3}
+  - code: ru
+    displayName: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+    levels: {fileID: 11400000, guid: 16fbd3964ff724f4bb34527987c1e2c9, type: 2}
+    words: {fileID: 4900000, guid: 63463944b93324835aa9d8a6ebe31fa4, type: 3}
+  - code: tk
+    displayName: "T\xFCrkmen"
+    levels: {fileID: 11400000, guid: c01ee15c6fd1a43349c6be3043c95d84, type: 2}
+    words: {fileID: 4900000, guid: 5c07c5ecd1d6844429554acb24d78f93, type: 3}

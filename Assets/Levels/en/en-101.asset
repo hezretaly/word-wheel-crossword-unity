@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
+  m_Name: en-101
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  letters: ADSEIVD
+  words:
+  - word: ADVISED
+    row: 2
+    col: 0
+    across: 1
+  - word: ASIDE
+    row: 0
+    col: 2
+    across: 1
+  - word: ADVISE
+    row: 0
+    col: 2
+    across: 0
+  - word: DAD
+    row: 2
+    col: 6
+    across: 0
+  - word: SAVED
+    row: 4
+    col: 2
+    across: 1
+  - word: VISA
+    row: 4
+    col: 4
+    across: 0
+  - word: VIA
+    row: 7
+    col: 2
+    across: 1
+  - word: SAVE
+    row: 1
+    col: 0
+    across: 0
+  - word: SAID
+    row: 6
+    col: 4
+    across: 1
+  - word: ADD
+    row: 5
+    col: 7
+    across: 0

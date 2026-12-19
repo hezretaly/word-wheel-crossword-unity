@@ -21,7 +21,7 @@ public class LevelCompletePanel : MonoBehaviour
 
     public void Show(int levelNumber, bool hasNextLevel)
     {
-        title.text = hasNextLevel ? $"Level {levelNumber}\ncomplete!" : "All levels\ncomplete!";
+        title.text = hasNextLevel ? Strings.Get("level_complete", levelNumber) : Strings.Get("all_complete");
         nextButton.SetActive(hasNextLevel);
         gameObject.SetActive(true); // coroutines only run on active objects
         StartCoroutine(ShowRoutine());

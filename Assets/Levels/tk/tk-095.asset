@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
+  m_Name: tk-095
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  letters: "AYHAS\xDDT"
+  words:
+  - word: "SY\xDDAHAT"
+    row: 0
+    col: 4
+    across: 0
+  - word: "SA\xDDA"
+    row: 0
+    col: 1
+    across: 0
+  - word: "\xDDASY"
+    row: 2
+    col: 4
+    across: 1
+  - word: HASA
+    row: 0
+    col: 6
+    across: 0
+  - word: "TAH\xDDA"
+    row: 3
+    col: 0
+    across: 1
+  - word: "HA\xDDAT"
+    row: 6
+    col: 0
+    across: 1
+  - word: "A\xDDAT"
+    row: 5
+    col: 4
+    across: 1
+  - word: "HA\xDDSY"
+    row: 1
+    col: 0
+    across: 1
+  - word: SAHY
+    row: 0
+    col: 4
+    across: 1

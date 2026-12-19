@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6081031980487486141}
   - component: {fileID: 1281940928196827256}
   - component: {fileID: 429877136547643963}
+  - component: {fileID: 1692654852725443989}
   m_Layer: 0
   m_Name: LevelButton
   m_TagString: Untagged
@@ -123,6 +124,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1692654852725443989
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1163807473635433826}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5dc1b02eb59654a5d86089b29c6a3fe1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClickSound
 --- !u!1 &2812130015048059609
 GameObject:
   m_ObjectHideFlags: 0

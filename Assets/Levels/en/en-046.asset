@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
+  m_Name: en-046
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  letters: AGLON
+  words:
+  - word: ALONG
+    row: 3
+    col: 2
+    across: 1
+  - word: LOG
+    row: 2
+    col: 4
+    across: 0
+  - word: AGO
+    row: 2
+    col: 0
+    across: 1
+  - word: LOAN
+    row: 1
+    col: 2
+    across: 0
+  - word: LONG
+    row: 0
+    col: 6
+    across: 0
+  - word: GOAL
+    row: 0
+    col: 3
+    across: 1

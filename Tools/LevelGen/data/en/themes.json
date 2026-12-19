@@ -1,0 +1,103 @@
+{
+  "worlds": [
+    {
+      "id": 1,
+      "key": "garden",
+      "name": "Garden",
+      "palette": ["#2E7D32", "#A5D6A7"],
+      "words": [
+        "SUN", "BUD", "DEW", "FIG", "NUT", "OAT", "PEA", "POD", "OAK", "ELM",
+        "ASH", "FIR", "BEE", "ANT", "TREE", "LEAF", "ROSE", "SEED", "ROOT",
+        "SOIL", "RAIN", "HERB", "PLUM", "PEAR", "BEAN", "CORN", "STEM", "VINE",
+        "BARK", "BUSH", "FERN", "LILY", "IRIS", "MOSS", "TWIG", "LAWN", "POND",
+        "PARK", "NEST", "BIRD", "MINT", "SAGE", "LIME", "PINE"
+      ]
+    },
+    {
+      "id": 2,
+      "key": "home",
+      "name": "Home",
+      "palette": ["#BF360C", "#FFCC80"],
+      "words": [
+        "HOME", "ROOM", "DOOR", "WALL", "ROOF", "LAMP", "SOFA", "DESK", "SINK",
+        "OVEN", "BATH", "TILE", "DISH", "FORK", "BOWL", "WOOD", "COAT", "BOOK",
+        "HALL", "YARD", "GATE", "LOCK", "WARM", "MEAL", "CAKE", "MILK", "SALT",
+        "CHAIR", "TABLE", "FLOOR", "BREAD", "CLOCK", "STOVE", "PLATE", "SPOON",
+        "KNIFE", "GLASS", "TOWEL", "SHEET", "SHELF", "COUCH", "BENCH", "PORCH",
+        "STAIR", "BRICK", "PAINT", "FRAME", "SUGAR", "FLOUR", "HONEY", "SPICE",
+        "APRON", "BROOM", "BRUSH", "CHEST", "QUILT"
+      ]
+    },
+    {
+      "id": 3,
+      "key": "coast",
+      "name": "Coast",
+      "palette": ["#00695C", "#80DEEA"],
+      "words": [
+        "OCEAN", "COAST", "BEACH", "SHORE", "WATER", "SHELL", "CORAL", "PEARL",
+        "WHALE", "SHARK", "FLOAT", "DRIFT", "SPRAY", "SURGE", "SWELL", "STORM",
+        "YACHT", "CANOE", "KAYAK", "FERRY", "SLOOP", "BARGE", "INLET", "CREEK",
+        "BAYOU", "SOUND", "SHOAL", "ATOLL", "CLIFF", "SANDY", "BRINE", "SALTY",
+        "ALGAE", "OTTER", "SQUID", "PRAWN", "TROUT", "PERCH", "BREAM", "SMELT",
+        "CONCH", "CREST", "TIDAL", "HAVEN", "BERTH", "CHART"
+      ]
+    },
+    {
+      "id": 4,
+      "key": "desert",
+      "name": "Desert",
+      "palette": ["#E65100", "#FFE082"],
+      "words": [
+        "CAMEL", "OASIS", "SANDY", "TRAIL", "SHADE", "THORN", "STONE", "SNAKE",
+        "NOMAD", "TRIBE", "TORCH", "FLARE", "SOLAR", "BLAZE", "PARCH", "CRACK",
+        "DUSTY", "GECKO", "VIPER", "HYENA", "EAGLE", "RIDGE", "LEDGE", "PLAIN",
+        "DESERT", "CANYON", "MIRAGE", "CACTUS", "STEPPE", "BARREN", "SCORCH",
+        "THIRST", "SANDAL", "TURBAN", "LIZARD", "JACKAL", "COYOTE", "FALCON",
+        "GRAVEL", "PEBBLE", "CRATER", "SUMMIT", "VALLEY"
+      ]
+    },
+    {
+      "id": 5,
+      "key": "mountain",
+      "name": "Mountain",
+      "palette": ["#1B5E20", "#90A4AE"],
+      "words": [
+        "SUMMIT", "VALLEY", "CANYON", "FOREST", "TIMBER", "ALPINE", "STREAM",
+        "MEADOW", "FALCON", "BADGER", "SPRUCE", "WILLOW", "POPLAR", "QUARTZ",
+        "MARBLE", "CAVERN", "GROTTO", "RAVINE", "ASCENT", "BREEZE", "COUGAR",
+        "BOBCAT", "MARMOT", "WEASEL", "BEAVER", "FERRET", "RABBIT", "WOODED",
+        "RUSTIC", "SHIVER", "HIGHLY", "PINERY"
+      ]
+    },
+    {
+      "id": 6,
+      "key": "city",
+      "name": "City",
+      "palette": ["#4A148C", "#CE93D8"],
+      "words": [
+        "MARKET", "STREET", "BRIDGE", "PALACE", "BAZAAR", "SQUARE", "STATUE",
+        "TEMPLE", "MUSEUM", "AVENUE", "ARCADE", "BAKERY", "TAILOR", "POTTER",
+        "WEAVER", "CARPET", "SILKEN", "BRONZE", "COPPER", "SILVER", "GOLDEN",
+        "CANDLE", "TAVERN", "HARBOR", "CASTLE", "GARDEN", "PARADE", "SUBWAY",
+        "CORNER", "PILLAR", "MILLER", "LANTERN", "ARTISAN", "GALLERY", "THEATER",
+        "LIBRARY", "STATION", "GATEWAY", "BALCONY", "TERRACE", "MANSION",
+        "CITADEL", "CAPITAL", "FESTIVE", "JEWELER", "COBBLER", "PAINTER",
+        "CRAFTER", "SPICERY", "HARBOUR", "TRAFFIC", "PASSAGE", "WORKMAN"
+      ]
+    },
+    {
+      "id": 7,
+      "key": "cosmos",
+      "name": "Cosmos",
+      "palette": ["#0D1B4C", "#7986CB"],
+      "words": [
+        "HORIZON", "ECLIPSE", "SUNRISE", "RAINBOW", "THUNDER", "MONSOON",
+        "GRAVITY", "ORBITAL", "STARLIT", "RADIANT", "EQUINOX", "SUNBEAM",
+        "MOONLIT", "SKYWARD", "MORNING", "EVENING", "GLOWING", "SHINING",
+        "COMPASS", "CYCLONE", "TORNADO", "TYPHOON", "TEMPEST", "WEATHER",
+        "CLIMATE", "SUNSPOT", "CORONAL", "ETERNAL", "STELLAR", "NEBULAR",
+        "DAYSTAR", "SKYLARK", "UPWARDS", "AIRFLOW", "OUTFLOW", "UPDRAFT"
+      ]
+    }
+  ]
+}

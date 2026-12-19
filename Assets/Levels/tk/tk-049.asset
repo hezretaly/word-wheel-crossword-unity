@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
+  m_Name: tk-049
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  letters: "L\xC7YAN"
+  words:
+  - word: "LA\xC7YN"
+    row: 0
+    col: 5
+    across: 0
+  - word: "\xC7YN"
+    row: 4
+    col: 1
+    across: 1
+  - word: "\xC7ALYN"
+    row: 0
+    col: 3
+    across: 0
+  - word: "\xC7ALY"
+    row: 0
+    col: 3
+    across: 1
+  - word: "\xC7AL"
+    row: 1
+    col: 0
+    across: 0
+  - word: "A\xC7YL"
+    row: 2
+    col: 0
+    across: 1

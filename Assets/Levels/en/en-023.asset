@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
+  m_Name: en-023
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  letters: EARBD
+  words:
+  - word: BREAD
+    row: 3
+    col: 0
+    across: 1
+  - word: BEAR
+    row: 0
+    col: 1
+    across: 0
+  - word: BED
+    row: 1
+    col: 4
+    across: 0
+  - word: BAR
+    row: 0
+    col: 1
+    across: 1

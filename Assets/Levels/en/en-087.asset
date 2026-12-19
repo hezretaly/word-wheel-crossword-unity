@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79bf4df811c472d908352e91e543f8, type: 3}
+  m_Name: en-087
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  letters: IWAGERN
+  words:
+  - word: WEARING
+    row: 0
+    col: 7
+    across: 0
+  - word: WAGE
+    row: 3
+    col: 3
+    across: 0
+  - word: GREW
+    row: 3
+    col: 0
+    across: 1
+  - word: GRAIN
+    row: 5
+    col: 3
+    across: 1
+  - word: WING
+    row: 0
+    col: 0
+    across: 0
+  - word: RAGE
+    row: 0
+    col: 2
+    across: 0
+  - word: RING
+    row: 0
+    col: 2
+    across: 1
+  - word: WARE
+    row: 6
+    col: 0
+    across: 1
+  - word: NEAR
+    row: 3
+    col: 5
+    across: 0

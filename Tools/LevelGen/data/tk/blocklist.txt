@@ -1,0 +1,8 @@
+# Never accepted as grid or bonus words.
+# Ordinal endings split off numbers (1-nji, 2-nji): not words
+nji
+njy
+inji
+ynjy
+unjy
+ünji

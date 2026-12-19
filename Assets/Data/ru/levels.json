@@ -1,0 +1,4501 @@
+{
+ "levels": [
+  {
+   "letters": "СВЕ",
+   "words": [
+    {
+     "word": "ВСЕ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "СЕВ",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ВЕС",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ОНЯС",
+   "words": [
+    {
+     "word": "ЯСНО",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "НОС",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СОН",
+     "row": 0,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ОИНД",
+   "words": [
+    {
+     "word": "ОДИН",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ОНИ",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ДНО",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ЕДСЛ",
+   "words": [
+    {
+     "word": "СЛЕД",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЛЕС",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ЛЕД",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "СТОР",
+   "words": [
+    {
+     "word": "РОСТ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СТО",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "РОТ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ЕАМТ",
+   "words": [
+    {
+     "word": "ТЕМА",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ТАМ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ТЕМ",
+     "row": 0,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "УАРД",
+   "words": [
+    {
+     "word": "УДАР",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РАД",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "УРА",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ГОЕР",
+   "words": [
+    {
+     "word": "ГОРЕ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РОГ",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ЕГО",
+     "row": 2,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ЙАЯМ",
+   "words": [
+    {
+     "word": "МАЙЯ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "МАЙ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ЯМА",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "СТКУ",
+   "words": [
+    {
+     "word": "КУСТ",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "СТУК",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СУК",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ОПСТ",
+   "words": [
+    {
+     "word": "ПОСТ",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПОТ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "СТОП",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ПКРА",
+   "words": [
+    {
+     "word": "ПАРК",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПАР",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "РАК",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ОТЛК",
+   "words": [
+    {
+     "word": "ТОЛК",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КОТ",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ТОК",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "КТО",
+     "row": 0,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ОДУХ",
+   "words": [
+    {
+     "word": "УХОД",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ДУХ",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ХОД",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "УХО",
+     "row": 0,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "АИТК",
+   "words": [
+    {
+     "word": "ИТАК",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ТАКИ",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "КИТ",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ТАК",
+     "row": 2,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "НВДАИ",
+   "words": [
+    {
+     "word": "ДИВАН",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ВИД",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "НАД",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ДВА",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ОПЕЛТ",
+   "words": [
+    {
+     "word": "ТЕПЛО",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПОЛЕ",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ТЕЛО",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ЛЕТО",
+     "row": 2,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ДВРЕО",
+   "words": [
+    {
+     "word": "ВЕДРО",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ВРОДЕ",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ДВОР",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ДВОЕ",
+     "row": 0,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "КЛПОА",
+   "words": [
+    {
+     "word": "ПОЛКА",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПОЛ",
+     "row": 2,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ПОЛК",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ПОКА",
+     "row": 1,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "АОМЛС",
+   "words": [
+    {
+     "word": "МАСЛО",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "МОЛ",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "МАЛО",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ОСА",
+     "row": 3,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "УКМАС",
+   "words": [
+    {
+     "word": "СУМКА",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "МУКА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "САМ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "МАК",
+     "row": 0,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ОВКРЕ",
+   "words": [
+    {
+     "word": "КОВЕР",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ВОР",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ВЕК",
+     "row": 1,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ВЕКО",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ЛОАЖК",
+   "words": [
+    {
+     "word": "ЛОЖКА",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "КОЖА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЖАЛКО",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КОЛ",
+     "row": 2,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ПИЛАТ",
+   "words": [
+    {
+     "word": "ПЛИТА",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЛИПА",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ТИП",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ПАЛ",
+     "row": 3,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ЬВДЕР",
+   "words": [
+    {
+     "word": "ДВЕРЬ",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РЕВ",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ВЕДЬ",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ВРЕД",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "РОАТП",
+   "words": [
+    {
+     "word": "ТРОПА",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ПОРТ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РОТА",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ТРАП",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ПОРА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "РДАОМ",
+   "words": [
+    {
+     "word": "ДАРОМ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "МОДА",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "РОД",
+     "row": 2,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ДОМА",
+     "row": 3,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ДОМ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "УРГДА",
+   "words": [
+    {
+     "word": "ГРУДА",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ДАР",
+     "row": 4,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ГАД",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ДУГА",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ДРУГ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "РААКЖ",
+   "words": [
+    {
+     "word": "КРАЖА",
+     "row": 3,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "КАРА",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "АРКА",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЖАР",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ЖАРА",
+     "row": 0,
+     "col": 5,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ОАРМК",
+   "words": [
+    {
+     "word": "КОРМА",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КОМАР",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "КОРА",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "МРАК",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "КОРМ",
+     "row": 3,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ОАЗРБ",
+   "words": [
+    {
+     "word": "ОБРАЗ",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЗАБОР",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ОБА",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "РАЗ",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "РОЗА",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ЕТЧЬС",
+   "words": [
+    {
+     "word": "ЧЕСТЬ",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "СЕТЬ",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ТЕЧЬ",
+     "row": 3,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "СЧЕТ",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЕСТЬ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "БЫАКР",
+   "words": [
+    {
+     "word": "РЫБАК",
+     "row": 2,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "РЫБА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РЫБКА",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "БЫК",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "РАБ",
+     "row": 0,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "НСКОО",
+   "words": [
+    {
+     "word": "НОСОК",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СОК",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ОНО",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ОКНО",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "КОСО",
+     "row": 0,
+     "col": 4,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "АКБРУ",
+   "words": [
+    {
+     "word": "РУБКА",
+     "row": 3,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "БАК",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "КРАБ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "БРАК",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РУКА",
+     "row": 0,
+     "col": 5,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ЛВОЕС",
+   "words": [
+    {
+     "word": "ВЕСЛО",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "СЕЛО",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "СВОЕ",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ОВЕС",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ОСЕЛ",
+     "row": 2,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ОККАЙ",
+   "words": [
+    {
+     "word": "КОЙКА",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "КОЙ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КАКОЙ",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КАК",
+     "row": 2,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "КОКА",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "НОАГР",
+   "words": [
+    {
+     "word": "ОРГАН",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ГОРН",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "НОРА",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ГОРА",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "РАНГ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ШТИЬЛ",
+   "words": [
+    {
+     "word": "ШТИЛЬ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЛИТЬ",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ШИТЬ",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ИШЬ",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ЛИШЬ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ОИКЛБ",
+   "words": [
+    {
+     "word": "ОБЛИК",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "БЛОК",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "БЛИК",
+     "row": 1,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ЛИК",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ИБО",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ЛИБО",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "КНТАО",
+   "words": [
+    {
+     "word": "НОТКА",
+     "row": 3,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "НОТА",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "НАТОК",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ТАНК",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ТОН",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ОНА",
+     "row": 1,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ОТРКУ",
+   "words": [
+    {
+     "word": "ТУРОК",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "УКОР",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КРОТ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КРУТО",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "УРОК",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "УТРО",
+     "row": 1,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ОСИПР",
+   "words": [
+    {
+     "word": "СИРОП",
+     "row": 3,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ОСИП",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ПИРС",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "СПОР",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ПРИ",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПРО",
+     "row": 1,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "БУОЛГ",
+   "words": [
+    {
+     "word": "ГОЛУБ",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ГУЛ",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ЛУГ",
+     "row": 2,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "БОГ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ЛОБ",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "УГОЛ",
+     "row": 4,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ОСКБА",
+   "words": [
+    {
+     "word": "СКОБА",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "БОКС",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "БАСОК",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "БАСК",
+     "row": 4,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "БАКС",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "БАС",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ЕТОСРК",
+   "words": [
+    {
+     "word": "КОСТЕР",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ТРОЕ",
+     "row": 5,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "КРЕСТ",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СРОК",
+     "row": 2,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ТРЕСК",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ТРОС",
+     "row": 2,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "КЛАСАВ",
+   "words": [
+    {
+     "word": "СВАЛКА",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ЛАСКА",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "КВАС",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ЛАВКА",
+     "row": 1,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ЛАВА",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "СКАЛА",
+     "row": 5,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ДНОЛАИ",
+   "words": [
+    {
+     "word": "ДОЛИНА",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ДЛИНА",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ЛАДНО",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "НАДО",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ДОН",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ИДОЛ",
+     "row": 1,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ПТАЛОЬ",
+   "words": [
+    {
+     "word": "ЛАПОТЬ",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПОЛЬ",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ТАЛЬ",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ПЛОТ",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ПОЛА",
+     "row": 2,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ПАЛЬТО",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "КАУКСТ",
+   "words": [
+    {
+     "word": "КАКТУС",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "УТКА",
+     "row": 5,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "СКУКА",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "УСТА",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СКАУТ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "СКАТ",
+     "row": 0,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ГУАНРК",
+   "words": [
+    {
+     "word": "КУРГАН",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КРАН",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "КРУГ",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "УРНА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "УРАН",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "КУРА",
+     "row": 0,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ГЛАЬЗЕ",
+   "words": [
+    {
+     "word": "ГАЗЕЛЬ",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ГАЗ",
+     "row": 3,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ЗАЛ",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ГЛАЗ",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "АЛЕ",
+     "row": 3,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ГЕЛЬ",
+     "row": 5,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "АКУЛОВ",
+   "words": [
+    {
+     "word": "ЛУКАВО",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "УКОЛ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "УЛОВ",
+     "row": 1,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ЛУК",
+     "row": 2,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ВОЛК",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "УЛОВКА",
+     "row": 5,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "МЛЕЬТО",
+   "words": [
+    {
+     "word": "ОТМЕЛЬ",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "МЕЛЬ",
+     "row": 2,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ОТЕЛЬ",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ТОЛЬ",
+     "row": 0,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "МЕЛ",
+     "row": 4,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "МОЛЬ",
+     "row": 3,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "МТААСР",
+   "words": [
+    {
+     "word": "МАТРАС",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "МАРТ",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "РАСА",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "МАРС",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "РАМА",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "АСТРА",
+     "row": 0,
+     "col": 1,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "АТБРСО",
+   "words": [
+    {
+     "word": "СОБРАТ",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "БАРС",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ТОРБА",
+     "row": 6,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ТАБОР",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "РОБА",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "РОСА",
+     "row": 3,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "СБОР",
+     "row": 1,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ЧСТКИА",
+   "words": [
+    {
+     "word": "ЧИСТКА",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КИСА",
+     "row": 5,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ТКАЧ",
+     "row": 1,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ЧАСИК",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ЧИТА",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ТАКСИ",
+     "row": 1,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ЧАС",
+     "row": 0,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ТСРООВ",
+   "words": [
+    {
+     "word": "РОСТОВ",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ВТОР",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ТОРОС",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ВОРОТ",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "СОРТ",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ОСТРО",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ОСТОВ",
+     "row": 0,
+     "col": 5,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "НИПРКА",
+   "words": [
+    {
+     "word": "ПАРНИК",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ПАРИ",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ПАНИ",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "КАРП",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ПАРИК",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ИКРА",
+     "row": 4,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ИНК",
+     "row": 5,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ПКЛИАВ",
+   "words": [
+    {
+     "word": "ПЛАВКИ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ВАЛИК",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПИКА",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "КИПА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПИЛА",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "КАПЛИ",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ВИЛКА",
+     "row": 3,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "НРВОАО",
+   "words": [
+    {
+     "word": "ВОРОНА",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "РОВНО",
+     "row": 4,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ВОРОН",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ВОН",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "РАНО",
+     "row": 2,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "НРАВ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "РАВНО",
+     "row": 1,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "КПТСАО",
+   "words": [
+    {
+     "word": "СТОПКА",
+     "row": 3,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "СОПКА",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "СКОТ",
+     "row": 3,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ТОПКА",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КОСА",
+     "row": 0,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "КАПОТ",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ТОСКА",
+     "row": 1,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ПКИЕРС",
+   "words": [
+    {
+     "word": "ПЕРСИК",
+     "row": 5,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ПЕСИК",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "СЕРП",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПИСК",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "РИСК",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СКРИП",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "СИЕ",
+     "row": 2,
+     "col": 5,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ГУБСРО",
+   "words": [
+    {
+     "word": "СУГРОБ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ГРОБ",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ГРУБО",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "БУГОР",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "БРУС",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ГОРБ",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "УБОР",
+     "row": 4,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ТАРЕПК",
+   "words": [
+    {
+     "word": "ПАРКЕТ",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РЕПА",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "АКТЕР",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ПАЕК",
+     "row": 0,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "КАТЕР",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ПАКЕТ",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РЕПКА",
+     "row": 2,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ИТРГНА",
+   "words": [
+    {
+     "word": "ГРАНИТ",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ТИГР",
+     "row": 2,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ИГРА",
+     "row": 4,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ТРИ",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ТИНА",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ГРАНТ",
+     "row": 1,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ТИРАН",
+     "row": 3,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "АНЕДСТ",
+   "words": [
+    {
+     "word": "ДЕСАНТ",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "СТЕНД",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СТАН",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "НАТЕ",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ЕДА",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ДЕСНА",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "САД",
+     "row": 3,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "РНЕДОВ",
+   "words": [
+    {
+     "word": "ВРЕДНО",
+     "row": 4,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "НОРД",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "НЕВОД",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ОРДЕН",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "НЕРВ",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ВЕРНО",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ДРЕВО",
+     "row": 2,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "КНЛАПА",
+   "words": [
+    {
+     "word": "ПЛАНКА",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "КЛАПАН",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "НАКАЛ",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ЛАПКА",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "КАНАЛ",
+     "row": 6,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ПАН",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ПАЛКА",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ЛАПА",
+     "row": 0,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "УШМРИА",
+   "words": [
+    {
+     "word": "МИШУРА",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "МУРА",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "АМУР",
+     "row": 5,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ШИРМА",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ШРАМ",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "МАРШ",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ШАР",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ШУМ",
+     "row": 4,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ААТВОР",
+   "words": [
+    {
+     "word": "ОТРАВА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ВРАТА",
+     "row": 6,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ОТВАР",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ОРАВА",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ОТАРА",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ВАТА",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ТОВАР",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "АВТОР",
+     "row": 1,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "РОЗКНА",
+   "words": [
+    {
+     "word": "НАРКОЗ",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ЗАРОК",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "НОРКА",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "КРОНА",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "КОРАН",
+     "row": 1,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "РАЗОК",
+     "row": 6,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ЗОНА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КОЗА",
+     "row": 2,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ФНКАТА",
+   "words": [
+    {
+     "word": "КАФТАН",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ФАНТА",
+     "row": 5,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ФАНАТ",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ФАТА",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "НАКАТ",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "КАНАТ",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ФАКТ",
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ТАНКА",
+     "row": 2,
+     "col": 7,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ИОЛТКБ",
+   "words": [
+    {
+     "word": "БОЛТИК",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "БОТИК",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЛОБИК",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "КИЛО",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ТОЛКИ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "БОЛТ",
+     "row": 3,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ТОЛИК",
+     "row": 6,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "БОК",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "НОЕТМА",
+   "words": [
+    {
+     "word": "НЕМОТА",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "МЕТАН",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ОТМЕНА",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "НАМЕТ",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "МАНТО",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "АТОМ",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "МЕНА",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "МЕНТ",
+     "row": 2,
+     "col": 4,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ВИСЕАН",
+   "words": [
+    {
+     "word": "СИНЕВА",
+     "row": 6,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "НАВЕС",
+     "row": 2,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ВЕНА",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "САНИ",
+     "row": 4,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "СЕНИ",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ВИНА",
+     "row": 3,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "НИВА",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ВЕСНА",
+     "row": 0,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "РГБЕАЗ",
+   "words": [
+    {
+     "word": "РАЗБЕГ",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ГЕРА",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ГЕРБ",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ГРЕЗА",
+     "row": 2,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "БЕГ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЗЕБРА",
+     "row": 4,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "БЕЗ",
+     "row": 4,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ЗАБЕГ",
+     "row": 6,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ЕТКОЛС",
+   "words": [
+    {
+     "word": "СТЕКЛО",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КОТЕЛ",
+     "row": 2,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "СТОЛ",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ОТСЕК",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ЛЕСОК",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ЛЕТОК",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "КЛЕСТ",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ТЕСЛО",
+     "row": 2,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ЕЬНСПУТ",
+   "words": [
+    {
+     "word": "СТУПЕНЬ",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "СТЕПЬ",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СУП",
+     "row": 1,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "НЕТУ",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ПЕНЬ",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "СУТЬ",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ПЕС",
+     "row": 4,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "СПЕТЬ",
+     "row": 1,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "НКВИДОР",
+   "words": [
+    {
+     "word": "ДВОРНИК",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ВОИН",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ВИНО",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КИНО",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ВИДНО",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ДВОРИК",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РОДНИК",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ДИВО",
+     "row": 2,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ЛУПРКОО",
+   "words": [
+    {
+     "word": "ПРОУЛОК",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "КЛОП",
+     "row": 6,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ОКОП",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "УКРОП",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ПОРОК",
+     "row": 2,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "УПОР",
+     "row": 4,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "КУПОЛ",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ПРОКОЛ",
+     "row": 0,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "СЬТРОИТ",
+   "words": [
+    {
+     "word": "СТРОИТЬ",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ТОТ",
+     "row": 6,
+     "col": 5,
+     "across": true
+    },
+    {
+     "word": "СТОИТЬ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ТРОСТЬ",
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ТОСТ",
+     "row": 2,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "СТРИТ",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "СОРИТЬ",
+     "row": 7,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СИТРО",
+     "row": 4,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ПОТЙРОН",
+   "words": [
+    {
+     "word": "ПОРТНОЙ",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ОТПОР",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РОПОТ",
+     "row": 2,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ТРОН",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ТОРН",
+     "row": 4,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ПРОТОН",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ТОПОР",
+     "row": 6,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ПОЙНТ",
+     "row": 0,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ПРОКАОД",
+   "words": [
+    {
+     "word": "ПОДАРОК",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ОРДА",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "КАПОР",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ПАРОК",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ОПОРА",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "КАДР",
+     "row": 4,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ПОРОДА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КОРДА",
+     "row": 0,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ЛОКТНПИ",
+   "words": [
+    {
+     "word": "ПЛОТНИК",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "НИКТО",
+     "row": 6,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ПИЛОТ",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ПИНОК",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "КЛИН",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПИТОН",
+     "row": 3,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ТОПИК",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ОПТИК",
+     "row": 1,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "КЛЙКЕАУ",
+   "words": [
+    {
+     "word": "УКЛЕЙКА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КЛЕЙКА",
+     "row": 7,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ЛЕЙКА",
+     "row": 1,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ЛАКЕЙ",
+     "row": 1,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "КУЛЕК",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "УЛЕЙ",
+     "row": 4,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "КЛЕЙ",
+     "row": 4,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ЛАЙ",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ЕЛКА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "АККБОЛЫ",
+   "words": [
+    {
+     "word": "КОБЫЛКА",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "КОЛБА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КОЛКА",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ЛЫКО",
+     "row": 1,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "КОБЫЛА",
+     "row": 6,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "КАБЫ",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "БОКАЛ",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "КЛЫК",
+     "row": 3,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "КЛОК",
+     "row": 0,
+     "col": 4,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "РЛАМКАХ",
+   "words": [
+    {
+     "word": "КРАХМАЛ",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "АЛАРМ",
+     "row": 3,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ХРАМ",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "РАМКА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ХЛАМ",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "КАРМА",
+     "row": 7,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "МАРАЛ",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "МАХАЛ",
+     "row": 1,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "МАХРА",
+     "row": 2,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "КАЛСУПА",
+   "words": [
+    {
+     "word": "КАПСУЛА",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПЛАКСА",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ПАЛАС",
+     "row": 3,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "КУПАЛА",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ЛУПА",
+     "row": 6,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "САПКА",
+     "row": 4,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "СКУЛА",
+     "row": 7,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "АКУЛА",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ПАУК",
+     "row": 2,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "НАЫДЙРЕ",
+   "words": [
+    {
+     "word": "ДАРЕНЫЙ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "РЫНДА",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "НАРДЫ",
+     "row": 3,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "РЕДАН",
+     "row": 2,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ДРАНЫЙ",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РЕЙД",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "НЕДРА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "НАРЫ",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ДЫРА",
+     "row": 7,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ПЛДЬНЕО",
+   "words": [
+    {
+     "word": "ПОЛДЕНЬ",
+     "row": 3,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "НОЛЬ",
+     "row": 3,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ОЛЕНЬ",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЛЕНЬ",
+     "row": 3,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ПЛЕН",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПЛОД",
+     "row": 0,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ДЕНЬ",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ПОД",
+     "row": 4,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ДЕЛО",
+     "row": 0,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ИВТЛОСЕ",
+   "words": [
+    {
+     "word": "СВЕТИЛО",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "СВЕТЛО",
+     "row": 6,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "СТВОЛ",
+     "row": 1,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СОВЕТ",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ЛИСТ",
+     "row": 4,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ВЕСТИ",
+     "row": 3,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "СВЕТ",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ЕСЛИ",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ВОТ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "КАОРЛЗЕ",
+   "words": [
+    {
+     "word": "ЗЕРКАЛО",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ОРЕЛ",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "КОЗЕЛ",
+     "row": 7,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ЗЛО",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "РЕЗКО",
+     "row": 3,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "РЕКА",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ЛАРЕК",
+     "row": 3,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ЗОЛА",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ЛОЗА",
+     "row": 0,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "МАИЯНТК",
+   "words": [
+    {
+     "word": "МАЯТНИК",
+     "row": 1,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "МАЯК",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЯМКА",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "КАМИН",
+     "row": 3,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "МИНА",
+     "row": 1,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "НИТКА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "МАНТИЯ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ИМЯ",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "МЯКИНА",
+     "row": 7,
+     "col": 2,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "АЕПТЛАН",
+   "words": [
+    {
+     "word": "ПЛАНЕТА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "НЕТ",
+     "row": 2,
+     "col": 5,
+     "across": true
+    },
+    {
+     "word": "ПЛАН",
+     "row": 4,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ЛЕНТА",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ПЕНА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПЛАТА",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ПЕНАЛ",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ЛАПТА",
+     "row": 7,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ЛЕПТА",
+     "row": 3,
+     "col": 4,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ДАСОБОВ",
+   "words": [
+    {
+     "word": "СВОБОДА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ОСОБА",
+     "row": 6,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "СВОД",
+     "row": 4,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "СОВА",
+     "row": 2,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ОВОД",
+     "row": 4,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ОБО",
+     "row": 4,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ВОДА",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "БАСОВ",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ОБВОД",
+     "row": 0,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ИСМААНЛ",
+   "words": [
+    {
+     "word": "МАСЛИНА",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ЛИСА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "СИМА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "МАЛИНА",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЛИАНА",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "САЛИМ",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "НАЛИМ",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "ЛИМАН",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "ИСЛАМ",
+     "row": 0,
+     "col": 1,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ЧЛИСАОК",
+   "words": [
+    {
+     "word": "САЛОЧКИ",
+     "row": 1,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ОЧКИ",
+     "row": 7,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ОСЛИК",
+     "row": 1,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ЧАСОК",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "СИЛАЧ",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "СИЛОК",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "КЛИЧ",
+     "row": 5,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ОСКАЛ",
+     "row": 4,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "КОСАЧ",
+     "row": 6,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "НСУТКИА",
+   "words": [
+    {
+     "word": "ИСТУКАН",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "СУКИН",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "НАТИСК",
+     "row": 2,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "УСИК",
+     "row": 3,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "КНУТ",
+     "row": 2,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ТУНИКА",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "САНКИ",
+     "row": 6,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "АНТИК",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "САТИН",
+     "row": 3,
+     "col": 0,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ДРНААИГ",
+   "words": [
+    {
+     "word": "ГРАДИНА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "АНГАР",
+     "row": 2,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ГРАД",
+     "row": 2,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "ГИДРА",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РАНА",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "РАДИ",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "АГА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ГРАНД",
+     "row": 1,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ДРАГА",
+     "row": 0,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ТРКЕАНЛ",
+   "words": [
+    {
+     "word": "КЛАРНЕТ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "КЛЕН",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "КЕРН",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "НАЛЕТ",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ТАНКЕР",
+     "row": 1,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ТЕЛКА",
+     "row": 2,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ТЕРКА",
+     "row": 6,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЛЕТКА",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ТАЛЕР",
+     "row": 2,
+     "col": 2,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "ОКЗТВИА",
+   "words": [
+    {
+     "word": "ЗАВИТОК",
+     "row": 1,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ЗАТО",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ИЗО",
+     "row": 6,
+     "col": 5,
+     "across": true
+    },
+    {
+     "word": "ОТКАЗ",
+     "row": 7,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ВИТОК",
+     "row": 3,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ТАЗИК",
+     "row": 0,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "АКТИВ",
+     "row": 1,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "КВАЗИ",
+     "row": 3,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ВИТКА",
+     "row": 5,
+     "col": 0,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "ТПЛЕАОС",
+   "words": [
+    {
+     "word": "СЛЕПОТА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПОЛЕТ",
+     "row": 0,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "САЛО",
+     "row": 4,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ПЛАСТ",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ЛАСТ",
+     "row": 4,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "СТОПА",
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "СТЕЛА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ТЕСЛА",
+     "row": 7,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "САЛОП",
+     "row": 1,
+     "col": 6,
+     "across": false
+    }
+   ]
+  },
+  {
+   "letters": "СЗВЫАНО",
+   "words": [
+    {
+     "word": "СЫЗНОВА",
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "СЫН",
+     "row": 4,
+     "col": 5,
+     "across": true
+    },
+    {
+     "word": "ЗВОН",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ЗАСОВ",
+     "row": 0,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ВЗНОС",
+     "row": 3,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ЗАНОС",
+     "row": 2,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ВЫНОС",
+     "row": 0,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "ВАЗОН",
+     "row": 2,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "СОЗЫВ",
+     "row": 6,
+     "col": 3,
+     "across": true
+    }
+   ]
+  },
+  {
+   "letters": "КААЛУВД",
+   "words": [
+    {
+     "word": "КУВАЛДА",
+     "row": 0,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "КУДА",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "КЛАД",
+     "row": 5,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "УДАВ",
+     "row": 2,
+     "col": 1,
+     "across": false
+    },
+    {
+     "word": "ЛАДА",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ДАВКА",
+     "row": 3,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "УКЛАД",
+     "row": 7,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "ВАЛКА",
+     "row": 3,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "УДАВКА",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ВЛАДА",
+     "row": 0,
+     "col": 3,
+     "across": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# Kept out of grids (nationalities, countries), still accepted as bonus words.
+serb
+pars
+hytaý
+eýran
+rus
+türk
+grek
+iňlis
+fransuz
+nemes
+arap
+ermeni
+gruzin
+ýapon
+owgan

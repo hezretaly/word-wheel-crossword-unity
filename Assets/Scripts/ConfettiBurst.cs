@@ -62,4 +62,12 @@ public class ConfettiBurst : MonoBehaviour
 
         Destroy(rt.gameObject);
     }
+
+    // Hiding the panel mid-burst stops the pieces' coroutines (they only run on active objects),
+    // which would leave them frozen in place for the next time it opens. Clear them away instead.
+    private void OnDisable()
+    {
+        StopAllCoroutines();
+        foreach (Transform piece in transform) Destroy(piece.gameObject);
+    }
 }

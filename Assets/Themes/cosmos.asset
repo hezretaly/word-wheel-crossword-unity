@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdfa042c5b0d142958acc14ad5e3cfe7, type: 3}
+  m_Name: cosmos
+  m_EditorClassIdentifier: Assembly-CSharp::ThemePalette
+  key: cosmos
+  backdrop: {fileID: -342957106038319679, guid: 1bd66eb6df7264220ad2323956c574a9, type: 3}
+  backdropDim: 0
+  background: {r: 0.14901961, g: 0.12941177, b: 0.36078432, a: 1}
+  text: {r: 0.93333334, g: 0.92941177, b: 0.99607843, a: 1}
+  tileEmpty: {r: 0.23529412, g: 0.20392157, b: 0.5372549, a: 1}
+  tileEmptyBorder: {r: 0.3254902, g: 0.2901961, b: 0.7176471, a: 1}
+  tileFilled: {r: 0.3647059, g: 0.7921569, b: 0.64705884, a: 1}
+  tileFilledText: {r: 0.015686275, g: 0.20392157, b: 0.17254902, a: 1}
+  wheel: {r: 0.23529412, g: 0.20392157, b: 0.5372549, a: 1}
+  wheelBorder: {r: 0.3254902, g: 0.2901961, b: 0.7176471, a: 1}
+  letter: {r: 0.93333334, g: 0.92941177, b: 0.99607843, a: 1}
+  select: {r: 0.3647059, g: 0.7921569, b: 0.64705884, a: 1}
+  selectText: {r: 0.015686275, g: 0.20392157, b: 0.17254902, a: 1}
+  swipeLine: {r: 0.3647059, g: 0.7921569, b: 0.64705884, a: 1}
+  wordPill: {r: 0.3647059, g: 0.7921569, b: 0.64705884, a: 1}
+  wordPillText: {r: 0.015686275, g: 0.20392157, b: 0.17254902, a: 1}
+  coinPill: {r: 0.23529412, g: 0.20392157, b: 0.5372549, a: 1}
+  coinText: {r: 0.98039216, g: 0.78039217, b: 0.45882353, a: 1}
+  button: {r: 0.23529412, g: 0.20392157, b: 0.5372549, a: 1}
+  buttonIcon: {r: 0.80784315, g: 0.79607844, b: 0.9647059, a: 1}

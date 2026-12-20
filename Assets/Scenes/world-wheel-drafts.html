@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Wheel - design drafts</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+:root{--z:1}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:#F5F5F3;color:#2C2C2C;line-height:1.5}
+.bar{position:sticky;top:0;z-index:10;background:#FFFFFF;border-bottom:1px solid #E0E0E0;padding:10px 24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;font-size:14px}
+.bar a{color:#185FA5;text-decoration:none}
+button{font:inherit;font-size:13px;padding:5px 12px;border:1px solid #B3B3B3;background:#FFFFFF;border-radius:8px;cursor:pointer;color:#2C2C2C}
+button.on{background:#E6F1FB;border-color:#378ADD;color:#0C447C}
+main{max-width:1120px;margin:0 auto;padding:8px 24px 48px}
+section{margin:36px 0}
+h1{font-size:24px;font-weight:600;margin:24px 0 4px}
+h2{font-size:18px;font-weight:600;margin:0 0 4px}
+.note{color:#5E5E5E;font-size:14px;margin:0 0 16px;max-width:780px}
+.row{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px}
+figcaption{font-size:13px;color:#5E5E5E;text-align:center;max-width:260px}
+table.ref{border-collapse:collapse;font-size:13px;background:#FFFFFF}
+table.ref th,table.ref td{border:1px solid #E0E0E0;padding:6px 10px;text-align:left;vertical-align:middle}
+table.ref th{background:#FAFAFA;font-weight:600}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;border:1px solid rgba(0,0,0,.15);vertical-align:-2px;margin-right:6px}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px}
+.ph{zoom:var(--z);position:relative;width:240px;height:427px;border-radius:28px;overflow:hidden;border:1px solid #D1D1D1;flex:none}
+.ui{position:relative;height:100%;padding:14px 12px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.top{width:100%;display:flex;justify-content:space-between;align-items:center;font-size:12px}
+.lvl{padding:4px 10px;border-radius:12px;font-weight:600}
+.coin{padding:4px 8px;border-radius:12px}
+.grid{display:grid;grid-auto-rows:26px;gap:4px}
+.cell{border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600}
+.pill{font-size:15px;font-weight:600;letter-spacing:2px;padding:2px 16px;border-radius:12px;min-height:24px}
+.bot{width:100%;display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto}
+.col{width:40px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.wheel{position:relative;width:132px;height:132px;border-radius:50%;flex:none}
+.wheel svg{position:absolute;left:-1px;top:-1px}
+.lt{position:absolute;width:32px;height:32px;margin:-16px 0 0 -16px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:600}
+.btn{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px}
+.rb{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px}
+.rb.sm{width:30px;height:30px;font-size:16px}
+.cost{font-size:11px;font-weight:600;padding:0 6px;border-radius:8px}
+.badge{position:absolute;top:-4px;right:-6px;background:#D85A30;color:#FFFFFF;font-size:11px;min-width:16px;height:16px;border-radius:8px;display:flex;align-items:center;justify-content:center}
+.fill{position:absolute;inset:0}
+.ctl{display:flex;flex-direction:column;gap:16px;font-size:14px;min-width:240px;max-width:320px}
+.ctl .lb{margin:0 0 6px;color:#5E5E5E;font-size:13px}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.bn{border-radius:14px;padding:0 12px;height:52px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:space-between}
+.nd{position:absolute;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600}
+.brow{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #E0E0E0;font-size:14px}
+.grp{background:#FFFFFF;border-radius:12px;padding:0 12px}
+.sr{display:flex;justify-content:space-between;align-items:center;height:38px;font-size:13px;border-bottom:1px solid #E0E0E0}
+.sr:last-child{border-bottom:none}
+.tg{width:30px;height:18px;border-radius:9px;position:relative;display:inline-block}
+.tg i{position:absolute;top:2px;width:14px;height:14px;border-radius:50%;background:#FFFFFF}
+.wk{display:flex;justify-content:space-between}
+.dy{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:#854F0B}
+.dt{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px}
+</style>
+</head>
+<body>
+<div class="bar"><strong>Word Wheel drafts</strong>
+<a href="#palettes">Palettes</a><a href="#game">Game</a><a href="#map">World map</a><a href="#bonus">Bonus + meaning</a><a href="#tutorial">Tutorial + settings</a><a href="#daily">Menu + daily</a><a href="#feedback">Feedback</a>
+<span style="margin-left:auto">Zoom</span><span id="zoom"><button data-z="1" class="on">1×</button> <button data-z="1.5">1.5×</button> <button data-z="2">2×</button></span></div>
+<main>
+<h1>Word Wheel – design drafts</h1>
+<p class="note">Phones are drawn at 240 × 427 px (9:16). Multiply any size by <b>4.5</b> for Unity reference units at 1080 × 1920. Examples: wheel 132 → 594, grid cell 26 → 117, round button 36 → 162, screen padding 12 → 54. Zoom only changes how big it looks here, not these numbers.</p>
+
+<section id="palettes"><h2>Theme palettes</h2>
+<p class="note">One <code>ThemePalette</code> per world: Garden, Home, Coast, Desert, Mountain, City, Cosmos — light to dark across the journey. Field names match the suggested C# class (a few extra fields added: wheelBorder, swipeLine, wordPill, coinPill, button).</p>
+<div id="palTable"></div></section>
+
+<section id="game"><h2>Game screen – one palette and backdrop per world</h2>
+<p class="note">Each world's backdrop is a placeholder drawn from its palette, behind a 15% dim layer, and shows where the real art should be busy (sky, edges) and calm (behind the grid and wheel). Same moment in each: STONE and NET found, player is mid-swipe on T → O → N. Unfound words are empty tiles.</p>
+<div class="row" id="games"></div></section>
+
+<section><h2>Game screen – backdrops</h2>
+<p class="note">Grid, wheel and buttons always sit on solid tiles, so any backdrop stays readable. Layer order in Unity: backdrop image → black dim layer (alpha = dim) → UI. Drag an image onto the phone to test your own art.</p>
+<div class="row"><div id="live"></div>
+<div class="ctl">
+<div><p class="lb">Palette</p><div class="seg" id="th" style="flex-wrap:wrap"></div></div>
+<div><p class="lb">Backdrop</p><div class="seg" id="bd"><button data-v="world">World scene</button><button data-v="plain">Plain</button><button data-v="hills">Hills</button><button data-v="sky">Starry sky</button><button data-v="img">Your image</button></div></div>
+<div><p class="lb">Your image (or drag one onto the phone)</p><input type="file" accept="image/*" id="file"><p id="err" style="font-size:13px;color:#A32D2D;margin:6px 0 0"></p></div>
+<div><p class="lb">Dim backdrop</p><div style="display:flex;gap:10px;align-items:center"><input type="range" id="dim" min="0" max="60" step="5" value="15" style="flex:1"><span id="dimv" style="min-width:36px">15%</span></div></div>
+</div></div></section>
+
+<section id="map"><h2>World map</h2>
+<p class="note">Finished worlds collapse to a banner, the current world opens as a path, locked worlds say what unlocks them. Node x pattern repeats {-1, 0, 1, 0} × 50 px, 36 px vertical step. Current node 44 px with a 3 px ring, others 32 px.</p>
+<div class="row">
+<figure><div class="ph" style="background:#FFFFFF"><div style="padding:14px 12px;display:flex;flex-direction:column;gap:8px;height:100%">
+<div class="top" style="color:#2C2C2C"><i class="ti ti-chevron-left" style="font-size:18px"></i><span style="font-weight:600;font-size:15px">Worlds</span><span class="coin" style="background:#FAEEDA;color:#633806"><i class="ti ti-coin"></i> 240</span></div>
+<div class="bn" style="background:#E1F5EE"><svg width="216" height="52" style="position:absolute;left:0;top:0"><path d="M100 52 Q140 18 175 38 Q195 28 216 32 V52Z" fill="#9FE1CB"/></svg><div style="position:relative"><div style="font-size:14px;font-weight:600;color:#085041">Green hills</div><div style="font-size:12px;color:#0F6E56">Levels 1–15</div></div><span style="position:relative;background:#0F6E56;color:#E1F5EE;font-size:12px;padding:3px 8px;border-radius:10px"><i class="ti ti-check"></i> 15/15</span></div>
+<div class="bn" style="background:#FAEEDA"><svg width="216" height="52" style="position:absolute;left:0;top:0"><path d="M90 52 Q135 22 170 42 Q192 30 216 36 V52Z" fill="#FAC775"/></svg><div style="position:relative"><div style="font-size:14px;font-weight:600;color:#633806">Desert dunes</div><div style="font-size:12px;color:#854F0B">Levels 16–30</div></div><span style="position:relative;background:#FFFFFF;color:#633806;font-size:12px;padding:3px 8px;border-radius:10px">7/15</span></div>
+<div style="position:relative;height:178px">
+<svg width="216" height="178" style="position:absolute;left:0;top:0"><polyline points="56,18 106,54 156,90 106,126 56,162" fill="none" stroke="#FAC775" stroke-width="3" stroke-dasharray="4 6" stroke-linecap="round"/></svg>
+<div class="nd" style="left:40px;top:2px;width:32px;height:32px;background:#FAC775;color:#633806">20</div>
+<div class="nd" style="left:90px;top:38px;width:32px;height:32px;background:#FAC775;color:#633806">21</div>
+<div class="nd" style="left:134px;top:68px;width:44px;height:44px;background:#BA7517;color:#FFFFFF;font-size:16px;outline:3px solid #FAC775;outline-offset:2px">22</div>
+<div class="nd" style="left:90px;top:110px;width:32px;height:32px;background:#EFEFEF;color:#878787"><i class="ti ti-lock"></i></div>
+<div class="nd" style="left:40px;top:146px;width:32px;height:32px;background:#EFEFEF;color:#878787"><i class="ti ti-lock"></i></div>
+</div>
+<div class="bn" style="background:#EEEDFE"><div><div style="font-size:14px;font-weight:600;color:#3C3489">Starry night</div><div style="font-size:12px;color:#534AB7">Finish Desert dunes to unlock</div></div><i class="ti ti-lock" style="font-size:18px;color:#534AB7"></i></div>
+</div></div><figcaption>Map with done, current and locked levels</figcaption></figure>
+<table class="ref"><tr><th>World</th><th>Banner</th><th>Hill / done node</th><th>Title text</th><th>Subtitle text</th></tr>
+<tr><td>Green hills</td><td><span class="sw" style="background:#E1F5EE"></span>#E1F5EE</td><td><span class="sw" style="background:#9FE1CB"></span>#9FE1CB</td><td><span class="sw" style="background:#085041"></span>#085041</td><td><span class="sw" style="background:#0F6E56"></span>#0F6E56</td></tr>
+<tr><td>Desert dunes</td><td><span class="sw" style="background:#FAEEDA"></span>#FAEEDA</td><td><span class="sw" style="background:#FAC775"></span>#FAC775</td><td><span class="sw" style="background:#633806"></span>#633806</td><td><span class="sw" style="background:#854F0B"></span>#854F0B</td></tr>
+<tr><td>Starry night</td><td><span class="sw" style="background:#EEEDFE"></span>#EEEDFE</td><td><span class="sw" style="background:#AFA9EC"></span>#AFA9EC</td><td><span class="sw" style="background:#3C3489"></span>#3C3489</td><td><span class="sw" style="background:#534AB7"></span>#534AB7</td></tr>
+<tr><td>Locked node</td><td colspan="4"><span class="sw" style="background:#EFEFEF"></span>#EFEFEF fill, <span class="sw" style="background:#878787"></span>#878787 lock icon</td></tr></table>
+</div></section>
+
+<section id="bonus"><h2>Bonus words and word meanings</h2>
+<p class="note">Star button sits above Hint with a count badge (hidden at 0). Tapping a fully found word (outside Pick mode) opens the meaning sheet and outlines that word. "+2" is a placeholder for your existing payout; on replays show "+0" and the line "No coins on replays".</p>
+<div class="row" id="bonusRow"></div></section>
+
+<section id="tutorial"><h2>Tutorial and settings</h2>
+<p class="note">Tutorial step 1 doesn't block anything: the hand loops along the first word's letters, hides on touch and returns after 4 s idle. Later steps (Hint on level 2, Pick on level 3, bonus on first bonus word) use a 60% dim layer with the target button raised above it.</p>
+<div class="row" id="tutRow"></div></section>
+
+<section id="daily"><h2>Menu and daily puzzle</h2>
+<p class="note">Menu backdrop follows the player's current world. Daily card shows this week (Mon–Sun): filled = done, ring = today, gray = future. "Word Wheel" is a placeholder name; coin amounts are placeholders.</p>
+<div class="row" id="dailyRow"></div></section>
+
+<section id="feedback"><h2>Feedback timing</h2>
+<p class="note">Every row is triggered by a <code>GameEvents</code> event.</p>
+<table class="ref">
+<tr><th>Moment</th><th>What moves</th><th>Timing</th><th>Sound</th><th>Vibration</th></tr>
+<tr><td>Letter selected</td><td>Letter circle fills, scales 1 → 1.15 → 1</td><td>0.08 s</td><td>Tick, pitch +6% per letter</td><td>Light</td></tr>
+<tr><td>New word</td><td>Letters fly from pill into cells one by one; each cell pops 1.2 → 1</td><td>0.25 s each, 0.05 s apart</td><td>Chime</td><td>Medium</td></tr>
+<tr><td>Already found</td><td>Those grid cells pulse twice; pill fades</td><td>0.4 s</td><td>Soft "bonk"</td><td>Light</td></tr>
+<tr><td>Not a word</td><td>Pill shakes ±8 px three times, then fades</td><td>0.3 s</td><td>Low thud</td><td>None</td></tr>
+<tr><td>Bonus word</td><td>Pill flies to the star button, button bounces, "+2" floats up</td><td>0.5 s</td><td>Sparkle</td><td>Light</td></tr>
+<tr><td>Hint / Pick reveal</td><td>Cell flips (scale X 1 → 0 → 1), letter appears halfway</td><td>0.3 s</td><td>Whoosh</td><td>Medium</td></tr>
+<tr><td>Coins change</td><td>Counter counts to the new value</td><td>0.5 s</td><td>Clink (gains only)</td><td>None</td></tr>
+<tr><td>Shuffle</td><td>Letters slide around the circle to new spots</td><td>0.3 s</td><td>Swoosh</td><td>Light</td></tr>
+<tr><td>Last word</td><td>0.6 s pause, grid ripples cell by cell, then the confetti card</td><td>~1.2 s</td><td>Win jingle</td><td>Heavy</td></tr>
+</table></section>
+</main>
+
+<script>
+// One palette per world, in world order (Home, Coast and Cosmos were the Cozy, Clean and Night drafts).
+const T=[
+{name:'Garden',bg:'#E1F5EE',ink:'#085041',hb:'#FFFFFF',hd:'#9FE1CB',fb:'#1D9E75',ft:'#FFFFFF',wb:'#FFFFFF',wd:'#9FE1CB',lt:'#085041',sb:'#1D9E75',st:'#FFFFFF',ln:'#1D9E75',pb:'#0F6E56',pt:'#FFFFFF',cb:'#FAEEDA',ct:'#633806',bb:'#FFFFFF',bt:'#0F6E56',h1:'#9FE1CB',h2:'#5DCAA5',sun:'#FAC775',sky:'#085041',star:'#E1F5EE'},
+{name:'Home',bg:'#FAECE7',ink:'#712B13',hb:'#FFFFFF',hd:'#F5C4B3',fb:'#FAC775',ft:'#633806',wb:'#F5C4B3',wd:'#F0997B',lt:'#712B13',sb:'#D85A30',st:'#FFFFFF',ln:'#D85A30',pb:'#FFFFFF',pt:'#712B13',cb:'#FFFFFF',ct:'#633806',bb:'#FFFFFF',bt:'#993C1D',h1:'#F5C4B3',h2:'#F0997B',sun:'#FAC775',sky:'#712B13',star:'#FAC775'},
+{name:'Coast',bg:'#E6F1FB',ink:'#0C447C',hb:'#FFFFFF',hd:'#B5D4F4',fb:'#378ADD',ft:'#FFFFFF',wb:'#FFFFFF',wd:'#B5D4F4',lt:'#0C447C',sb:'#378ADD',st:'#FFFFFF',ln:'#378ADD',pb:'#185FA5',pt:'#FFFFFF',cb:'#FAEEDA',ct:'#633806',bb:'#FFFFFF',bt:'#185FA5',h1:'#B5D4F4',h2:'#85B7EB',sun:'#FAC775',sky:'#0C447C',star:'#E6F1FB'},
+{name:'Desert',bg:'#FAEEDA',ink:'#633806',hb:'#FFFFFF',hd:'#FAC775',fb:'#BA7517',ft:'#FFFFFF',wb:'#FFFFFF',wd:'#FAC775',lt:'#633806',sb:'#BA7517',st:'#FFFFFF',ln:'#BA7517',pb:'#854F0B',pt:'#FFFFFF',cb:'#FFFFFF',ct:'#633806',bb:'#FFFFFF',bt:'#854F0B',h1:'#FAC775',h2:'#EF9F27',sun:'#F0997B',sky:'#633806',star:'#FAEEDA'},
+{name:'Mountain',bg:'#F1EFE8',ink:'#2C2C2A',hb:'#FFFFFF',hd:'#D3D1C7',fb:'#0F6E56',ft:'#FFFFFF',wb:'#FFFFFF',wd:'#D3D1C7',lt:'#2C2C2A',sb:'#0F6E56',st:'#FFFFFF',ln:'#0F6E56',pb:'#444441',pt:'#FFFFFF',cb:'#FAEEDA',ct:'#633806',bb:'#FFFFFF',bt:'#444441',h1:'#D3D1C7',h2:'#B4B2A9',sun:'#FAC775',sky:'#2C2C2A',star:'#F1EFE8'},
+{name:'City',bg:'#EEEDFE',ink:'#3C3489',hb:'#FFFFFF',hd:'#CECBF6',fb:'#534AB7',ft:'#FFFFFF',wb:'#FFFFFF',wd:'#CECBF6',lt:'#3C3489',sb:'#534AB7',st:'#FFFFFF',ln:'#534AB7',pb:'#3C3489',pt:'#FFFFFF',cb:'#FAEEDA',ct:'#633806',bb:'#FFFFFF',bt:'#534AB7',h1:'#CECBF6',h2:'#AFA9EC',sun:'#F5C4B3',sky:'#3C3489',star:'#EEEDFE'},
+{name:'Cosmos',bg:'#26215C',ink:'#EEEDFE',hb:'#3C3489',hd:'#534AB7',fb:'#5DCAA5',ft:'#04342C',wb:'#3C3489',wd:'#534AB7',lt:'#EEEDFE',sb:'#5DCAA5',st:'#04342C',ln:'#5DCAA5',pb:'#5DCAA5',pt:'#04342C',cb:'#3C3489',ct:'#FAC775',bb:'#3C3489',bt:'#CECBF6',h1:'#3C3489',h2:'#534AB7',sun:'#CECBF6',sky:'#26215C',star:'#CECBF6'}];
+const ROLES=[['background','bg'],['text','ink'],['tileEmpty','hb'],['tileEmptyBorder','hd'],['tileFilled','fb'],['tileFilledText','ft'],['wheel','wb'],['wheelBorder','wd'],['letter','lt'],['select','sb'],['selectText','st'],['swipeLine','ln'],['wordPill','pb'],['wordPillText','pt'],['coinPill','cb'],['coinText','ct'],['button','bb'],['buttonIcon','bt']];
+const CELLS={'0,4':['O',0],'1,4':['N',0],'2,0':['S',1],'2,1':['T',1],'2,2':['O',1],'2,3':['N',1],'2,4':['E',1],'3,1':['O',0],'3,3':['E',1],'4,1':['N',0],'4,3':['T',1],'5,1':['E',0]};
+const f=x=>x.toFixed(1);
+const pts=list=>list.map(p=>f(p[0])+','+f(p[1])).join(' ');
+const $=id=>document.getElementById(id);
+const fig=(html,cap)=>`<figure>${html}<figcaption>${cap}</figcaption></figure>`;
+
+$('palTable').innerHTML=`<table class="ref"><tr><th>Field</th>${T.map(t=>`<th>${t.name}</th>`).join('')}</tr>${ROLES.map(([n,k])=>`<tr><td><code>${n}</code></td>${T.map(t=>`<td><span class="sw" style="background:${t[k]}"></span>${t[k]}</td>`).join('')}</tr>`).join('')}</table>`;
+
+function btn(t,icon,label,cost,badge){return `<div class="btn"><div class="rb" title="${label}" style="background:${t.bb};color:${t.bt}"><i class="ti ${icon}"></i></div>${badge?`<span class="badge">${badge}</span>`:''}${cost?`<span class="cost" style="background:${t.bb};color:${t.bt}">${cost}</span>`:''}</div>`}
+
+function game(t,o={}){
+const rows=o.rows||6,cols=o.cols||5,cells=o.cells||CELLS,L=o.letters||['S','T','O','N','E'],sel=o.sel||[];
+let g='';
+for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){const k=r+','+c,v=cells[k];
+if(!v){g+='<div></div>';continue}
+const hl=(o.hl||[]).includes(k)?`outline:2px solid ${t.ink};outline-offset:1px;`:'';
+g+=v[1]?`<div class="cell" style="${hl}background:${t.fb};color:${t.ft}">${v[0]}</div>`:`<div class="cell" style="background:${t.hb};border:1px solid ${t.hd}"></div>`}
+const n=L.length,pos=L.map((_,i)=>{const a=(-90+360/n*i)*Math.PI/180;return[66+45*Math.cos(a),66+45*Math.sin(a)]});
+let w='';
+if(sel.length>1)w+=`<svg width="132" height="132"><polyline points="${pts(sel.map(i=>pos[i]))}" fill="none" stroke="${t.ln}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+if(o.under)w+=o.under(pos,t);
+L.forEach((l,i)=>{const s=sel.includes(i);w+=`<div class="lt" style="left:${f(pos[i][0])}px;top:${f(pos[i][1])}px;background:${s?t.sb:'transparent'};color:${s?t.st:t.lt}">${l}</div>`});
+w+=`<i class="ti ti-arrows-shuffle" title="Shuffle" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:17px;color:${t.lt}"></i>`;
+if(o.over)w+=o.over(pos,t);
+const pill=o.pill!==undefined?o.pill:(o.word?`<div class="pill" style="background:${t.pb};color:${t.pt}">${o.word}</div>`:'<div style="height:24px"></div>');
+return `<div class="ph" style="background:${o.bg||t.bg}">${o.back||''}<div class="ui">
+<div class="top"><span class="rb sm" style="background:${t.bb};color:${t.bt}"><i class="ti ti-menu-2"></i></span><span class="lvl" style="background:${t.hb};color:${t.ink}">${o.level||'Level 12'}</span><span class="coin" style="background:${t.cb};color:${t.ct}"><i class="ti ti-coin"></i> ${o.coins||240}</span></div>
+<div class="grid" style="grid-template-columns:repeat(${cols},26px);margin-top:4px">${g}</div>
+${pill}
+<div class="bot"><div class="col">${o.jar?btn(t,'ti-star','Bonus words','',o.jar):''}${btn(t,'ti-bulb','Hint','50')}</div>
+<div class="wheel" style="background:${t.wb};border:1px solid ${t.wd}">${w}</div>
+<div class="col">${btn(t,'ti-hand-finger','Pick','100')}</div></div>
+</div>${o.overlay||''}</div>`}
+
+
+const hills=(sun,h1,h2)=>`<svg class="fill" width="240" height="427"><circle cx="190" cy="100" r="24" fill="${sun}"/><path d="M0 280 Q60 230 120 270 Q180 240 240 250 V427 H0Z" fill="${h1}"/><path d="M0 335 Q80 290 150 330 Q200 315 240 320 V427 H0Z" fill="${h2}"/></svg>`;
+const STARS=[[20,40],[60,24],[100,60],[140,30],[30,110],[90,130],[215,150],[160,100],[50,190],[225,45],[120,175],[200,215],[15,240],[75,230]];
+// World backdrops, drawn from each palette's h1/h2 (layers), sun, sky and star colours.
+// Placeholders for the real art: the same composition guide (sky and edges busy, middle calm).
+const svg=inner=>`<svg class="fill" width="240" height="427">${inner}</svg>`;
+const tri=(x,y,w,h,c)=>`<polygon points="${x},${y-h} ${x-w/2},${y} ${x+w/2},${y}" fill="${c}"/>`;
+const SCENES={
+Garden:t=>svg(`<circle cx="190" cy="88" r="24" fill="${t.sun}"/>
+<ellipse cx="55" cy="72" rx="26" ry="9" fill="#FFFFFF" opacity="0.8"/><ellipse cx="72" cy="64" rx="16" ry="9" fill="#FFFFFF" opacity="0.8"/>
+<path d="M0 300 Q70 250 140 285 Q200 262 240 270 V427 H0Z" fill="${t.h1}"/>
+${[[34,272],[58,266],[206,262]].map(([x,y])=>`<rect x="${x-2}" y="${y}" width="4" height="14" fill="${t.sky}" opacity="0.5"/><circle cx="${x}" cy="${y-4}" r="11" fill="${t.h2}"/>`).join('')}
+<path d="M0 362 Q90 322 160 356 Q210 342 240 346 V427 H0Z" fill="${t.h2}"/>
+${[[20,392],[44,404],[70,388],[180,398],[204,384],[226,402]].map(([x,y],i)=>`<line x1="${x}" y1="${y}" x2="${x}" y2="${y+10}" stroke="${t.sky}" stroke-width="1.5" opacity="0.5"/><circle cx="${x}" cy="${y}" r="4" fill="${i%2?t.sun:'#FFFFFF'}"/>`).join('')}`),
+Home:t=>svg(`${[0,1,2,3,4,5,6,7].map(i=>`<rect x="${i*32+8}" y="-100" width="12" height="480" fill="${t.h1}" opacity="0.35"/>`).join('')}
+<rect x="150" y="38" width="66" height="84" rx="4" fill="#FFFFFF" stroke="${t.h2}" stroke-width="5"/>
+<circle cx="196" cy="62" r="11" fill="${t.sun}"/><path d="M152 110 Q175 92 214 104 V120 H152Z" fill="${t.h1}"/>
+<line x1="183" y1="38" x2="183" y2="122" stroke="${t.h2}" stroke-width="4"/><line x1="150" y1="80" x2="216" y2="80" stroke="${t.h2}" stroke-width="4"/>
+<rect x="22" y="54" width="52" height="40" rx="2" fill="#FFFFFF" stroke="${t.h2}" stroke-width="4"/><path d="M26 90 L40 74 L50 84 L58 76 L70 90Z" fill="${t.h1}"/>
+<path d="M48 54 L48 44" stroke="${t.h2}" stroke-width="2"/>
+<rect x="0" y="380" width="240" height="47" fill="${t.h2}"/>${[60,120,180].map(x=>`<line x1="${x}" y1="380" x2="${x}" y2="427" stroke="${t.h1}" stroke-width="2"/>`).join('')}
+<ellipse cx="120" cy="406" rx="80" ry="12" fill="${t.h1}"/>`),
+Coast:t=>svg(`<circle cx="58" cy="90" r="24" fill="${t.sun}"/>
+${[[150,70],[178,88],[200,62]].map(([x,y])=>`<path d="M${x} ${y} q5 -5 10 0 q5 -5 10 0" stroke="${t.sky}" stroke-width="1.5" fill="none" opacity="0.6"/>`).join('')}
+<path d="M0 300 Q30 292 60 300 T120 300 T180 300 T240 300 V427 H0Z" fill="${t.h1}"/>
+<path d="M166 298 H206 L198 309 H173Z" fill="${t.sky}"/><line x1="186" y1="298" x2="186" y2="258" stroke="${t.sky}" stroke-width="2"/><path d="M188 296 V262 L206 296Z" fill="#FFFFFF"/><path d="M184 296 V268 L170 296Z" fill="#FFFFFF" opacity="0.85"/>
+<path d="M0 345 Q30 337 60 345 T120 345 T180 345 T240 345 V427 H0Z" fill="${t.h2}"/>
+<path d="M0 398 Q120 380 240 402 V427 H0Z" fill="${t.sun}" opacity="0.85"/>`),
+Desert:t=>svg(`<circle cx="172" cy="95" r="32" fill="${t.sun}" opacity="0.9"/>
+<path d="M0 292 Q60 252 130 286 Q190 256 240 276 V427 H0Z" fill="${t.h1}"/>
+<g stroke="${t.sky}" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.55"><path d="M56 292 Q60 272 55 252"/><path d="M55 252 q-14 -2 -22 9"/><path d="M55 252 q14 -4 22 7"/><path d="M55 252 q-9 -11 -21 -10"/><path d="M55 252 q8 -11 20 -9"/></g>
+<path d="M0 352 Q80 312 160 346 Q210 330 240 336 V427 H0Z" fill="${t.h2}"/>
+<g stroke="${t.h1}" stroke-width="1.5" fill="none" opacity="0.7"><path d="M20 380 Q60 366 100 378"/><path d="M130 392 Q170 378 220 388"/><path d="M60 406 Q100 394 140 404"/></g>`),
+Mountain:t=>svg(`<circle cx="58" cy="82" r="20" fill="${t.sun}"/>
+<polygon points="0,300 50,200 95,258 140,168 200,250 240,208 240,427 0,427" fill="${t.h1}"/>
+<polygon points="140,168 126,192 134,188 140,196 147,188 155,194" fill="#FFFFFF"/><polygon points="50,200 40,218 49,214 56,221 61,213" fill="#FFFFFF"/>
+<polygon points="0,352 70,280 120,330 180,270 240,322 240,427 0,427" fill="${t.h2}"/>
+${[[16,410],[34,404],[52,414],[190,408],[208,400],[228,412]].map(([x,y])=>tri(x,y,16,34,t.fb)).join('')}`),
+City:t=>{let back='',front='';
+[[0,40,150],[38,30,190],[66,44,130],[108,26,210],[132,40,160],[170,34,200],[202,38,140]].forEach(([x,w,h])=>back+=`<rect x="${x}" y="${427-h-20}" width="${w}" height="${h+20}" fill="${t.h1}"/>`);
+[[0,46,90],[44,34,120],[76,50,80],[150,40,110],[188,52,95]].forEach(([x,w,h])=>{front+=`<rect x="${x}" y="${427-h}" width="${w}" height="${h}" fill="${t.h2}"/>`;
+for(let wy=427-h+10;wy<420;wy+=16)for(let wx=x+7;wx<x+w-8;wx+=12)front+=`<rect x="${wx}" y="${wy}" width="5" height="7" fill="#FFFFFF" opacity="${(wx+wy)%3?0.25:0.6}"/>`});
+return svg(`<circle cx="190" cy="80" r="20" fill="${t.sun}"/>${back}${front}`)},
+Cosmos:t=>svg(`${STARS.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="${i%3?1:1.8}" fill="${t.star}"/>`).join('')}
+<circle cx="52" cy="92" r="18" fill="${t.star}"/><circle cx="60" cy="86" r="16" fill="${t.sky}"/>
+<circle cx="182" cy="112" r="20" fill="${t.h2}"/><ellipse cx="182" cy="112" rx="34" ry="8" fill="none" stroke="${t.star}" stroke-width="2" transform="rotate(-18 182 112)"/>
+<path d="M0 372 Q90 332 170 366 Q205 356 240 360 V427 H0Z" fill="${t.h2}"/>`)};
+const dimLayer=d=>`<div class="fill" style="background:rgba(0,0,0,${(d/100).toFixed(2)})"></div>`;
+$('games').innerHTML=T.map(t=>fig(game(t,{sel:[1,2,3],word:'TON',back:SCENES[t.name](t)+dimLayer(15),level:t.name+' · 12'}),`${t.name}`)).join('');
+$('th').innerHTML=T.map((t,i)=>`<button data-v="${i}">${t.name}</button>`).join('');
+let S={t:2,b:'world',img:null,dim:15};
+const names={world:'',plain:'Level 12',hills:'Green hills · 12',sky:'Starry night · 12',img:'Your world · 12'};
+function renderLive(){
+const t=T[S.t];let bg=t.bg,back='';
+const dim=`<div class="fill" style="background:rgba(0,0,0,${(S.dim/100).toFixed(2)})"></div>`;
+if(S.b==='world')back=SCENES[t.name](t)+dim;
+if(S.b==='hills')back=hills(t.sun,t.h1,t.h2)+dim;
+if(S.b==='sky'){bg=t.sky;back=`<svg class="fill" width="240" height="427">${STARS.map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="${i%3?1:1.8}" fill="${t.star}"/>`).join('')}<circle cx="190" cy="100" r="20" fill="${t.star}"/><path d="M0 370 Q90 330 170 365 Q205 355 240 358 V427 H0Z" fill="${t.h2}"/></svg>`+dim}
+if(S.b==='img'){bg='#444444';back=`<div class="fill" id="bgimg" style="background-size:cover;background-position:center"></div>`+dim}
+$('live').innerHTML=game(t,{sel:[1,2,3],word:'TON',bg,back,level:S.b==='world'?t.name+' · 12':names[S.b]});
+if(S.b==='img'&&S.img)$('bgimg').style.backgroundImage=`url("${S.img}")`;
+document.querySelectorAll('#th button').forEach(x=>x.classList.toggle('on',+x.dataset.v===S.t));
+document.querySelectorAll('#bd button').forEach(x=>x.classList.toggle('on',x.dataset.v===S.b))}
+function handle(file){
+if(!file||!file.type||!file.type.startsWith('image/')){$('err').textContent='That file is not an image. Try a JPG or PNG.';return}
+$('err').textContent='';if(S.img)URL.revokeObjectURL(S.img);
+S.img=URL.createObjectURL(file);S.b='img';renderLive()}
+$('th').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.t=+b.dataset.v;renderLive()});
+$('bd').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+if(b.dataset.v==='img'&&!S.img){$('err').textContent='Choose or drop an image first.';return}
+$('err').textContent='';S.b=b.dataset.v;renderLive()});
+$('file').addEventListener('change',e=>handle(e.target.files[0]));
+$('live').addEventListener('dragover',e=>e.preventDefault());
+$('live').addEventListener('drop',e=>{e.preventDefault();handle(e.dataTransfer.files[0])});
+$('dim').addEventListener('input',e=>{S.dim=+e.target.value;$('dimv').textContent=S.dim+'%';renderLive()});
+renderLive();
+
+const A=T[2]; // Coast: the bonus, tutorial and daily drafts were drawn in it
+const bonusOv=`<div class="fill" style="background:rgba(0,0,0,0.45);display:flex;align-items:center;justify-content:center"><div style="width:196px;background:#FFFFFF;border-radius:16px;padding:14px 16px">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:15px;font-weight:600"><i class="ti ti-star" style="color:#BA7517"></i> Bonus words</span><i class="ti ti-x" style="font-size:18px;color:#5E5E5E"></i></div>
+<div style="margin:2px 0 6px;font-size:12px;color:#5E5E5E">3 found this level</div>
+${['NOTES','ONSET','TOE'].map((w,i,a)=>`<div class="brow" style="${i===a.length-1?'border-bottom:none':''}"><span style="letter-spacing:1px">${w}</span><span style="font-size:12px;color:#854F0B">+2 <i class="ti ti-coin"></i></span></div>`).join('')}
+<div style="margin-top:8px;font-size:11px;color:#5E5E5E;text-align:center">Tap a word to see its meaning</div></div></div>`;
+const tiles='STONE'.split('').map(x=>`<span style="width:24px;height:24px;border-radius:5px;background:#378ADD;color:#FFFFFF;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:600">${x}</span>`).join('');
+const meaningOv=`<div class="fill" style="background:rgba(0,0,0,0.35)"></div><div style="position:absolute;left:0;right:0;bottom:0;background:#FFFFFF;border-radius:20px 20px 0 0;padding:10px 16px 16px">
+<div style="width:36px;height:4px;border-radius:2px;background:#D1D1D1;margin:0 auto 12px"></div>
+<div style="display:flex;gap:3px">${tiles}</div>
+<div style="margin:8px 0 2px;font-size:12px;color:#5E5E5E">noun</div>
+<div style="margin:0 0 12px;font-size:13px;line-height:1.5">A small piece of rock, or the hard material that rocks are made of.</div>
+<div style="background:#185FA5;color:#FFFFFF;text-align:center;font-size:14px;font-weight:600;padding:9px;border-radius:10px">Close</div></div>`;
+$('bonusRow').innerHTML=fig(game(A,{jar:3,coins:246,overlay:bonusOv}),'Bonus list (tap the star)')+fig(game(A,{jar:3,coins:246,hl:['2,0','2,1','2,2','2,3','2,4'],overlay:meaningOv}),'Meaning sheet (tap a found word)');
+
+const tut=game(A,{rows:3,cols:3,cells:{'0,0':['C',0],'0,1':['A',0],'0,2':['T',0],'1,1':['C',0],'2,1':['T',0]},letters:['C','A','T'],level:'Level 1',coins:100,
+pill:`<div style="margin-top:auto;background:${A.ink};color:#FFFFFF;font-size:13px;padding:8px 12px;border-radius:10px;text-align:center;line-height:1.4">Swipe across the letters<br>to make a word</div>`,
+under:pos=>`<svg width="132" height="132"><polyline points="${pts(pos)}" fill="none" stroke="#85B7EB" stroke-width="4" stroke-dasharray="2 7" stroke-linecap="round"/></svg>`,
+over:pos=>`<i class="ti ti-hand-finger" style="position:absolute;left:${f(pos[1][0]-6)}px;top:${f(pos[1][1]+6)}px;font-size:30px;color:${A.ink}"></i>`});
+const tg=on=>`<span class="tg" style="background:${on?'#378ADD':'#B3B3B3'}"><i style="${on?'right:2px':'left:2px'}"></i></span>`;
+const srow=(icon,label,right,col)=>`<div class="sr"><span style="${col?'color:'+col:''}"><i class="ti ${icon}" style="font-size:16px;vertical-align:-2px;margin-right:8px;color:${col||'#5E5E5E'}"></i>${label}</span>${right}</div>`;
+const chev=t=>`<span style="color:#878787;font-size:12px">${t} <i class="ti ti-chevron-right"></i></span>`;
+const settings=`<div class="ph" style="background:#EFEFEF"><div style="padding:14px 12px;display:flex;flex-direction:column;gap:12px;height:100%">
+<div style="display:flex;align-items:center;gap:8px"><i class="ti ti-chevron-left" style="font-size:18px"></i><span style="font-weight:600;font-size:15px">Settings</span></div>
+<div class="grp">${srow('ti-volume','Sound effects',tg(1))}${srow('ti-music','Music',tg(1))}${srow('ti-device-mobile-vibration','Vibration',tg(1))}</div>
+<div class="grp">${srow('ti-hand-click','Left-handed',tg(0))}${srow('ti-language','Language',chev('English'))}</div>
+<div class="grp">${srow('ti-school','Replay tutorial',chev(''))}${srow('ti-trash','Reset progress','','#A32D2D')}</div>
+<div style="margin-top:auto;text-align:center;font-size:11px;color:#5E5E5E">Version 0.1 · Credits</div></div></div>`;
+$('tutRow').innerHTML=fig(tut,'Tutorial step 1 (level 1)')+fig(settings,'Settings (gear on menu, or ☰ → Settings in game)');
+
+const DAYS=['M','T','W','T','F','S','S'];
+const week=(done,today)=>`<div class="wk">${DAYS.map((d,i)=>{let s;
+if(i<done)s=`<div class="dt" style="background:#EF9F27;color:#412402"><i class="ti ti-check"></i></div>`;
+else if(i===today)s=`<div class="dt" style="border:2px solid #BA7517"></div>`;
+else s=`<div class="dt" style="background:#EFEFEF"></div>`;
+return `<div class="dy">${s}${d}</div>`}).join('')}</div>`;
+const dunes=hills('#FAC775','#FAC775','#EF9F27');
+const menu=`<div class="ph" style="background:#FAEEDA">${dunes}<div class="ui" style="align-items:stretch;gap:12px">
+<div class="top"><span class="rb sm" style="background:#FFFFFF;color:#854F0B"><i class="ti ti-settings"></i></span><span class="coin" style="background:#FFFFFF;color:#633806"><i class="ti ti-coin"></i> 240</span></div>
+<div style="text-align:center"><div style="font-size:22px;font-weight:600;color:#633806">Word Wheel</div><div style="font-size:12px;color:#854F0B">Desert dunes · level 22</div></div>
+<div style="background:#BA7517;color:#FFFFFF;border-radius:14px;height:46px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:16px;font-weight:600"><i class="ti ti-player-play"></i> Continue</div>
+<div style="background:#FFFFFF;border-radius:14px;padding:12px">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><div><div style="font-size:14px;font-weight:600;color:#412402">Daily puzzle</div><div style="font-size:12px;color:#854F0B">Sat, Dec 19</div></div><span style="background:#FAECE7;color:#712B13;font-size:12px;padding:3px 8px;border-radius:10px"><i class="ti ti-flame"></i> 5 days</span></div>
+${week(5,5)}
+<div style="margin-top:10px;border:1px solid #EF9F27;color:#633806;border-radius:10px;text-align:center;padding:7px;font-size:14px;font-weight:600">Play daily</div></div>
+<div style="margin-top:auto;align-self:center;background:#FFFFFF;color:#633806;border-radius:20px;padding:7px 16px;font-size:13px;font-weight:600"><i class="ti ti-map"></i> Worlds</div>
+</div></div>`;
+const done=`<div class="ph" style="background:#FAEEDA">${dunes}<div class="fill" style="background:rgba(0,0,0,0.3)"></div><div class="fill" style="display:flex;align-items:center;justify-content:center"><div style="width:200px;background:#FFFFFF;border-radius:18px;padding:18px 14px;text-align:center">
+<i class="ti ti-flame" style="font-size:36px;color:#D85A30"></i>
+<div style="margin-top:4px;font-size:20px;font-weight:600;color:#4A1B0C">6 day streak</div>
+<div style="margin:2px 0 12px;font-size:12px;color:#993C1D">Daily puzzle complete · best 9</div>
+${week(6,-1)}
+<div style="margin:12px auto 4px;display:inline-block;background:#FAEEDA;color:#633806;font-size:14px;font-weight:600;padding:5px 14px;border-radius:12px">+25 <i class="ti ti-coin"></i></div>
+<div style="margin:4px 0 12px;font-size:12px;color:#5E5E5E">Next puzzle in 12h 41m</div>
+<div style="background:#BA7517;color:#FFFFFF;border-radius:10px;padding:9px;font-size:14px;font-weight:600">Home</div>
+</div></div></div>`;
+$('dailyRow').innerHTML=fig(menu,'Menu with daily card')+fig(done,'Daily complete');
+
+document.querySelectorAll('#zoom button').forEach(b=>b.addEventListener('click',()=>{
+document.documentElement.style.setProperty('--z',b.dataset.z);
+document.querySelectorAll('#zoom button').forEach(x=>x.classList.toggle('on',x===b))}));
+</script>
+</body>
+</html>

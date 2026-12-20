@@ -3,34 +3,43 @@ using System.Collections.Generic;
 using System.Linq;
 using TMPro;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 /// <summary>
 /// Runs the level chosen in the menu (GameSession.LevelIndex): restores saved progress,
 /// checks submitted words (grid words, then bonus words from the dictionary), sells
-/// letter hints for coins earned with bonus words, saves after every change, and
-/// celebrates when the level is done.
+/// letter hints for coins earned with bonus words (free hints from the fortune wheel are
+/// used first), saves after every change, and celebrates when the level is done; every
+/// FortuneWheel.LevelsPerSpin-th level also earns a wheel spin. Every outcome gets animation, sound and haptics
+/// (the timings follow the design drafts' feedback table). The scene wears the theme of
+/// the level's world. Back (BackGesture) closes the open card or sheet, or else opens the
+/// ☰ sheet: never straight out of the level, as an edge swipe can happen by accident.
 /// </summary>
-public class LevelController : MonoBehaviour
+public class LevelController : MonoBehaviour, IThemed, IBackHandler
 {
     private const int MinBonusLength = 3;
 
     [Header("References")]
     [SerializeField] private LanguageCatalog languages; // levels and bonus words for the player's language
+    [SerializeField] private ThemeApplier theme;
+    [SerializeField] private PauseMenu pauseMenu;
     [SerializeField] private LetterWheel wheel;
     [SerializeField] private WordBoard board;
-    [SerializeField] private TMP_Text previewText;
+    [SerializeField] private WordPill pill;
     [SerializeField] private TMP_Text levelTitle;
-    [SerializeField] private TMP_Text bonusText;
+    [SerializeField] private BonusButton bonusButton;
+    [SerializeField] private BonusWordsPanel bonusPanel;
     [SerializeField] private TMP_Text coinText;
     [SerializeField] private Button pickHintButton;
+    [SerializeField] private HintButton randomHint;
+    [SerializeField] private HintButton pickHint;
     [SerializeField] private LevelCompletePanel completePanel;
+    [SerializeField] private WheelPanel wheelPanel;
 
     [Header("Hints")]
-    [SerializeField] private int coinsPerBonusWord = 2; // only on a level's first playthrough
-    [SerializeField] private int randomHintCost = 5;
-    [SerializeField] private int pickHintCost = 10;
+    [SerializeField] private int coinsPerBonusWord = 20; // only on a level's first playthrough
+    [SerializeField] private int randomHintCost = 50;
+    [SerializeField] private int pickHintCost = 100;
     [SerializeField] private Color pickModeColor = new Color(1f, 0.82f, 0.35f);
 
     private LevelCatalog catalog;
@@ -43,19 +52,24 @@ public class LevelController : MonoBehaviour
     private bool picking;     // waiting for the player to tap a tile for a pick hint
     private Color pickButtonColor;
     private bool completing;
+    private bool firstCompletion; // not a replay: finishing a world's last level gets the World complete card
     private int lastWordLength; // to tell a new letter from a backtrack on the wheel
+    private int shownCoins;     // what the counter shows while it counts to the real balance
+    private Coroutine coinCount;
 
     private void Start()
     {
         wheel.WordChanged += OnWordChanged;
         wheel.WordSubmitted += OnWordSubmitted;
         board.CellTapped += OnCellTapped;
+        wheelPanel.Closed += OnWheelClosed;
 
         LanguageCatalog.Language language = languages.Current;
         catalog = language.levels;
         levelIndex = Mathf.Clamp(GameSession.LevelIndex, 0, catalog.Count - 1);
         LevelData level = catalog[levelIndex];
-        levelTitle.text = Strings.Get("level", levelIndex + 1);
+        ThemePalette palette = theme.ApplyForLevel(levelIndex); // before anything reads the colours
+        levelTitle.text = $"{palette.DisplayName} · {levelIndex + 1}";
 
         layout = new CrosswordLayout(level.words);
         targets = new WordTargets(level.words.Select(w => w.word));
@@ -64,11 +78,11 @@ public class LevelController : MonoBehaviour
         cellShown = new bool[layout.Cells.Count];
         board.Build(layout);
         wheel.SetLetters(level.letters);
-        previewText.text = "";
         pickButtonColor = pickHintButton.image.color;
 
         // Resume: show the words and hint letters already found, without animation.
         progress = ProgressStore.GetOrCreate(level);
+        firstCompletion = !progress.completed;
         foreach (string found in progress.foundWords)
         {
             if (targets.Submit(found, out int index) != WordTargets.Result.Found) continue;
@@ -81,12 +95,15 @@ public class LevelController : MonoBehaviour
             cellShown[cell] = true;
             board.ShowLetter(cell, animate: false);
         }
-        UpdateBonusText();
+        bonusButton.SetCount(progress.bonusWords.Count);
         UpdateCoinText();
+        UpdateHintButtons();
 
         // Only possible if the app closed during the celebration.
         if (targets.AllFound) StartCoroutine(CompleteRoutine());
     }
+
+    public void ApplyTheme(ThemePalette palette) => pickModeColor = palette.select;
 
     private void OnDestroy()
     {
@@ -96,35 +113,51 @@ public class LevelController : MonoBehaviour
             wheel.WordSubmitted -= OnWordSubmitted;
         }
         if (board != null) board.CellTapped -= OnCellTapped;
+        if (wheelPanel != null) wheelPanel.Closed -= OnWheelClosed;
     }
 
     private void OnWordChanged(string word)
     {
-        if (picking && word.Length > 0) CancelPick(); // starting a swipe leaves tap mode
-        previewText.text = word;
+        if (word.Length == 0) // finger lifted: OnWordSubmitted decides what the pill does
+        {
+            lastWordLength = 0;
+            return;
+        }
+        if (picking) CancelPick();     // starting a swipe leaves tap mode
+        pill.SetWord(word);
 
         // Each letter ticks about a semitone higher, so a word sounds like a rising scale;
-        // backtracking plays the lower note again. An empty word is the finger lifting.
-        if (word.Length > 0 && word.Length != lastWordLength)
+        // backtracking plays the lower note again.
+        if (word.Length != lastWordLength)
+        {
             AudioManager.Play(Sound.LetterSelect, Mathf.Pow(1.06f, word.Length - 1));
+            Haptics.Light();
+        }
         lastWordLength = word.Length;
     }
 
     private void OnWordSubmitted(string word)
     {
-        if (word.Length < 2) return; // a tap or single letter isn't an attempt
+        if (word.Length < 2) // a tap or single letter isn't an attempt
+        {
+            pill.FadeOut();
+            return;
+        }
 
         switch (targets.Submit(word, out int index))
         {
             case WordTargets.Result.Found:
-                previewText.text = "";
+                pill.SetWord(""); // the letters fly from the wheel into the grid instead
+                Haptics.Medium();
                 MarkFound(index, wheel.LastWordPositions);
                 FindCompletedWords();
                 ProgressStore.Save();
                 break;
             case WordTargets.Result.AlreadyFound:
-                previewText.text = Strings.Get("already_found");
+                board.Pulse(index); // shows where it is
+                pill.FadeOut();
                 AudioManager.Play(Sound.AlreadyFound);
+                Haptics.Light();
                 break;
             case WordTargets.Result.NotATarget:
                 OnNonGridWord(word);
@@ -136,34 +169,40 @@ public class LevelController : MonoBehaviour
     {
         if (word.Length < MinBonusLength || !dictionary.Contains(word))
         {
-            previewText.text = Strings.Get("not_a_word");
+            pill.Shake();
             AudioManager.Play(Sound.NotAWord);
         }
         else if (progress.bonusWords.Contains(word))
         {
-            previewText.text = Strings.Get("already_found");
+            pill.ShowMessage(Strings.Get("already_found"));
             AudioManager.Play(Sound.AlreadyFound);
+            Haptics.Light();
         }
         else
         {
             progress.bonusWords.Add(word);
             AudioManager.Play(Sound.BonusWord);
+            Haptics.Light();
             // Replays of a finished level start with no bonus words, so paying again
             // would let a player farm coins on an easy level.
-            if (progress.completed)
-            {
-                previewText.text = Strings.Get("bonus_word");
-            }
-            else
-            {
-                ProgressStore.Coins += coinsPerBonusWord;
-                previewText.text = Strings.Get("bonus_word_coins", coinsPerBonusWord);
-                AudioManager.Play(Sound.Coins, delay: 0.3f); // after the sparkle
-                UpdateCoinText();
-            }
+            int coins = BonusCoins;
+            ProgressStore.Coins += coins;
             ProgressStore.Save();
-            UpdateBonusText();
+            pill.FlyTo((RectTransform)bonusButton.transform); // the word goes into the star
+            StartCoroutine(BonusArrives(progress.bonusWords.Count, coins));
         }
+    }
+
+    // What each bonus word pays in this playthrough.
+    private int BonusCoins => progress.completed ? 0 : coinsPerBonusWord;
+
+    private IEnumerator BonusArrives(int count, int coins)
+    {
+        yield return new WaitForSeconds(WordPill.FlyDuration);
+        bonusButton.Receive(count, coins);
+        if (coins == 0) yield break;
+        AudioManager.Play(Sound.Coins);
+        UpdateCoinText(animate: true);
     }
 
     /// <summary>Records a found word and reveals it; from = wheel letter positions to fly from, or null.</summary>
@@ -191,24 +230,41 @@ public class LevelController : MonoBehaviour
 
     // ---------- Hints ----------
 
-    private void RevealCell(int cell, int cost)
+    private void RevealCell(int cell, bool pick)
     {
-        ProgressStore.Coins -= cost;
+        Pay(pick);
         cellShown[cell] = true;
         progress.revealedCells.Add(cell);
         board.ShowLetter(cell, animate: true);
         AudioManager.Play(Sound.HintReveal);
+        Haptics.Medium();
         FindCompletedWords();
         ProgressStore.Save();
-        UpdateCoinText();
+        UpdateCoinText(animate: true);
+        UpdateHintButtons();
     }
 
-    private bool CanAfford(int cost)
+    // Free hints from the wheel are used before coins.
+    private bool CanUse(bool pick)
     {
-        if (ProgressStore.Coins >= cost) return true;
-        previewText.text = Strings.Get("need_coins", cost);
+        int cost = pick ? pickHintCost : randomHintCost;
+        if ((pick ? ProgressStore.PickStock : ProgressStore.HintStock) > 0 || ProgressStore.Coins >= cost) return true;
+        pill.ShowMessage(Strings.Get("need_coins", cost));
         AudioManager.Play(Sound.NotEnoughCoins);
         return false;
+    }
+
+    private void Pay(bool pick)
+    {
+        if (pick && ProgressStore.PickStock > 0) ProgressStore.PickStock--;
+        else if (!pick && ProgressStore.HintStock > 0) ProgressStore.HintStock--;
+        else ProgressStore.Coins -= pick ? pickHintCost : randomHintCost;
+    }
+
+    private void UpdateHintButtons()
+    {
+        randomHint.SetStock(ProgressStore.HintStock);
+        pickHint.SetStock(ProgressStore.PickStock);
     }
 
     private void OnCellTapped(int cell)
@@ -216,24 +272,44 @@ public class LevelController : MonoBehaviour
         if (!picking) return;
         if (cellShown[cell])
         {
-            previewText.text = Strings.Get("pick_empty");
+            pill.ShowMessage(Strings.Get("pick_empty"));
             AudioManager.Play(Sound.AlreadyFound);
             return;
         }
         CancelPick();
-        RevealCell(cell, pickHintCost);
+        RevealCell(cell, pick: true);
     }
 
     private void CancelPick()
     {
         picking = false;
         pickHintButton.image.color = pickButtonColor;
-        previewText.text = "";
+        pill.SetWord("");
     }
 
-    private void UpdateBonusText() => bonusText.text = Strings.Get("bonus_count", progress.bonusWords.Count);
+    /// <summary>Shows the coin balance; animate counts to it over 0.5 s (after delay).</summary>
+    private void UpdateCoinText(bool animate = false, float delay = 0f)
+    {
+        if (coinCount != null) StopCoroutine(coinCount);
+        if (!animate)
+        {
+            shownCoins = ProgressStore.Coins;
+            coinText.text = shownCoins.ToString();
+            return;
+        }
+        coinCount = StartCoroutine(CountCoins(ProgressStore.Coins, delay));
+    }
 
-    private void UpdateCoinText() => coinText.text = Strings.Get("coins", ProgressStore.Coins);
+    private IEnumerator CountCoins(int target, float delay)
+    {
+        if (delay > 0f) yield return new WaitForSeconds(delay);
+        int from = shownCoins;
+        yield return Tween.Run(0.5f, p =>
+        {
+            shownCoins = Mathf.RoundToInt(Mathf.Lerp(from, target, p));
+            coinText.text = shownCoins.ToString();
+        });
+    }
 
     private IEnumerator CompleteRoutine()
     {
@@ -242,6 +318,12 @@ public class LevelController : MonoBehaviour
         if (picking) CancelPick();
         wheel.enabled = false; // disabled components stop receiving pointer events
 
+        bool hasNext = levelIndex + 1 < catalog.Count;
+        bool worldEnd = !hasNext || ThemeCatalog.WorldOf(levelIndex + 1) != ThemeCatalog.WorldOf(levelIndex);
+        // A wheel spin every few levels, on the first completion only (like bonus coins), saved
+        // together with the completion so it can't be lost or earned twice.
+        if (firstCompletion && FortuneWheel.IsSpinLevel(levelIndex)) FortuneWheel.EarnSpin(worldEnd);
+
         progress.completed = true;
         // Replaying a finished level starts from an empty board, with bonus words to find again.
         progress.foundWords.Clear();
@@ -249,18 +331,60 @@ public class LevelController : MonoBehaviour
         progress.revealedCells.Clear();
         ProgressStore.Save();
 
+        yield return new WaitForSeconds(0.6f); // a beat to see the finished grid
         AudioManager.Play(Sound.LastWord);
+        Haptics.Heavy();
         yield return board.Celebrate();
-        AudioManager.Play(Sound.LevelComplete);
-        completePanel.Show(levelIndex + 1, levelIndex + 1 < catalog.Count);
+
+        bool spin = FortuneWheel.OwedSpins > 0; // this level's spin, or one left from before
+        if (firstCompletion && worldEnd)
+        {
+            // Two jingles layered: a bright steel-drum tune over a punchy hit.
+            AudioManager.Play(Sound.WorldComplete);
+            AudioManager.Play(Sound.WorldCompleteHit);
+            completePanel.ShowWorldComplete(theme.Themes.ForLevel(levelIndex), hasNext ? theme.Themes.ForLevel(levelIndex + 1) : null, spin);
+        }
+        else
+        {
+            AudioManager.Play(Sound.LevelComplete);
+            completePanel.Show(levelIndex + 1, hasNext, spin);
+        }
+    }
+
+    // ---------- Back ----------
+
+    public RectTransform BackPage => null; // the game has no sliding pages
+
+    public void Back()
+    {
+        if (wheelPanel.gameObject.activeSelf) wheelPanel.OnDimmerClicked();
+        else if (bonusPanel.gameObject.activeSelf) bonusPanel.Hide();
+        else if (pauseMenu.gameObject.activeSelf) pauseMenu.OnResumeClicked();
+        else if (completing) return; // the complete card's buttons decide where to go
+        else if (picking) CancelPick();
+        else OnPauseClicked();
     }
 
     // ---------- Button hooks (wired by the builder) ----------
+
+    public void OnPauseClicked()
+    {
+        if (picking) CancelPick();
+        pauseMenu.Show();
+    }
+
+    /// <summary>Opens the list of bonus words found in this level.</summary>
+    public void OnBonusClicked()
+    {
+        if (picking) CancelPick();
+        bonusPanel.Show(progress.bonusWords, BonusCoins, progress.completed);
+    }
 
     public void OnShuffleClicked()
     {
         wheel.Shuffle();
         AudioManager.Play(Sound.Shuffle);
+        Haptics.Light();
     }
 
     /// <summary>Reveals a random hidden letter.</summary>
@@ -268,10 +392,10 @@ public class LevelController : MonoBehaviour
     {
         if (completing) return;
         if (picking) CancelPick();
-        if (!CanAfford(randomHintCost)) return;
+        if (!CanUse(pick: false)) return;
 
         var hidden = Enumerable.Range(0, cellShown.Length).Where(c => !cellShown[c]).ToList();
-        if (hidden.Count > 0) RevealCell(hidden[Random.Range(0, hidden.Count)], randomHintCost);
+        if (hidden.Count > 0) RevealCell(hidden[Random.Range(0, hidden.Count)], pick: false);
     }
 
     /// <summary>Enters tap mode: the next tapped empty tile is revealed. Pressing again cancels.</summary>
@@ -284,19 +408,29 @@ public class LevelController : MonoBehaviour
             AudioManager.Play(Sound.PickMode, 0.8f); // the "on" blip, lower
             return;
         }
-        if (!CanAfford(pickHintCost)) return;
+        if (!CanUse(pick: true)) return;
 
         picking = true;
         pickHintButton.image.color = pickModeColor;
-        previewText.text = Strings.Get("pick_prompt");
+        pill.SetWord(Strings.Get("pick_prompt")); // stays up until a tile is picked or Pick is cancelled
         AudioManager.Play(Sound.PickMode);
+    }
+
+    /// <summary>The complete card's Spin button: the next owed wheel spin.</summary>
+    public void OnSpinClicked() => wheelPanel.Show(FortuneWheel.NextOwed);
+
+    private void OnWheelClosed()
+    {
+        UpdateCoinText(animate: true);
+        UpdateHintButtons();
+        if (FortuneWheel.OwedSpins == 0) completePanel.SpinsDone();
     }
 
     public void OnNextLevelClicked()
     {
         GameSession.LevelIndex = levelIndex + 1;
-        SceneManager.LoadScene(GameSession.GameScene);
+        SceneFader.Load(GameSession.GameScene);
     }
 
-    public void OnMenuClicked() => SceneManager.LoadScene(GameSession.MenuScene);
+    public void OnMenuClicked() => SceneFader.Load(GameSession.MenuScene);
 }

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdfa042c5b0d142958acc14ad5e3cfe7, type: 3}
+  m_Name: coast
+  m_EditorClassIdentifier: Assembly-CSharp::ThemePalette
+  key: coast
+  backdrop: {fileID: 896982520150905026, guid: 68addc298afd04274b51245fce7febd8, type: 3}
+  backdropDim: 0.15
+  background: {r: 0.9019608, g: 0.94509804, b: 0.9843137, a: 1}
+  text: {r: 0.047058824, g: 0.26666668, b: 0.4862745, a: 1}
+  tileEmpty: {r: 1, g: 1, b: 1, a: 1}
+  tileEmptyBorder: {r: 0.70980394, g: 0.83137256, b: 0.95686275, a: 1}
+  tileFilled: {r: 0.21568628, g: 0.5411765, b: 0.8666667, a: 1}
+  tileFilledText: {r: 1, g: 1, b: 1, a: 1}
+  wheel: {r: 1, g: 1, b: 1, a: 1}
+  wheelBorder: {r: 0.70980394, g: 0.83137256, b: 0.95686275, a: 1}
+  letter: {r: 0.047058824, g: 0.26666668, b: 0.4862745, a: 1}
+  select: {r: 0.21568628, g: 0.5411765, b: 0.8666667, a: 1}
+  selectText: {r: 1, g: 1, b: 1, a: 1}
+  swipeLine: {r: 0.21568628, g: 0.5411765, b: 0.8666667, a: 1}
+  wordPill: {r: 0.09411765, g: 0.37254903, b: 0.64705884, a: 1}
+  wordPillText: {r: 1, g: 1, b: 1, a: 1}
+  coinPill: {r: 0.98039216, g: 0.93333334, b: 0.85490197, a: 1}
+  coinText: {r: 0.3882353, g: 0.21960784, b: 0.023529412, a: 1}
+  button: {r: 1, g: 1, b: 1, a: 1}
+  buttonIcon: {r: 0.09411765, g: 0.37254903, b: 0.64705884, a: 1}

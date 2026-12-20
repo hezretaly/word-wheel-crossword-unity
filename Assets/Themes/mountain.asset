@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fdfa042c5b0d142958acc14ad5e3cfe7, type: 3}
+  m_Name: mountain
+  m_EditorClassIdentifier: Assembly-CSharp::ThemePalette
+  key: mountain
+  backdrop: {fileID: -6680556436121249758, guid: 38f531958fce84d29a3c9d225cb24872, type: 3}
+  backdropDim: 0.15
+  background: {r: 0.94509804, g: 0.9372549, b: 0.9098039, a: 1}
+  text: {r: 0.17254902, g: 0.17254902, b: 0.16470589, a: 1}
+  tileEmpty: {r: 1, g: 1, b: 1, a: 1}
+  tileEmptyBorder: {r: 0.827451, g: 0.81960785, b: 0.78039217, a: 1}
+  tileFilled: {r: 0.05882353, g: 0.43137255, b: 0.3372549, a: 1}
+  tileFilledText: {r: 1, g: 1, b: 1, a: 1}
+  wheel: {r: 1, g: 1, b: 1, a: 1}
+  wheelBorder: {r: 0.827451, g: 0.81960785, b: 0.78039217, a: 1}
+  letter: {r: 0.17254902, g: 0.17254902, b: 0.16470589, a: 1}
+  select: {r: 0.05882353, g: 0.43137255, b: 0.3372549, a: 1}
+  selectText: {r: 1, g: 1, b: 1, a: 1}
+  swipeLine: {r: 0.05882353, g: 0.43137255, b: 0.3372549, a: 1}
+  wordPill: {r: 0.26666668, g: 0.26666668, b: 0.25490198, a: 1}
+  wordPillText: {r: 1, g: 1, b: 1, a: 1}
+  coinPill: {r: 0.98039216, g: 0.93333334, b: 0.85490197, a: 1}
+  coinText: {r: 0.3882353, g: 0.21960784, b: 0.023529412, a: 1}
+  button: {r: 1, g: 1, b: 1, a: 1}
+  buttonIcon: {r: 0.26666668, g: 0.26666668, b: 0.25490198, a: 1}

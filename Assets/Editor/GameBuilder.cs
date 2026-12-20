@@ -5,6 +5,7 @@ using UnityEditor.Events;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.TextCore.LowLevel;
 using UnityEngine.InputSystem.UI;
 using UnityEngine.UI;
 using Unity.Scripting.LifecycleManagement;
@@ -22,6 +23,19 @@ public static class GameBuilder
     // 1024x1024, no transparency (Apple rejects icons with alpha); Unity scales it to each size.
     private const string AppIconPath = "Assets/Images/icon.jpeg";
 
+    // Montserrat (SIL Open Font License, Assets/Fonts/OFL.txt). SemiBold is the normal
+    // weight; ExtraBold is registered as its bold, so FontStyles.Bold uses real bold letters.
+    private const string FontRegularTtf = "Assets/Fonts/Montserrat-SemiBold.ttf";
+    private const string FontBoldTtf = "Assets/Fonts/Montserrat-ExtraBold.ttf";
+    private const string FontRegularPath = "Assets/Fonts/Montserrat-SemiBold SDF.asset";
+    private const string FontBoldPath = "Assets/Fonts/Montserrat-ExtraBold SDF.asset";
+    // Every character the game shows, drawn into the font atlas when the asset is created.
+    // The assets are static, so a character missing here won't render: add it and regenerate.
+    private const string FontCharacters =
+        " !\"#%&'()*+,-./0123456789:;<=>?ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz«»·–—…’“”"
+        + "ÄÇŇÖŞÜÝŽäçňöşüýž"
+        + "АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯабвгдеёжзийклмнопрстуфхцчшщъыьэюя";
+
     private const string UiFolder = "Assets/UI";
     private const string LevelsFolder = "Assets/Levels";
     private const string ScenesFolder = "Assets/Scenes";
@@ -38,11 +52,87 @@ public static class GameBuilder
     };
     private const string NodePrefabPath = "Assets/UI/LetterNode.prefab";
     private const string BoxPrefabPath = "Assets/UI/LetterBox.prefab";
-    private const string LevelButtonPrefabPath = "Assets/UI/LevelButton.prefab";
+    private const string WorldBannerPrefabPath = "Assets/UI/WorldBanner.prefab";
+    private const string MapNodePrefabPath = "Assets/UI/MapNode.prefab";
     private const string CirclePath = "Assets/UI/Circle.png";
     private const string ShuffleIconPath = "Assets/UI/ShuffleIcon.png";
-    private const string SoundOnIconPath = "Assets/UI/SoundOnIcon.png";
-    private const string SoundOffIconPath = "Assets/UI/SoundOffIcon.png";
+    private const string PillPath = "Assets/UI/Pill.png";
+    private const string MenuIconPath = "Assets/UI/MenuIcon.png";
+    private const string BulbIconPath = "Assets/UI/BulbIcon.png";
+    private const string PickIconPath = "Assets/UI/PickIcon.png";
+    private const string CoinIconPath = "Assets/UI/CoinIcon.png";
+    private const string LockIconPath = "Assets/UI/LockIcon.png";
+    private const string CheckIconPath = "Assets/UI/CheckIcon.png";
+    private const string BannerHillPath = "Assets/UI/BannerHill.png";
+    private const string GearIconPath = "Assets/UI/GearIcon.png";
+    private const string StarIconPath = "Assets/UI/StarIcon.png";
+    private const string WheelIconPath = "Assets/UI/WheelIcon.png";
+    private const string PointerIconPath = "Assets/UI/PointerIcon.png";
+
+    // Fortune wheels (Assets/Research/fortune_wheel_plan.md): slices clockwise from the top,
+    // big prizes spread apart. Weights are percentages. Only used when a table asset is first
+    // created, so odds tuned in the Inspector survive rebuilds.
+    private const string WheelFolder = "Assets/Wheel";
+    [NoAutoStaticsCleanup]
+    private static readonly (string name, (PrizeKind kind, int amount, float weight)[] slices)[] DefaultWheels =
+    {
+        // Average ≈ 70 coins (Hint = 50, Pick = 100); 29% hints; top prize 20× the smallest.
+        ("DailyWheel", new[]
+        {
+            (PrizeKind.Coins, 25, 30f), (PrizeKind.Coins, 100, 12f), (PrizeKind.Hint, 1, 15f), (PrizeKind.Coins, 250, 3f),
+            (PrizeKind.Coins, 50, 24f), (PrizeKind.Pick, 1, 9f), (PrizeKind.Hint, 2, 5f), (PrizeKind.Coins, 500, 2f),
+        }),
+        // Levels 5 and 10 of each world: average ≈ 90; 47% hints.
+        ("LevelWheel", new[]
+        {
+            (PrizeKind.Coins, 50, 28f), (PrizeKind.Pick, 1, 12f), (PrizeKind.Hint, 1, 22f), (PrizeKind.Coins, 150, 7f),
+            (PrizeKind.Coins, 100, 16f), (PrizeKind.Pick, 2, 4f), (PrizeKind.Hint, 2, 9f), (PrizeKind.Coins, 400, 2f),
+        }),
+        // A world's last level: average ≈ 150; 52% hints.
+        ("WorldWheel", new[]
+        {
+            (PrizeKind.Coins, 100, 25f), (PrizeKind.Pick, 1, 15f), (PrizeKind.Hint, 2, 20f), (PrizeKind.Coins, 300, 5f),
+            (PrizeKind.Coins, 150, 15f), (PrizeKind.Pick, 2, 7f), (PrizeKind.Hint, 3, 10f), (PrizeKind.Coins, 750, 3f),
+        }),
+    };
+
+    // Worlds: one ThemePalette per world (Assets/Themes/<key>.asset) and the catalog listing them.
+    // Backdrop art is Assets/Art/Worlds/<key>.png or .jpg; until it exists, the placeholder
+    // rendered from the drafts' scenes (Tools/Art/placeholder_backdrops.js) is used.
+    private const string ThemesFolder = "Assets/Themes";
+    private const string ThemeCatalogPath = "Assets/Themes/Themes.asset";
+    private const string WorldArtFolder = "Assets/Art/Worlds";
+
+    // The drafts' palette table, per world in order. Colours in the ThemePalette order:
+    // background, text, tileEmpty, tileEmptyBorder, tileFilled, tileFilledText, wheel, wheelBorder,
+    // letter, select, selectText, swipeLine, wordPill, wordPillText, coinPill, coinText, button, buttonIcon.
+    // Only used when a palette asset is first created, so Inspector tweaks survive rebuilds.
+    [NoAutoStaticsCleanup]
+    private static readonly (string key, string[] colors)[] DefaultThemes =
+    {
+        ("garden", new[] { "#E1F5EE", "#085041", "#FFFFFF", "#9FE1CB", "#1D9E75", "#FFFFFF", "#FFFFFF", "#9FE1CB", "#085041", "#1D9E75", "#FFFFFF", "#1D9E75", "#0F6E56", "#FFFFFF", "#FAEEDA", "#633806", "#FFFFFF", "#0F6E56" }),
+        ("home", new[] { "#FAECE7", "#712B13", "#FFFFFF", "#F5C4B3", "#FAC775", "#633806", "#F5C4B3", "#F0997B", "#712B13", "#D85A30", "#FFFFFF", "#D85A30", "#FFFFFF", "#712B13", "#FFFFFF", "#633806", "#FFFFFF", "#993C1D" }),
+        ("coast", new[] { "#E6F1FB", "#0C447C", "#FFFFFF", "#B5D4F4", "#378ADD", "#FFFFFF", "#FFFFFF", "#B5D4F4", "#0C447C", "#378ADD", "#FFFFFF", "#378ADD", "#185FA5", "#FFFFFF", "#FAEEDA", "#633806", "#FFFFFF", "#185FA5" }),
+        ("desert", new[] { "#FAEEDA", "#633806", "#FFFFFF", "#FAC775", "#BA7517", "#FFFFFF", "#FFFFFF", "#FAC775", "#633806", "#BA7517", "#FFFFFF", "#BA7517", "#854F0B", "#FFFFFF", "#FFFFFF", "#633806", "#FFFFFF", "#854F0B" }),
+        ("mountain", new[] { "#F1EFE8", "#2C2C2A", "#FFFFFF", "#D3D1C7", "#0F6E56", "#FFFFFF", "#FFFFFF", "#D3D1C7", "#2C2C2A", "#0F6E56", "#FFFFFF", "#0F6E56", "#444441", "#FFFFFF", "#FAEEDA", "#633806", "#FFFFFF", "#444441" }),
+        ("city", new[] { "#EEEDFE", "#3C3489", "#FFFFFF", "#CECBF6", "#534AB7", "#FFFFFF", "#FFFFFF", "#CECBF6", "#3C3489", "#534AB7", "#FFFFFF", "#534AB7", "#3C3489", "#FFFFFF", "#FAEEDA", "#633806", "#FFFFFF", "#534AB7" }),
+        ("cosmos", new[] { "#26215C", "#EEEDFE", "#3C3489", "#534AB7", "#5DCAA5", "#04342C", "#3C3489", "#534AB7", "#EEEDFE", "#5DCAA5", "#04342C", "#5DCAA5", "#5DCAA5", "#04342C", "#3C3489", "#FAC775", "#3C3489", "#CECBF6" }),
+    };
+
+    private const float ScreenPadding = 54f; // the drafts' 12 px margin
+    private const float WheelSize = 540f;
+
+    // Required by the font, sound and word-list licences (details in Tools/LevelGen/data/SOURCES.md).
+    private const string CreditsText =
+        "Font: Montserrat (SIL Open Font License)\n"
+        + "Sounds: Kenney.nl (CC0)";
+    // The data the level generator built the word lists from (their licences require the credit).
+    // Shown behind the Settings row "Where the words come from".
+    private const string WordSourcesText =
+        "Word frequencies: FrequencyWords by Hermit Dave (CC BY-SA 4.0)\n\n"
+        + "Russian word frequencies: Detcorpus (CC0)\n\n"
+        + "Turkmen word frequencies: Turkmen Wikipedia (CC BY-SA 4.0)\n\n"
+        + "Turkmen dictionary: turkmen-spell-check-dictionary by Nazar Annagurban (Apache 2.0)";
     private const string SoundLibraryPath = "Assets/Audio/SoundLibrary.asset";
 
     // Default clip(s) and volume per Sound (picked from the Kenney packs by audition).
@@ -67,6 +157,10 @@ public static class GameBuilder
         (Sound.Shuffle, 0.6f, new[] { Ui + "minimize_001.ogg" }),
         (Sound.LastWord, 0.7f, new[] { Ui + "confirmation_004.ogg" }),
         (Sound.LevelComplete, 0.9f, new[] { Jingles + "Pizzicato jingles/jingles_PIZZI10.ogg" }),
+        (Sound.WorldComplete, 0.9f, new[] { Jingles + "Steel jingles/jingles_STEEL10.ogg" }),
+        (Sound.WorldCompleteHit, 0.6f, new[] { Jingles + "Hit jingles/jingles_HIT11.ogg" }),
+        (Sound.WheelTick, 0.5f, new[] { Ui + "tick_001.ogg", Ui + "tick_002.ogg" }),
+        (Sound.WheelPrize, 0.9f, new[] { Jingles + "Pizzicato jingles/jingles_PIZZI03.ogg" }),
     };
 
     private static string[] Takes(string pattern, int count)
@@ -77,14 +171,19 @@ public static class GameBuilder
     }
 
     // Written to both the hint button labels and LevelController, so they always agree.
-    private const int RandomHintCost = 5;
-    private const int PickHintCost = 10;
+    // ×10 the first economy (save version 1), so the fortune wheel's prizes fit.
+    private const int RandomHintCost = 50;
+    private const int PickHintCost = 100;
+    private const int CoinsPerBonusWord = 20;
     private const string RoundedBoxPath = "Assets/UI/RoundedBox.png";
 
     private static readonly Color BackgroundColor = new Color(0.95f, 0.96f, 0.97f);
     private static readonly Color TextColor = new Color(0.12f, 0.12f, 0.15f);
+    private static readonly Color MutedTextColor = new Color(0.40f, 0.43f, 0.49f);
     private static readonly Color AccentColor = new Color(0.2f, 0.6f, 1f);
     private static readonly Color SecondaryButtonColor = new Color(0.86f, 0.90f, 0.96f);
+    private static readonly Color StarColor = new Color(0.73f, 0.46f, 0.09f); // the drafts' #BA7517, also for coin amounts
+    private static readonly Color BadgeColor = new Color(0.89f, 0.29f, 0.24f);
 
     // The shape of levels.json, for JsonUtility.
     [System.Serializable]
@@ -112,9 +211,13 @@ public static class GameBuilder
         ApplyPlayerSettings();
         CreateLevels();
         CreateSoundLibrary();
+        CreateFontAssets();
+        CreateThemes();
+        CreateWheelTables();
         CreateNodePrefab();
         CreateBoxPrefab();
-        CreateLevelButtonPrefab();
+        CreateWorldBannerPrefab();
+        CreateMapNodePrefab();
 
         // Each scene builder loads the assets it needs from disk *after* creating its scene:
         // NewScene unloads assets nothing in the open scene uses, which would turn C# references
@@ -141,8 +244,25 @@ public static class GameBuilder
         Debug.Log("Saved progress deleted.");
     }
 
+    private const string TestModeMenu = "Tools/Test Mode (all levels open)";
+
+    // Opens every world and level on the map (see TestMode). The menu item shows a check while on.
+    [MenuItem(TestModeMenu)]
+    public static void ToggleTestMode()
+    {
+        TestMode.Enabled = !TestMode.Enabled;
+        Debug.Log($"Test mode {(TestMode.Enabled ? "on" : "off")}. Reopen the menu to see the map change.");
+    }
+
+    [MenuItem(TestModeMenu, true)]
+    private static bool ToggleTestModeValidate()
+    {
+        Menu.SetChecked(TestModeMenu, TestMode.Enabled);
+        return true;
+    }
+
     // For testing hints. Not in Play mode: the running game holds its own copy of the save.
-    [MenuItem("Tools/Add 50 Coins")]
+    [MenuItem("Tools/Add 500 Coins")]
     public static void AddCoins()
     {
         if (EditorApplication.isPlaying)
@@ -150,20 +270,24 @@ public static class GameBuilder
             Debug.LogWarning("Stop Play mode first.");
             return;
         }
-        ProgressStore.Coins += 50;
+        ProgressStore.Coins += 500;
         ProgressStore.Save();
         Debug.Log($"Coins: {ProgressStore.Coins}");
     }
 
     // ---------- App settings ----------
 
-    // Project Settings > Player: name, icon and orientation, kept here so a rebuild
+    // Project Settings > Player: name, icon, orientation and splash, kept here so a rebuild
     // restores them. (The iOS bundle identifier is set by hand and left alone.)
     private static void ApplyPlayerSettings()
     {
         PlayerSettings.productName = GameName;
         // Portrait only: the layout is designed for a tall screen.
         PlayerSettings.defaultInterfaceOrientation = UIOrientation.Portrait;
+        // Unity 6 lets every plan skip the "Made with Unity" splash. The background colour
+        // is also what iOS fills its launch screen with.
+        PlayerSettings.SplashScreen.show = false;
+        PlayerSettings.SplashScreen.backgroundColor = Color.white;
 
         if (AssetImporter.GetAtPath(AppIconPath) is TextureImporter importer
             && (importer.textureCompression != TextureImporterCompression.Uncompressed || importer.mipmapEnabled))
@@ -180,6 +304,11 @@ public static class GameBuilder
         }
         // The "Default Icon": every platform without its own override (iOS here) uses it.
         PlayerSettings.SetIcons(NamedBuildTarget.Unknown, new[] { icon }, IconKind.Any);
+
+        // iOS shows a launch screen while the app starts: the icon art, centred on white,
+        // instead of a blank screen.
+        PlayerSettings.iOS.SetiPhoneLaunchScreenType(iOSLaunchScreenType.ImageAndBackgroundRelative);
+        PlayerSettings.iOS.SetLaunchScreenImage(icon, iOSLaunchScreenImageType.iPhonePortraitImage);
     }
 
     // ---------- Levels ----------
@@ -272,6 +401,94 @@ public static class GameBuilder
         }
     }
 
+    // ---------- Worlds ----------
+
+    // One palette asset per world (created from DefaultThemes only if missing, so Inspector
+    // edits survive) with its backdrop, and the catalog listing them in world order.
+    private static void CreateThemes()
+    {
+        EnsureFolder(ThemesFolder);
+        var palettes = new ThemePalette[DefaultThemes.Length];
+        for (int i = 0; i < DefaultThemes.Length; i++)
+        {
+            var (key, hexColors) = DefaultThemes[i];
+            string path = $"{ThemesFolder}/{key}.asset";
+            var palette = AssetDatabase.LoadAssetAtPath<ThemePalette>(path);
+            if (palette == null)
+            {
+                palette = ScriptableObject.CreateInstance<ThemePalette>();
+                palette.key = key;
+                palette.SetColors(System.Array.ConvertAll(hexColors, ParseColor));
+                if (key == "cosmos") palette.backdropDim = 0f; // already dark
+                AssetDatabase.CreateAsset(palette, path);
+            }
+            palette.backdrop = LoadBackdrop(key);
+            EditorUtility.SetDirty(palette);
+            palettes[i] = palette;
+        }
+
+        var catalog = AssetDatabase.LoadAssetAtPath<ThemeCatalog>(ThemeCatalogPath);
+        if (catalog == null)
+        {
+            catalog = ScriptableObject.CreateInstance<ThemeCatalog>();
+            AssetDatabase.CreateAsset(catalog, ThemeCatalogPath);
+        }
+        catalog.worlds = palettes;
+        EditorUtility.SetDirty(catalog);
+        AssetDatabase.SaveAssets();
+    }
+
+    // ---------- Fortune wheel ----------
+
+    // One WheelTable per wheel, from DefaultWheels only if missing (Inspector tweaks survive).
+    private static void CreateWheelTables()
+    {
+        EnsureFolder(WheelFolder);
+        foreach (var (name, slices) in DefaultWheels)
+        {
+            string path = $"{WheelFolder}/{name}.asset";
+            if (AssetDatabase.LoadAssetAtPath<WheelTable>(path) != null) continue;
+            var table = ScriptableObject.CreateInstance<WheelTable>();
+            table.slices = System.Array.ConvertAll(slices, s => new WheelSlice { kind = s.kind, amount = s.amount, weight = s.weight });
+            AssetDatabase.CreateAsset(table, path);
+        }
+        AssetDatabase.SaveAssets();
+    }
+
+    private static Color ParseColor(string hex)
+    {
+        ColorUtility.TryParseHtmlString(hex, out Color color);
+        return color;
+    }
+
+    // The world's art if it exists, else its placeholder, imported as a sprite.
+    private static Sprite LoadBackdrop(string key)
+    {
+        string[] candidates =
+        {
+            $"{WorldArtFolder}/{key}.png", $"{WorldArtFolder}/{key}.jpg", $"{WorldArtFolder}/{key}.jpeg",
+            $"{WorldArtFolder}/Placeholders/{key}.jpg",
+        };
+        foreach (string path in candidates)
+        {
+            if (!System.IO.File.Exists(path)) continue;
+            AssetDatabase.ImportAsset(path);
+            var importer = (TextureImporter)AssetImporter.GetAtPath(path);
+            // 2048 px tall is plenty for a soft, dimmed background and keeps memory down.
+            if (importer.textureType != TextureImporterType.Sprite || importer.maxTextureSize != 2048 || importer.mipmapEnabled)
+            {
+                importer.textureType = TextureImporterType.Sprite;
+                importer.spriteImportMode = SpriteImportMode.Single;
+                importer.mipmapEnabled = false;
+                importer.maxTextureSize = 2048;
+                importer.SaveAndReimport();
+            }
+            return AssetDatabase.LoadAssetAtPath<Sprite>(path);
+        }
+        Debug.LogWarning($"No backdrop for world '{key}' in {WorldArtFolder} — run Tools/Art/placeholder_backdrops.js");
+        return null;
+    }
+
     // ---------- Scenes ----------
 
     private static void BuildGameScene(string path)
@@ -283,72 +500,94 @@ public static class GameBuilder
         CreateCameraAndEventSystem();
         var (canvasObj, bgObj) = CreateCanvas("GameCanvas");
 
+        // Layout follows the drafts' game screen (their sizes × 4.5): a top bar with ☰, the
+        // level pill and the coin pill; the grid; the word pill; then the wheel between a
+        // column with the bonus star and Hint, and one with Pick.
+
         // Top bar
-        Button topMenuBtn = CreateButton("MenuButton", bgObj.transform, "Menu", 36,
-            new Vector2(0.13f, 0.955f), new Vector2(200, 90), SecondaryButtonColor, TextColor);
-        Localize(topMenuBtn, "menu");
-        CreateMuteButton(bgObj.transform, new Vector2(0.29f, 0.955f));
+        Button pauseBtn = CreateIconButton("PauseButton", bgObj.transform, MenuIcon(), new Vector2(0f, 0.955f), 126, Color.white, TextColor);
+        ((RectTransform)pauseBtn.transform).anchoredPosition = new Vector2(ScreenPadding + 63, 0);
+        ThemeButton(pauseBtn, ThemeColor.Button, ThemeColor.ButtonIcon);
+        pauseBtn.gameObject.AddComponent<ClickSound>();
 
-        var titleObj = CreateUIObject("LevelTitle", bgObj.transform);
-        Place(titleObj, new Vector2(0.5f, 0.955f), new Vector2(500, 100));
-        TMP_Text levelTitle = AddText(titleObj, "Level 1", 52, FontStyles.Bold, TextColor);
+        var titleObj = CreateUIObject("LevelPill", bgObj.transform);
+        Place(titleObj, new Vector2(0.5f, 0.955f), new Vector2(380, 96));
+        AddRole(AddPillImage(titleObj, Color.white).gameObject, ThemeColor.TileEmpty);
+        var titleTextObj = CreateUIObject("Text", titleObj.transform);
+        StretchFull(titleTextObj);
+        TMP_Text levelTitle = AutoSize(AddText(titleTextObj, "Garden · 1", 40, FontStyles.Bold, TextColor));
+        AddRole(levelTitle.gameObject, ThemeColor.Text);
 
-        var coinObj = CreateUIObject("CoinCount", bgObj.transform);
-        Place(coinObj, new Vector2(0.86f, 0.955f), new Vector2(240, 90));
-        TMP_Text coinText = AddText(coinObj, "Coins 0", 36, FontStyles.Bold, AccentColor);
+        TMP_Text coinText = CreateCoinPill(bgObj.transform);
 
-        var bonusObj = CreateUIObject("BonusCount", bgObj.transform);
-        Place(bonusObj, new Vector2(0.5f, 0.922f), new Vector2(500, 50));
-        TMP_Text bonusText = AddText(bonusObj, "Bonus words 0", 28, FontStyles.Normal, TextColor);
-        AutoSize(coinText);
+        // Word board: the crossword grid area; boxes are placed in it at runtime by WordBoard
+        var boardObj = CreateUIObject("WordBoard", bgObj.transform);
+        var boardRect = boardObj.GetComponent<RectTransform>();
+        boardRect.anchorMin = new Vector2(0.04f, 0.5f);
+        boardRect.anchorMax = new Vector2(0.96f, 0.9f);
+        boardRect.offsetMin = Vector2.zero;
+        boardRect.offsetMax = Vector2.zero;
 
-        // Preview text (word being spelled, or feedback)
-        var previewObj = CreateUIObject("Preview", bgObj.transform);
-        Place(previewObj, new Vector2(0.5f, 0.47f), new Vector2(900, 120));
-        TMP_Text previewTxt = AddText(previewObj, "", 80, FontStyles.Bold, TextColor);
-        AutoSize(previewTxt); // feedback sentences are longer in Russian and Turkmen
+        // Wheel: a disc on a slightly bigger border disc; the wheel receives all pointer events
+        var wheelAnchor = new Vector2(0.5f, 0.235f);
+        var wheelBorderObj = CreateUIObject("WheelBorder", bgObj.transform);
+        Place(wheelBorderObj, wheelAnchor, new Vector2(WheelSize + 10, WheelSize + 10));
+        var wheelBorderImg = wheelBorderObj.AddComponent<Image>();
+        wheelBorderImg.sprite = Circle();
+        wheelBorderImg.raycastTarget = false;
+        AddRole(wheelBorderObj, ThemeColor.WheelBorder);
 
-        // Wheel: a faint disc that receives all pointer events
         var wheelObj = CreateUIObject("Wheel", bgObj.transform);
-        Place(wheelObj, new Vector2(0.5f, 0.27f), new Vector2(540, 540));
+        Place(wheelObj, wheelAnchor, new Vector2(WheelSize, WheelSize));
         var wheelImg = wheelObj.AddComponent<Image>();
         wheelImg.sprite = Circle();
         wheelImg.color = SecondaryButtonColor;
         wheelImg.raycastTarget = true;
+        AddRole(wheelObj, ThemeColor.Wheel);
 
         // Line: first child so it draws behind the letter nodes added at runtime
         var lineObj = CreateUIObject("Line", wheelObj.transform);
         StretchFull(lineObj);
         var line = lineObj.AddComponent<UILineGraphic>();
-        line.color = new Color(0.2f, 0.6f, 1f, 0.8f);
+        line.color = AccentColor;
         line.raycastTarget = false;
+        AddRole(lineObj, ThemeColor.SwipeLine);
 
         var wheel = wheelObj.AddComponent<LetterWheel>();
         var wheelSo = new SerializedObject(wheel);
         wheelSo.FindProperty("nodePrefab").objectReferenceValue = nodePrefab;
         wheelSo.FindProperty("line").objectReferenceValue = line;
-        wheelSo.FindProperty("radius").floatValue = 185f;
-        wheelSo.FindProperty("hitRadius").floatValue = 65f;
+        wheelSo.FindProperty("radius").floatValue = WheelSize * 0.34f;
+        wheelSo.FindProperty("hitRadius").floatValue = 70f;
         wheelSo.ApplyModifiedPropertiesWithoutUndo();
 
-        Button shuffleBtn = CreateIconButton("ShuffleButton", bgObj.transform, ShuffleIcon(),
-            new Vector2(0.5f, 0.07f), 150, Color.white, TextColor);
+        // Shuffle in the wheel's centre, where no letter sits: a sibling after the wheel, so
+        // a tap there reaches the button (its clear Image still catches taps) rather than the wheel.
+        Button shuffleBtn = CreateIconButton("ShuffleButton", bgObj.transform, ShuffleIcon(), wheelAnchor, 150, Color.clear, TextColor);
+        AddRole(shuffleBtn.transform.Find("Icon").gameObject, ThemeColor.Letter);
 
-        // Hint buttons either side of shuffle; the cost is part of the label
-        Button randomHintBtn = CreateRoundTextButton("RandomHintButton", bgObj.transform,
-            $"Hint\n<size=60%>{RandomHintCost} coins</size>", new Vector2(0.2f, 0.07f), 150, Color.white, TextColor);
-        Button pickHintBtn = CreateRoundTextButton("PickHintButton", bgObj.transform,
-            $"Pick\n<size=60%>{PickHintCost} coins</size>", new Vector2(0.8f, 0.07f), 150, Color.white, TextColor);
-        Localize(randomHintBtn, "hint", RandomHintCost.ToString());
-        Localize(pickHintBtn, "pick", PickHintCost.ToString());
+        // Side columns: Hint (bottom left) with the bonus star above it, Pick (bottom right).
+        // Each hint button has its cost on a chip below it.
+        Button randomHintBtn = CreateHintButton("RandomHintButton", bgObj.transform, BulbIcon(), new Vector2(0.125f, 0.11f), RandomHintCost, out HintButton randomHint);
+        Button pickHintBtn = CreateHintButton("PickHintButton", bgObj.transform, PickIcon(), new Vector2(0.875f, 0.11f), PickHintCost, out HintButton pickHint);
+        BonusButton bonusButton = CreateBonusButton(bgObj.transform, new Vector2(0.125f, 0.22f), out Button bonusBtn);
 
-        // Word board: the crossword grid area; boxes are placed in it at runtime by WordBoard
-        var boardObj = CreateUIObject("WordBoard", bgObj.transform);
-        var boardRect = boardObj.GetComponent<RectTransform>();
-        boardRect.anchorMin = new Vector2(0.04f, 0.52f);
-        boardRect.anchorMax = new Vector2(0.96f, 0.91f);
-        boardRect.offsetMin = Vector2.zero;
-        boardRect.offsetMax = Vector2.zero;
+        // Word pill: the word being spelled and short messages. After the board and buttons, so
+        // it draws over them when it flies to the bonus star. WordPill sizes it to its text.
+        var pillObj = CreateUIObject("WordPill", bgObj.transform);
+        Place(pillObj, new Vector2(0.5f, 0.46f), new Vector2(200, 100));
+        Image pillImg = AddPillImage(pillObj, AccentColor);
+        AddRole(pillImg.gameObject, ThemeColor.WordPill);
+        pillObj.AddComponent<CanvasGroup>();
+        var pillTextObj = CreateUIObject("Text", pillObj.transform);
+        StretchFull(pillTextObj);
+        TMP_Text pillText = AddText(pillTextObj, "", 64, FontStyles.Bold, Color.white);
+        pillText.textWrappingMode = TextWrappingModes.NoWrap; // one line; WordPill shrinks long text
+        AddRole(pillTextObj, ThemeColor.WordPillText);
+        var pill = pillObj.AddComponent<WordPill>();
+        var pillSo = new SerializedObject(pill);
+        pillSo.FindProperty("label").objectReferenceValue = pillText;
+        pillSo.ApplyModifiedPropertiesWithoutUndo();
 
         // FX layer: after the board and wheel so flying letters draw on top of them
         var fxObj = CreateUIObject("FxLayer", bgObj.transform);
@@ -360,36 +599,295 @@ public static class GameBuilder
         boardSo.FindProperty("fxLayer").objectReferenceValue = fxObj.GetComponent<RectTransform>();
         boardSo.ApplyModifiedPropertiesWithoutUndo();
 
-        LevelCompletePanel completePanel = CreateCompletePanel(bgObj.transform, out Button nextBtn, out Button panelMenuBtn);
+        // Overlays go in the full-screen background, not the safe area, so their dimmers cover the notch too.
+        Transform fullScreen = bgObj.transform.parent;
+        BonusWordsPanel bonusPanel = CreateBonusWordsPanel(fullScreen);
+        PauseMenu pauseMenu = CreatePauseMenu(fullScreen, out Button pauseMenuBtn);
+        LevelCompletePanel completePanel = CreateCompletePanel(fullScreen, out Button nextBtn, out Button panelMenuBtn, out Button spinBtn);
+        WheelPanel wheelPanel = CreateWheelPanel(fullScreen); // over the complete card it opens from
 
         // Level controller
         var level = canvasObj.AddComponent<LevelController>();
+        canvasObj.AddComponent<BackGesture>(); // edge swipe and Android Back, handled by LevelController
         var levelSo = new SerializedObject(level);
         levelSo.FindProperty("languages").objectReferenceValue = languages;
-        levelSo.FindProperty("bonusText").objectReferenceValue = bonusText;
+        levelSo.FindProperty("theme").objectReferenceValue = canvasObj.GetComponent<ThemeApplier>();
+        levelSo.FindProperty("pauseMenu").objectReferenceValue = pauseMenu;
+        levelSo.FindProperty("bonusButton").objectReferenceValue = bonusButton;
+        levelSo.FindProperty("bonusPanel").objectReferenceValue = bonusPanel;
         levelSo.FindProperty("coinText").objectReferenceValue = coinText;
         levelSo.FindProperty("pickHintButton").objectReferenceValue = pickHintBtn;
+        levelSo.FindProperty("randomHint").objectReferenceValue = randomHint;
+        levelSo.FindProperty("pickHint").objectReferenceValue = pickHint;
+        levelSo.FindProperty("wheelPanel").objectReferenceValue = wheelPanel;
+        levelSo.FindProperty("coinsPerBonusWord").intValue = CoinsPerBonusWord;
         levelSo.FindProperty("randomHintCost").intValue = RandomHintCost;
         levelSo.FindProperty("pickHintCost").intValue = PickHintCost;
         levelSo.FindProperty("wheel").objectReferenceValue = wheel;
         levelSo.FindProperty("board").objectReferenceValue = board;
-        levelSo.FindProperty("previewText").objectReferenceValue = previewTxt;
+        levelSo.FindProperty("pill").objectReferenceValue = pill;
         levelSo.FindProperty("levelTitle").objectReferenceValue = levelTitle;
         levelSo.FindProperty("completePanel").objectReferenceValue = completePanel;
         levelSo.ApplyModifiedPropertiesWithoutUndo();
 
+        UnityEventTools.AddPersistentListener(pauseBtn.onClick, level.OnPauseClicked);
         UnityEventTools.AddPersistentListener(shuffleBtn.onClick, level.OnShuffleClicked);
+        UnityEventTools.AddPersistentListener(bonusBtn.onClick, level.OnBonusClicked);
         UnityEventTools.AddPersistentListener(randomHintBtn.onClick, level.OnRandomHintClicked);
         UnityEventTools.AddPersistentListener(pickHintBtn.onClick, level.OnPickHintClicked);
-        UnityEventTools.AddPersistentListener(topMenuBtn.onClick, level.OnMenuClicked);
+        UnityEventTools.AddPersistentListener(pauseMenuBtn.onClick, level.OnMenuClicked);
         UnityEventTools.AddPersistentListener(panelMenuBtn.onClick, level.OnMenuClicked);
         UnityEventTools.AddPersistentListener(nextBtn.onClick, level.OnNextLevelClicked);
+        UnityEventTools.AddPersistentListener(spinBtn.onClick, level.OnSpinClicked);
 
+        bonusPanel.gameObject.SetActive(false);    // shown by the star button
+        pauseMenu.gameObject.SetActive(false);     // shown by ☰
         completePanel.gameObject.SetActive(false); // shown by LevelController when the level is done
+        wheelPanel.gameObject.SetActive(false);    // shown by the complete card's Spin button
+        PreviewFirstTheme(canvasObj);
         EditorSceneManager.SaveScene(scene, path);
     }
 
-    private static LevelCompletePanel CreateCompletePanel(Transform parent, out Button nextBtn, out Button menuBtn)
+    // Round icon button with its coin cost on a chip just below it, or a badge counting free
+    // hints from the wheel instead (HintButton swaps them).
+    private static Button CreateHintButton(string name, Transform parent, Sprite icon, Vector2 anchor, int cost, out HintButton hintButton)
+    {
+        Button button = CreateIconButton(name, parent, icon, anchor, 162, Color.white, TextColor);
+        ThemeButton(button, ThemeColor.Button, ThemeColor.ButtonIcon);
+
+        var chipObj = CreateUIObject("Cost", button.transform);
+        Place(chipObj, new Vector2(0.5f, 0f), new Vector2(110, 52));
+        ((RectTransform)chipObj.transform).anchoredPosition = new Vector2(0, -38);
+        AddRole(AddPillImage(chipObj, Color.white).gameObject, ThemeColor.Button);
+        var chipTextObj = CreateUIObject("Text", chipObj.transform);
+        StretchFull(chipTextObj);
+        AddRole(AddText(chipTextObj, cost.ToString(), 32, FontStyles.Bold, TextColor).gameObject, ThemeColor.ButtonIcon);
+
+        GameObject badge = CreateBadge(button.transform, out TMP_Text badgeText);
+        hintButton = button.gameObject.AddComponent<HintButton>();
+        var so = new SerializedObject(hintButton);
+        so.FindProperty("costChip").objectReferenceValue = chipObj;
+        so.FindProperty("badge").objectReferenceValue = badge;
+        so.FindProperty("badgeText").objectReferenceValue = badgeText;
+        so.ApplyModifiedPropertiesWithoutUndo();
+        return button;
+    }
+
+    // A red count badge on a round button's top-right edge.
+    private static GameObject CreateBadge(Transform button, out TMP_Text text)
+    {
+        var badgeObj = CreateUIObject("Badge", button);
+        Place(badgeObj, new Vector2(0.88f, 0.88f), new Vector2(58, 58));
+        var badgeImg = badgeObj.AddComponent<Image>();
+        badgeImg.sprite = Circle();
+        badgeImg.color = BadgeColor;
+        badgeImg.raycastTarget = false;
+        var textObj = CreateUIObject("Count", badgeObj.transform);
+        StretchFull(textObj);
+        text = AddText(textObj, "0", 30, FontStyles.Bold, Color.white);
+        text.textWrappingMode = TextWrappingModes.NoWrap;
+        return badgeObj;
+    }
+
+    // Coin icon and balance in a pill at the top right (same place in the menu and the game).
+    private static TMP_Text CreateCoinPill(Transform parent)
+    {
+        var pillObj = CreateUIObject("CoinPill", parent);
+        Place(pillObj, new Vector2(1f, 0.955f), new Vector2(220, 96));
+        ((RectTransform)pillObj.transform).anchoredPosition = new Vector2(-ScreenPadding - 110, 0);
+        AddRole(AddPillImage(pillObj, Color.white).gameObject, ThemeColor.CoinPill);
+
+        var iconObj = CreateUIObject("Icon", pillObj.transform);
+        Place(iconObj, new Vector2(0f, 0.5f), new Vector2(60, 60));
+        ((RectTransform)iconObj.transform).anchoredPosition = new Vector2(52, 0);
+        var icon = iconObj.AddComponent<Image>();
+        icon.sprite = CoinIcon();
+        icon.raycastTarget = false;
+        AddRole(iconObj, ThemeColor.CoinText);
+
+        var textObj = CreateUIObject("Count", pillObj.transform);
+        StretchFull(textObj);
+        textObj.GetComponent<RectTransform>().offsetMin = new Vector2(84, 0);
+        TMP_Text text = AutoSize(AddText(textObj, "0", 44, FontStyles.Bold, TextColor));
+        AddRole(textObj, ThemeColor.CoinText);
+        return text;
+    }
+
+    // The ☰ sheet: a dimmer (tap to resume) and a sheet that slides up from the bottom.
+    private static PauseMenu CreatePauseMenu(Transform parent, out Button menuBtn)
+    {
+        var panelObj = CreateUIObject("PauseMenu", parent);
+        StretchFull(panelObj);
+        var group = panelObj.AddComponent<CanvasGroup>();
+
+        var dimObj = CreateUIObject("Dimmer", panelObj.transform);
+        StretchFull(dimObj);
+        dimObj.AddComponent<Image>().color = new Color(0f, 0f, 0f, 0.45f);
+        var dimBtn = dimObj.AddComponent<Button>();
+        dimBtn.transition = Selectable.Transition.None;
+
+        // Anchored to the bottom edge; PauseMenu slides it up from below the screen.
+        var sheetObj = CreateUIObject("Sheet", panelObj.transform);
+        var sheetRect = sheetObj.GetComponent<RectTransform>();
+        sheetRect.anchorMin = new Vector2(0f, 0f);
+        sheetRect.anchorMax = new Vector2(1f, 0f);
+        sheetRect.pivot = new Vector2(0.5f, 0f);
+        sheetRect.sizeDelta = new Vector2(0, 820);
+        sheetRect.anchoredPosition = Vector2.zero;
+        var sheetImg = sheetObj.AddComponent<Image>();
+        sheetImg.sprite = RoundedBox();
+        sheetImg.type = Image.Type.Sliced;
+        AddRole(sheetObj, ThemeColor.TileEmpty);
+
+        var handleObj = CreateUIObject("Handle", sheetObj.transform);
+        Place(handleObj, new Vector2(0.5f, 1f), new Vector2(150, 14));
+        ((RectTransform)handleObj.transform).anchoredPosition = new Vector2(0, -36);
+        AddPillImage(handleObj, new Color(0.82f, 0.82f, 0.82f));
+        AddRole(handleObj, ThemeColor.Text, 0.25f);
+
+        Button resumeBtn = CreateButton("ResumeButton", sheetObj.transform, "Resume", 48,
+            new Vector2(0.5f, 0.80f), new Vector2(820, 130), AccentColor, Color.white);
+        Localize(resumeBtn, "resume");
+        Button soundBtn = CreateButton("SoundRow", sheetObj.transform, "Sound: On", 44,
+            new Vector2(0.5f, 0.61f), new Vector2(820, 120), SecondaryButtonColor, TextColor);
+        Button vibrationBtn = CreateButton("VibrationRow", sheetObj.transform, "Vibration: On", 44,
+            new Vector2(0.5f, 0.44f), new Vector2(820, 120), SecondaryButtonColor, TextColor);
+        menuBtn = CreateButton("MainMenuButton", sheetObj.transform, "Main menu", 44,
+            new Vector2(0.5f, 0.27f), new Vector2(820, 120), SecondaryButtonColor, TextColor);
+        Localize(menuBtn, "main_menu");
+        ThemeDialogButtons(resumeBtn, soundBtn, vibrationBtn, menuBtn);
+
+        var pause = panelObj.AddComponent<PauseMenu>();
+        var so = new SerializedObject(pause);
+        so.FindProperty("group").objectReferenceValue = group;
+        so.FindProperty("sheet").objectReferenceValue = sheetRect;
+        so.FindProperty("soundLabel").objectReferenceValue = soundBtn.GetComponentInChildren<TMP_Text>();
+        so.FindProperty("vibrationLabel").objectReferenceValue = vibrationBtn.GetComponentInChildren<TMP_Text>();
+        so.ApplyModifiedPropertiesWithoutUndo();
+
+        UnityEventTools.AddPersistentListener(dimBtn.onClick, pause.OnResumeClicked);
+        UnityEventTools.AddPersistentListener(resumeBtn.onClick, pause.OnResumeClicked);
+        UnityEventTools.AddPersistentListener(soundBtn.onClick, pause.OnSoundClicked);
+        UnityEventTools.AddPersistentListener(vibrationBtn.onClick, pause.OnVibrationClicked);
+        return pause;
+    }
+
+    // Round star button with a count badge (top right) and a "+N" label that floats up from it.
+    private static BonusButton CreateBonusButton(Transform parent, Vector2 anchor, out Button button)
+    {
+        button = CreateIconButton("BonusButton", parent, StarIcon(), anchor, 130, Color.white, StarColor);
+        AddRole(button.gameObject, ThemeColor.Button); // the star itself stays gold
+        button.gameObject.AddComponent<ClickSound>();
+
+        GameObject badgeObj = CreateBadge(button.transform, out TMP_Text badgeText);
+
+        var gainObj = CreateUIObject("Gain", button.transform);
+        Place(gainObj, new Vector2(0.5f, 1f), new Vector2(200, 70));
+        ((RectTransform)gainObj.transform).anchoredPosition = new Vector2(0, 20);
+        TMP_Text gainText = AddText(gainObj, "+2", 48, FontStyles.Bold, StarColor);
+
+        var bonus = button.gameObject.AddComponent<BonusButton>();
+        var so = new SerializedObject(bonus);
+        so.FindProperty("badge").objectReferenceValue = badgeObj;
+        so.FindProperty("badgeText").objectReferenceValue = badgeText;
+        so.FindProperty("gainText").objectReferenceValue = gainText;
+        so.ApplyModifiedPropertiesWithoutUndo();
+        return bonus;
+    }
+
+    // The bonus-words list: a dimmer (tap to close) behind a card with a scrolling list.
+    private static BonusWordsPanel CreateBonusWordsPanel(Transform parent)
+    {
+        var panelObj = CreateUIObject("BonusWordsPanel", parent);
+        StretchFull(panelObj);
+        var group = panelObj.AddComponent<CanvasGroup>();
+
+        // The dimmer is the card's sibling, not its parent, so taps on the card don't bubble up to it.
+        var dimObj = CreateUIObject("Dimmer", panelObj.transform);
+        StretchFull(dimObj);
+        dimObj.AddComponent<Image>().color = new Color(0f, 0f, 0f, 0.45f);
+        var dimBtn = dimObj.AddComponent<Button>();
+        dimBtn.transition = Selectable.Transition.None;
+
+        var cardObj = CreateUIObject("Card", panelObj.transform);
+        Place(cardObj, new Vector2(0.5f, 0.5f), new Vector2(860, 1100));
+        var cardImg = cardObj.AddComponent<Image>();
+        cardImg.sprite = RoundedBox();
+        cardImg.type = Image.Type.Sliced;
+        AddRole(cardObj, ThemeColor.TileEmpty);
+
+        var starObj = CreateUIObject("Star", cardObj.transform);
+        Place(starObj, new Vector2(0.5f, 0.93f), new Vector2(64, 64));
+        ((RectTransform)starObj.transform).anchoredPosition = new Vector2(-290, 0);
+        var starImg = starObj.AddComponent<Image>();
+        starImg.sprite = StarIcon();
+        starImg.color = StarColor;
+        starImg.raycastTarget = false;
+
+        var titleObj = CreateUIObject("Title", cardObj.transform);
+        Place(titleObj, new Vector2(0.5f, 0.93f), new Vector2(520, 90));
+        Localize(AutoSize(AddText(titleObj, "Bonus words", 52, FontStyles.Bold, TextColor)), "bonus_title");
+        AddRole(titleObj, ThemeColor.Text);
+
+        var countObj = CreateUIObject("Count", cardObj.transform);
+        Place(countObj, new Vector2(0.5f, 0.865f), new Vector2(760, 60));
+        TMP_Text countText = AutoSize(AddText(countObj, "Found in this level: 0", 34, FontStyles.Normal, MutedTextColor));
+        AddRole(countObj, ThemeColor.Text, 0.7f);
+
+        // Scrolling list, as in the menu's level list: the viewport clips, the text grows to fit.
+        var scrollObj = CreateUIObject("Scroll", cardObj.transform);
+        var scrollRect = scrollObj.GetComponent<RectTransform>();
+        scrollRect.anchorMin = new Vector2(0.1f, 0.22f);
+        scrollRect.anchorMax = new Vector2(0.9f, 0.82f);
+        scrollRect.offsetMin = Vector2.zero;
+        scrollRect.offsetMax = Vector2.zero;
+        var scroll = scrollObj.AddComponent<ScrollRect>();
+        scroll.horizontal = false;
+        var viewportObj = CreateUIObject("Viewport", scrollObj.transform);
+        StretchFull(viewportObj);
+        viewportObj.AddComponent<Image>().color = Color.clear;
+        viewportObj.AddComponent<RectMask2D>();
+
+        var listObj = CreateUIObject("List", viewportObj.transform);
+        var listRect = listObj.GetComponent<RectTransform>();
+        listRect.anchorMin = new Vector2(0f, 1f);
+        listRect.anchorMax = new Vector2(1f, 1f);
+        listRect.pivot = new Vector2(0.5f, 1f);
+        listRect.offsetMin = Vector2.zero;
+        listRect.offsetMax = Vector2.zero;
+        TMP_Text listText = AddText(listObj, "", 46, FontStyles.Normal, TextColor);
+        listText.lineSpacing = 30;
+        AddRole(listObj, ThemeColor.Text);
+        listObj.AddComponent<ContentSizeFitter>().verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+        scroll.viewport = viewportObj.GetComponent<RectTransform>();
+        scroll.content = listRect;
+
+        var noteObj = CreateUIObject("ReplayNote", cardObj.transform);
+        Place(noteObj, new Vector2(0.5f, 0.175f), new Vector2(760, 60));
+        Localize(AutoSize(AddText(noteObj, "No coins on replays", 32, FontStyles.Normal, MutedTextColor)), "bonus_replay");
+        AddRole(noteObj, ThemeColor.Text, 0.7f);
+
+        Button closeBtn = CreateButton("CloseButton", cardObj.transform, "Close", 44,
+            new Vector2(0.5f, 0.08f), new Vector2(500, 110), AccentColor, Color.white);
+        Localize(closeBtn, "close");
+        ThemeDialogButtons(closeBtn);
+
+        var panel = panelObj.AddComponent<BonusWordsPanel>();
+        var so = new SerializedObject(panel);
+        so.FindProperty("group").objectReferenceValue = group;
+        so.FindProperty("card").objectReferenceValue = cardObj.GetComponent<RectTransform>();
+        so.FindProperty("countText").objectReferenceValue = countText;
+        so.FindProperty("listText").objectReferenceValue = listText;
+        so.FindProperty("replayNote").objectReferenceValue = noteObj;
+        so.FindProperty("coinColor").colorValue = StarColor;
+        so.ApplyModifiedPropertiesWithoutUndo();
+
+        UnityEventTools.AddPersistentListener(dimBtn.onClick, panel.Hide);
+        UnityEventTools.AddPersistentListener(closeBtn.onClick, panel.Hide);
+        return panel;
+    }
+
+    private static LevelCompletePanel CreateCompletePanel(Transform parent, out Button nextBtn, out Button menuBtn, out Button spinBtn)
     {
         // Full-screen dimmer: last child of the background so it covers everything, and
         // its raycast-target Image blocks input to the game behind it.
@@ -403,21 +901,34 @@ public static class GameBuilder
         var cardImg = cardObj.AddComponent<Image>();
         cardImg.sprite = RoundedBox();
         cardImg.type = Image.Type.Sliced;
+        AddRole(cardObj, ThemeColor.TileEmpty);
 
         var titleObj = CreateUIObject("Title", cardObj.transform);
         var titleRect = titleObj.GetComponent<RectTransform>();
-        titleRect.anchorMin = new Vector2(0f, 0.5f);
+        titleRect.anchorMin = new Vector2(0f, 0.56f);
         titleRect.anchorMax = new Vector2(1f, 1f);
         titleRect.offsetMin = new Vector2(30, 0);
         titleRect.offsetMax = new Vector2(-30, -30);
         TMP_Text title = AddText(titleObj, "Level 1\ncomplete!", 76, FontStyles.Bold, TextColor);
+        AddRole(titleObj, ThemeColor.Text);
+
+        var subtitleObj = CreateUIObject("Subtitle", cardObj.transform);
+        Place(subtitleObj, new Vector2(0.5f, 0.52f), new Vector2(740, 70));
+        TMP_Text subtitle = AutoSize(AddText(subtitleObj, "New world: Home", 42, FontStyles.Normal, TextColor));
+        AddRole(subtitleObj, ThemeColor.Text);
 
         nextBtn = CreateButton("NextButton", cardObj.transform, "Next Level", 48,
             new Vector2(0.5f, 0.36f), new Vector2(500, 130), AccentColor, Color.white);
         menuBtn = CreateButton("MenuButton", cardObj.transform, "Menu", 40,
             new Vector2(0.5f, 0.13f), new Vector2(500, 110), SecondaryButtonColor, TextColor);
+        // In Next's place while a wheel spin is owed (LevelCompletePanel swaps them).
+        spinBtn = CreateButton("SpinButton", cardObj.transform, "Spin the wheel", 48,
+            new Vector2(0.5f, 0.36f), new Vector2(500, 130), AccentColor, Color.white);
         Localize(nextBtn, "next_level");
         Localize(menuBtn, "menu");
+        Localize(spinBtn, "wheel_spin_reward");
+        ThemeDialogButtons(nextBtn, menuBtn);
+        ThemeButton(spinBtn, ThemeColor.Select, ThemeColor.SelectText);
         AutoSize(title);
 
         // Confetti: after the card so pieces fly in front of it
@@ -430,7 +941,9 @@ public static class GameBuilder
         so.FindProperty("group").objectReferenceValue = group;
         so.FindProperty("card").objectReferenceValue = cardObj.GetComponent<RectTransform>();
         so.FindProperty("title").objectReferenceValue = title;
+        so.FindProperty("subtitle").objectReferenceValue = subtitle;
         so.FindProperty("nextButton").objectReferenceValue = nextBtn.gameObject;
+        so.FindProperty("spinButton").objectReferenceValue = spinBtn.gameObject;
         so.FindProperty("confetti").objectReferenceValue = confetti;
         so.ApplyModifiedPropertiesWithoutUndo();
         return panel;
@@ -440,58 +953,67 @@ public static class GameBuilder
     {
         var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
         var languages = AssetDatabase.LoadAssetAtPath<LanguageCatalog>(LanguagesPath);
-        var levelButtonPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(LevelButtonPrefabPath).GetComponent<Button>();
+        var bannerPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(WorldBannerPrefabPath).GetComponent<WorldBanner>();
+        var mapNodePrefab = AssetDatabase.LoadAssetAtPath<GameObject>(MapNodePrefabPath).GetComponent<MapNode>();
         CreateCameraAndEventSystem();
         var (canvasObj, bgObj) = CreateCanvas("MenuCanvas");
 
-        // Home: title, progress, a small Levels button, and the big Start button
+        // Home: title, progress, a small Levels button, and the big Start button.
+        // The title and progress sit on a soft card so they read on any backdrop.
+        var titleCardObj = CreateUIObject("TitleCard", bgObj.transform);
+        Place(titleCardObj, new Vector2(0.5f, 0.645f), new Vector2(920, 380));
+        var titleCard = titleCardObj.AddComponent<Image>();
+        titleCard.sprite = RoundedBox();
+        titleCard.type = Image.Type.Sliced;
+        titleCard.raycastTarget = false;
+        AddRole(titleCardObj, ThemeColor.TileEmpty, 0.85f);
+
         var titleObj = CreateUIObject("Title", bgObj.transform);
         Place(titleObj, new Vector2(0.5f, 0.68f), new Vector2(1000, 200));
         AddText(titleObj, GameName, 120, FontStyles.Bold, TextColor);
+        AddRole(titleObj, ThemeColor.Text);
 
         var progressObj = CreateUIObject("Progress", bgObj.transform);
         Place(progressObj, new Vector2(0.5f, 0.59f), new Vector2(900, 80));
         TMP_Text progressText = AddText(progressObj, "0 of 10 levels complete", 44, FontStyles.Normal, TextColor);
         AutoSize(progressText);
-
-        // Shows the current language; tapping it switches to the next one
-        Button languageBtn = CreateButton("LanguageButton", bgObj.transform, "English", 40,
-            new Vector2(0.5f, 0.51f), new Vector2(380, 100), SecondaryButtonColor, TextColor);
+        AddRole(progressObj, ThemeColor.Text);
 
         Button levelsBtn = CreateButton("LevelsButton", bgObj.transform, "Levels", 36,
             new Vector2(0.15f, 0.955f), new Vector2(220, 90), SecondaryButtonColor, TextColor);
         Localize(levelsBtn, "levels");
-        CreateMuteButton(bgObj.transform, new Vector2(0.33f, 0.955f));
+        ThemeButton(levelsBtn, ThemeColor.Button, ThemeColor.ButtonIcon);
+        Button settingsBtn = CreateIconButton("SettingsButton", bgObj.transform, GearIcon(),
+            new Vector2(0.33f, 0.955f), 90, Color.white, TextColor);
+        settingsBtn.gameObject.AddComponent<ClickSound>();
+        ThemeButton(settingsBtn, ThemeColor.Button, ThemeColor.ButtonIcon);
 
-        // Same spot and style as the coin count in the game scene
-        var coinObj = CreateUIObject("CoinCount", bgObj.transform);
-        Place(coinObj, new Vector2(0.86f, 0.955f), new Vector2(240, 90));
-        TMP_Text coinText = AddText(coinObj, "Coins 0", 36, FontStyles.Bold, AccentColor);
-        AutoSize(coinText);
+        TMP_Text coinText = CreateCoinPill(bgObj.transform); // same as in the game
 
         Button startBtn = CreateButton("StartButton", bgObj.transform, "Start Level 1", 64,
             new Vector2(0.5f, 0.12f), new Vector2(820, 180), AccentColor, Color.white);
+        ThemeButton(startBtn, ThemeColor.Select, ThemeColor.SelectText);
 
-        // Level list: a full-screen page over the home screen, hidden until Levels is tapped
-        var listObj = CreateUIObject("LevelListPanel", bgObj.transform);
-        StretchFull(listObj);
-        listObj.AddComponent<Image>().color = BackgroundColor; // opaque, and blocks taps to the home screen
+        WheelButton wheelButton = CreateWheelButton(bgObj.transform, out Button wheelBtn);
 
-        var listTitleObj = CreateUIObject("Title", listObj.transform);
+        // World map: a full-screen page over the home screen, hidden until Levels is tapped
+        GameObject listObj = CreatePage("WorldMapPanel", bgObj.transform, out Transform listSafe, themed: false);
+
+        var listTitleObj = CreateUIObject("Title", listSafe);
         Place(listTitleObj, new Vector2(0.5f, 0.955f), new Vector2(500, 100));
-        Localize(AddText(listTitleObj, "Levels", 56, FontStyles.Bold, TextColor), "levels");
+        Localize(AddText(listTitleObj, "Worlds", 56, FontStyles.Bold, TextColor), "worlds");
 
-        Button backBtn = CreateButton("BackButton", listObj.transform, "Back", 36,
-            new Vector2(0.13f, 0.955f), new Vector2(200, 90), SecondaryButtonColor, TextColor);
+        Button backBtn = CreateButton("BackButton", listSafe, "Back", 36,
+            new Vector2(0.13f, 0.955f), new Vector2(200, 90), new Color(0.94f, 0.94f, 0.94f), TextColor);
         Localize(backBtn, "back");
 
-        // Scrolling level grid. ScrollRect moves the Content rect inside the Viewport, which
-        // clips it (RectMask2D). The viewport's invisible Image catches drags that start between
-        // buttons; drags on a button bubble up to the ScrollRect, since buttons only use clicks.
-        var scrollObj = CreateUIObject("LevelScroll", listObj.transform);
+        // Scrolling list of world banners and paths. ScrollRect moves the Content rect inside the
+        // Viewport, which clips it (RectMask2D). The viewport's invisible Image catches drags that
+        // start between buttons; drags on a button bubble up to the ScrollRect, since buttons only use clicks.
+        var scrollObj = CreateUIObject("MapScroll", listSafe);
         var scrollRectTransform = scrollObj.GetComponent<RectTransform>();
-        scrollRectTransform.anchorMin = new Vector2(0.04f, 0.03f);
-        scrollRectTransform.anchorMax = new Vector2(0.96f, 0.89f);
+        scrollRectTransform.anchorMin = new Vector2(0f, 0f);
+        scrollRectTransform.anchorMax = new Vector2(1f, 0.9f);
         scrollRectTransform.offsetMin = Vector2.zero;
         scrollRectTransform.offsetMax = Vector2.zero;
         var scroll = scrollObj.AddComponent<ScrollRect>();
@@ -503,46 +1025,422 @@ public static class GameBuilder
         viewportObj.AddComponent<Image>().color = Color.clear;
         viewportObj.AddComponent<RectMask2D>();
 
-        // Content: pinned to the top, full width, height set by ContentSizeFitter from the grid.
-        // Buttons are added at runtime by MenuController.
-        var gridObj = CreateUIObject("LevelGrid", viewportObj.transform);
-        var gridRect = gridObj.GetComponent<RectTransform>();
-        gridRect.anchorMin = new Vector2(0f, 1f);
-        gridRect.anchorMax = new Vector2(1f, 1f);
-        gridRect.pivot = new Vector2(0.5f, 1f);
-        gridRect.offsetMin = Vector2.zero;
-        gridRect.offsetMax = Vector2.zero;
-        gridObj.AddComponent<ContentSizeFitter>().verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+        // Content: pinned to the top, full width, stacked by the layout group and as tall as its
+        // children (ContentSizeFitter). Banners and paths are added at runtime by WorldMap.
+        var contentObj = CreateUIObject("Content", viewportObj.transform);
+        var contentRect = contentObj.GetComponent<RectTransform>();
+        contentRect.anchorMin = new Vector2(0f, 1f);
+        contentRect.anchorMax = new Vector2(1f, 1f);
+        contentRect.pivot = new Vector2(0.5f, 1f);
+        contentRect.offsetMin = Vector2.zero;
+        contentRect.offsetMax = Vector2.zero;
+        var stack = contentObj.AddComponent<VerticalLayoutGroup>();
+        int pad = (int)ScreenPadding;
+        stack.padding = new RectOffset(pad, pad, 10, 80);
+        stack.spacing = 30;
+        stack.childControlWidth = true;
+        stack.childControlHeight = true;
+        stack.childForceExpandWidth = true;
+        stack.childForceExpandHeight = false;
+        contentObj.AddComponent<ContentSizeFitter>().verticalFit = ContentSizeFitter.FitMode.PreferredSize;
         scroll.viewport = viewportObj.GetComponent<RectTransform>();
-        scroll.content = gridRect;
+        scroll.content = contentRect;
 
-        var grid = gridObj.AddComponent<GridLayoutGroup>();
-        grid.padding = new RectOffset(0, 0, 20, 40);
-        grid.cellSize = new Vector2(260, 260);
-        grid.spacing = new Vector2(40, 40);
-        grid.constraint = GridLayoutGroup.Constraint.FixedColumnCount;
-        grid.constraintCount = 3;
-        grid.childAlignment = TextAnchor.UpperCenter;
+        var map = listObj.AddComponent<WorldMap>();
+        var mapSo = new SerializedObject(map);
+        mapSo.FindProperty("themes").objectReferenceValue = AssetDatabase.LoadAssetAtPath<ThemeCatalog>(ThemeCatalogPath);
+        mapSo.FindProperty("scroll").objectReferenceValue = scroll;
+        mapSo.FindProperty("content").objectReferenceValue = contentRect;
+        mapSo.FindProperty("bannerPrefab").objectReferenceValue = bannerPrefab;
+        mapSo.FindProperty("nodePrefab").objectReferenceValue = mapNodePrefab;
+        mapSo.ApplyModifiedPropertiesWithoutUndo();
 
         var menu = canvasObj.AddComponent<MenuController>();
+        canvasObj.AddComponent<BackGesture>(); // edge swipe and Android Back, handled by MenuController
         var so = new SerializedObject(menu);
         so.FindProperty("languages").objectReferenceValue = languages;
-        so.FindProperty("languageLabel").objectReferenceValue = languageBtn.GetComponentInChildren<TMP_Text>();
+        so.FindProperty("theme").objectReferenceValue = canvasObj.GetComponent<ThemeApplier>();
+        so.FindProperty("settingsPanel").objectReferenceValue = CreateSettingsPanel(bgObj.transform, languages);
         so.FindProperty("progressText").objectReferenceValue = progressText;
         so.FindProperty("coinText").objectReferenceValue = coinText;
         so.FindProperty("startLabel").objectReferenceValue = startBtn.GetComponentInChildren<TMP_Text>();
         so.FindProperty("levelListPanel").objectReferenceValue = listObj;
-        so.FindProperty("levelGrid").objectReferenceValue = gridRect;
-        so.FindProperty("levelButtonPrefab").objectReferenceValue = levelButtonPrefab;
+        so.FindProperty("worldMap").objectReferenceValue = map;
+        so.FindProperty("wheelButton").objectReferenceValue = wheelButton;
+        WheelPanel wheelPanel = CreateWheelPanel(bgObj.transform.parent); // full screen, over the pages
+        so.FindProperty("wheelPanel").objectReferenceValue = wheelPanel;
         so.ApplyModifiedPropertiesWithoutUndo();
 
         UnityEventTools.AddPersistentListener(startBtn.onClick, menu.OnStartClicked);
         UnityEventTools.AddPersistentListener(levelsBtn.onClick, menu.OnLevelsClicked);
-        UnityEventTools.AddPersistentListener(languageBtn.onClick, menu.OnLanguageClicked);
+        UnityEventTools.AddPersistentListener(settingsBtn.onClick, menu.OnSettingsClicked);
         UnityEventTools.AddPersistentListener(backBtn.onClick, menu.OnCloseLevelsClicked);
+        UnityEventTools.AddPersistentListener(wheelBtn.onClick, menu.OnWheelClicked);
 
-        listObj.SetActive(false); // MenuController fills it at Start even while hidden
+        listObj.SetActive(false); // MenuController fills the map at Start even while hidden
+        wheelPanel.gameObject.SetActive(false);
+        PreviewFirstTheme(canvasObj);
         EditorSceneManager.SaveScene(scene, path);
+    }
+
+    // The menu's wheel button: an icon button with a badge, a lock and a caption pill below.
+    private static WheelButton CreateWheelButton(Transform parent, out Button button)
+    {
+        button = CreateIconButton("WheelButton", parent, WheelIcon(), new Vector2(0.15f, 0.29f), 160, Color.white, TextColor);
+        ThemeButton(button, ThemeColor.Button, ThemeColor.ButtonIcon);
+        button.gameObject.AddComponent<ClickSound>();
+
+        GameObject badge = CreateBadge(button.transform, out TMP_Text badgeText);
+
+        var lockObj = CreateUIObject("Lock", button.transform);
+        Place(lockObj, new Vector2(0.85f, 0.15f), new Vector2(64, 64));
+        var lockDisc = lockObj.AddComponent<Image>();
+        lockDisc.sprite = Circle();
+        lockDisc.raycastTarget = false;
+        AddRole(lockObj, ThemeColor.ButtonIcon);
+        var lockIconObj = CreateUIObject("LockIcon", lockObj.transform);
+        Place(lockIconObj, new Vector2(0.5f, 0.5f), new Vector2(40, 40));
+        var lockImg = lockIconObj.AddComponent<Image>();
+        lockImg.sprite = LockIcon();
+        lockImg.raycastTarget = false;
+        AddRole(lockIconObj, ThemeColor.Button);
+
+        var captionObj = CreateUIObject("Caption", button.transform);
+        Place(captionObj, new Vector2(0.5f, 0f), new Vector2(280, 64));
+        ((RectTransform)captionObj.transform).anchoredPosition = new Vector2(0, -44);
+        AddRole(AddPillImage(captionObj, Color.white).gameObject, ThemeColor.TileEmpty, 0.9f);
+        var captionTextObj = CreateUIObject("Text", captionObj.transform);
+        StretchFull(captionTextObj);
+        TMP_Text caption = AutoSize(AddText(captionTextObj, "Free spin", 34, FontStyles.Bold, TextColor));
+        AddRole(captionTextObj, ThemeColor.Text);
+
+        var wheelButton = button.gameObject.AddComponent<WheelButton>();
+        var so = new SerializedObject(wheelButton);
+        so.FindProperty("button").objectReferenceValue = button;
+        so.FindProperty("lockIcon").objectReferenceValue = lockObj;
+        so.FindProperty("badge").objectReferenceValue = badge;
+        so.FindProperty("badgeText").objectReferenceValue = badgeText;
+        so.FindProperty("caption").objectReferenceValue = caption;
+        so.ApplyModifiedPropertiesWithoutUndo();
+        return wheelButton;
+    }
+
+    // The fortune-wheel card (both scenes): a dimmer, then a card with the title, the wheel
+    // under a pointer, the prize line, Spin/Collect and an Odds link that opens the odds list.
+    // WheelPanel makes the slices at runtime from the table it shows. Starts active; hide it.
+    private static WheelPanel CreateWheelPanel(Transform parent)
+    {
+        var panelObj = CreateUIObject("WheelPanel", parent);
+        StretchFull(panelObj);
+        var group = panelObj.AddComponent<CanvasGroup>();
+
+        var dimObj = CreateUIObject("Dimmer", panelObj.transform); // the card's sibling, so card taps don't reach it
+        StretchFull(dimObj);
+        dimObj.AddComponent<Image>().color = new Color(0f, 0f, 0f, 0.55f);
+        var dimBtn = dimObj.AddComponent<Button>();
+        dimBtn.transition = Selectable.Transition.None;
+
+        var cardObj = CreateUIObject("Card", panelObj.transform);
+        Place(cardObj, new Vector2(0.5f, 0.5f), new Vector2(920, 1560));
+        var cardImg = cardObj.AddComponent<Image>();
+        cardImg.sprite = RoundedBox();
+        cardImg.type = Image.Type.Sliced;
+        AddRole(cardObj, ThemeColor.TileEmpty);
+
+        var titleObj = CreateUIObject("Title", cardObj.transform);
+        Place(titleObj, new Vector2(0.5f, 0.945f), new Vector2(820, 90));
+        TMP_Text title = AutoSize(AddText(titleObj, "Daily wheel", 56, FontStyles.Bold, TextColor));
+        AddRole(titleObj, ThemeColor.Text);
+
+        var subtitleObj = CreateUIObject("Subtitle", cardObj.transform);
+        Place(subtitleObj, new Vector2(0.5f, 0.895f), new Vector2(860, 60));
+        TMP_Text subtitle = AutoSize(AddText(subtitleObj, "", 34, FontStyles.Normal, TextColor));
+        AddRole(subtitleObj, ThemeColor.Text, 0.75f);
+
+        // The wheel: a rim, the turning disc (slices added at runtime), a hub and the pointer on top.
+        var wheelAnchor = new Vector2(0.5f, 0.54f);
+        var rimObj = CreateUIObject("Rim", cardObj.transform);
+        Place(rimObj, wheelAnchor, new Vector2(820, 820));
+        var rimImg = rimObj.AddComponent<Image>();
+        rimImg.sprite = Circle();
+        rimImg.raycastTarget = false;
+        AddRole(rimObj, ThemeColor.Select);
+
+        var wheelObj = CreateUIObject("Wheel", cardObj.transform);
+        Place(wheelObj, wheelAnchor, new Vector2(780, 780));
+
+        var hubObj = CreateUIObject("Hub", cardObj.transform);
+        Place(hubObj, wheelAnchor, new Vector2(150, 150));
+        var hubImg = hubObj.AddComponent<Image>();
+        hubImg.sprite = Circle();
+        hubImg.raycastTarget = false;
+        AddRole(hubObj, ThemeColor.Select);
+        var hubStarObj = CreateUIObject("Star", hubObj.transform);
+        Place(hubStarObj, new Vector2(0.5f, 0.5f), new Vector2(84, 84));
+        var hubStar = hubStarObj.AddComponent<Image>();
+        hubStar.sprite = StarIcon();
+        hubStar.raycastTarget = false;
+        AddRole(hubStarObj, ThemeColor.SelectText);
+
+        // Pointer: pivot at its top so it flicks from there; a dark triangle with a light inside.
+        var pointerObj = CreateUIObject("Pointer", cardObj.transform);
+        Place(pointerObj, wheelAnchor, new Vector2(96, 110));
+        var pointerRect = (RectTransform)pointerObj.transform;
+        pointerRect.pivot = new Vector2(0.5f, 1f);
+        pointerRect.anchoredPosition = new Vector2(0, 450);
+        var pointerImg = pointerObj.AddComponent<Image>();
+        pointerImg.sprite = PointerIcon();
+        pointerImg.raycastTarget = false;
+        AddRole(pointerObj, ThemeColor.Text);
+        var pointerInnerObj = CreateUIObject("Inner", pointerObj.transform);
+        Place(pointerInnerObj, new Vector2(0.5f, 1f), new Vector2(56, 64));
+        ((RectTransform)pointerInnerObj.transform).anchoredPosition = new Vector2(0, -40);
+        var pointerInner = pointerInnerObj.AddComponent<Image>();
+        pointerInner.sprite = PointerIcon();
+        pointerInner.raycastTarget = false;
+        AddRole(pointerInnerObj, ThemeColor.TileEmpty);
+
+        var resultObj = CreateUIObject("Result", cardObj.transform);
+        Place(resultObj, new Vector2(0.5f, 0.235f), new Vector2(860, 90));
+        TMP_Text result = AutoSize(AddText(resultObj, "", 56, FontStyles.Bold, TextColor));
+        AddRole(resultObj, ThemeColor.Text);
+
+        Button mainBtn = CreateButton("MainButton", cardObj.transform, "Spin", 56,
+            new Vector2(0.5f, 0.13f), new Vector2(560, 140), AccentColor, Color.white);
+        ThemeDialogButtons(mainBtn);
+
+        Button oddsBtn = CreateButton("OddsButton", cardObj.transform, "Odds", 36,
+            new Vector2(0.5f, 0.045f), new Vector2(360, 70), Color.clear, TextColor);
+        Localize(oddsBtn, "wheel_odds");
+        AddRole(oddsBtn.transform.Find("Text").gameObject, ThemeColor.Text, 0.75f);
+        oddsBtn.GetComponentInChildren<TMP_Text>().fontStyle = FontStyles.Underline;
+
+        // The odds list covers the wheel; tapping it closes it again.
+        var oddsObj = CreateUIObject("Odds", cardObj.transform);
+        Place(oddsObj, wheelAnchor, new Vector2(820, 820));
+        var oddsImg = oddsObj.AddComponent<Image>();
+        oddsImg.sprite = RoundedBox();
+        oddsImg.type = Image.Type.Sliced;
+        AddRole(oddsObj, ThemeColor.Background);
+        var oddsPanelBtn = oddsObj.AddComponent<Button>();
+        oddsPanelBtn.transition = Selectable.Transition.None;
+        var oddsTitleObj = CreateUIObject("Title", oddsObj.transform);
+        Place(oddsTitleObj, new Vector2(0.5f, 0.9f), new Vector2(700, 80));
+        Localize(AutoSize(AddText(oddsTitleObj, "Odds", 48, FontStyles.Bold, TextColor)), "wheel_odds");
+        AddRole(oddsTitleObj, ThemeColor.Text);
+        var oddsTextObj = CreateUIObject("List", oddsObj.transform);
+        var oddsTextRect = (RectTransform)oddsTextObj.transform;
+        oddsTextRect.anchorMin = new Vector2(0.1f, 0.06f);
+        oddsTextRect.anchorMax = new Vector2(0.9f, 0.8f);
+        oddsTextRect.offsetMin = oddsTextRect.offsetMax = Vector2.zero;
+        TMP_Text oddsText = AddText(oddsTextObj, "", 40, FontStyles.Normal, TextColor);
+        oddsText.alignment = TextAlignmentOptions.TopLeft;
+        oddsText.lineSpacing = 24;
+        AutoSize(oddsText);
+        AddRole(oddsTextObj, ThemeColor.Text);
+
+        // Confetti: after the card so pieces fly in front of it
+        var confettiObj = CreateUIObject("Confetti", panelObj.transform);
+        StretchFull(confettiObj);
+        var confetti = confettiObj.AddComponent<ConfettiBurst>();
+
+        var panel = panelObj.AddComponent<WheelPanel>();
+        var so = new SerializedObject(panel);
+        so.FindProperty("group").objectReferenceValue = group;
+        so.FindProperty("card").objectReferenceValue = cardObj.transform;
+        so.FindProperty("title").objectReferenceValue = title;
+        so.FindProperty("subtitle").objectReferenceValue = subtitle;
+        so.FindProperty("wheel").objectReferenceValue = wheelObj.transform;
+        so.FindProperty("pointer").objectReferenceValue = pointerRect;
+        so.FindProperty("resultText").objectReferenceValue = result;
+        so.FindProperty("mainButton").objectReferenceValue = mainBtn;
+        so.FindProperty("mainLabel").objectReferenceValue = mainBtn.GetComponentInChildren<TMP_Text>();
+        so.FindProperty("oddsButton").objectReferenceValue = oddsBtn.gameObject;
+        so.FindProperty("oddsPanel").objectReferenceValue = oddsObj;
+        so.FindProperty("oddsText").objectReferenceValue = oddsText;
+        so.FindProperty("confetti").objectReferenceValue = confetti;
+        so.FindProperty("sliceSprite").objectReferenceValue = Circle();
+        so.FindProperty("coinIcon").objectReferenceValue = CoinIcon();
+        so.FindProperty("hintIcon").objectReferenceValue = BulbIcon();
+        so.FindProperty("pickIcon").objectReferenceValue = PickIcon();
+        so.FindProperty("dailyTable").objectReferenceValue = AssetDatabase.LoadAssetAtPath<WheelTable>($"{WheelFolder}/DailyWheel.asset");
+        so.FindProperty("levelTable").objectReferenceValue = AssetDatabase.LoadAssetAtPath<WheelTable>($"{WheelFolder}/LevelWheel.asset");
+        so.FindProperty("worldTable").objectReferenceValue = AssetDatabase.LoadAssetAtPath<WheelTable>($"{WheelFolder}/WorldWheel.asset");
+        so.ApplyModifiedPropertiesWithoutUndo();
+
+        UnityEventTools.AddPersistentListener(dimBtn.onClick, panel.OnDimmerClicked);
+        UnityEventTools.AddPersistentListener(mainBtn.onClick, panel.OnMainClicked);
+        UnityEventTools.AddPersistentListener(oddsBtn.onClick, panel.OnOddsClicked);
+        UnityEventTools.AddPersistentListener(oddsPanelBtn.onClick, panel.OnOddsClicked);
+        return panel;
+    }
+
+    /// <summary>
+    /// Full-page settings over the home screen (in the safe area), plus its reset
+    /// confirmation (in the full-screen background, so the dimmer covers everything).
+    /// Starts hidden; returns the page.
+    /// </summary>
+    private static GameObject CreateSettingsPanel(Transform safeArea, LanguageCatalog languages)
+    {
+        GameObject pageObj = CreatePage("SettingsPanel", safeArea, out Transform page);
+
+        var titleObj = CreateUIObject("Title", page);
+        Place(titleObj, new Vector2(0.5f, 0.955f), new Vector2(560, 100));
+        Localize(AutoSize(AddText(titleObj, "Settings", 56, FontStyles.Bold, TextColor)), "settings");
+        AddRole(titleObj, ThemeColor.Text);
+        Button backBtn = CreateButton("BackButton", page, "Back", 36,
+            new Vector2(0.13f, 0.955f), new Vector2(200, 90), SecondaryButtonColor, TextColor);
+        Localize(backBtn, "back");
+        ThemeButton(backBtn, ThemeColor.Button, ThemeColor.ButtonIcon);
+
+        // Rows: labels with values are set by SettingsPanel; Reset is a fixed label
+        Button soundBtn = CreateButton("SoundRow", page, "Sound: On", 44,
+            new Vector2(0.5f, 0.80f), new Vector2(820, 130), Color.white, TextColor);
+        Button vibrationBtn = CreateButton("VibrationRow", page, "Vibration: On", 44,
+            new Vector2(0.5f, 0.71f), new Vector2(820, 130), Color.white, TextColor);
+        Button languageBtn = CreateButton("LanguageRow", page, "Language: English", 44,
+            new Vector2(0.5f, 0.62f), new Vector2(820, 130), Color.white, TextColor);
+        Button sourcesBtn = CreateButton("WordSourcesRow", page, "Where the words come from", 44,
+            new Vector2(0.5f, 0.53f), new Vector2(820, 130), Color.white, TextColor);
+        Localize(sourcesBtn, "word_sources");
+        Button resetBtn = CreateButton("ResetRow", page, "Reset progress", 44,
+            new Vector2(0.5f, 0.44f), new Vector2(820, 130), new Color(0.99f, 0.89f, 0.87f), new Color(0.72f, 0.2f, 0.15f));
+        Localize(resetBtn, "reset_progress"); // stays red in every world
+        foreach (Button row in new[] { soundBtn, vibrationBtn, languageBtn, sourcesBtn })
+            ThemeButton(row, ThemeColor.Button, ThemeColor.ButtonIcon);
+
+        var creditsTitleObj = CreateUIObject("CreditsTitle", page);
+        Place(creditsTitleObj, new Vector2(0.5f, 0.31f), new Vector2(820, 70));
+        Localize(AddText(creditsTitleObj, "Font and sounds", 40, FontStyles.Bold, TextColor), "credits");
+        AddRole(creditsTitleObj, ThemeColor.Text);
+        var creditsObj = CreateUIObject("Credits", page);
+        Place(creditsObj, new Vector2(0.5f, 0.22f), new Vector2(900, 140));
+        AutoSize(AddText(creditsObj, CreditsText, 30, FontStyles.Normal, MutedTextColor));
+        AddRole(creditsObj, ThemeColor.Text, 0.7f);
+
+        var versionObj = CreateUIObject("Version", page);
+        Place(versionObj, new Vector2(0.5f, 0.05f), new Vector2(600, 60));
+        TMP_Text versionText = AddText(versionObj, "Version 1.0", 28, FontStyles.Normal, MutedTextColor);
+        AutoSize(versionText);
+        AddRole(versionObj, ThemeColor.Text, 0.7f);
+        // Tapping it TestMode.TapsToToggle times switches test mode (see TestMode); no visual change on tap.
+        versionText.raycastTarget = true;
+        var versionBtn = versionObj.AddComponent<Button>();
+        versionBtn.transition = Selectable.Transition.None;
+
+        // Reset confirmation: full-screen dimmer with a card
+        var dialogObj = CreateUIObject("ResetDialog", safeArea.parent);
+        StretchFull(dialogObj);
+        dialogObj.AddComponent<Image>().color = new Color(0f, 0f, 0f, 0.45f); // also blocks taps behind it
+        var cardObj = CreateUIObject("Card", dialogObj.transform);
+        Place(cardObj, new Vector2(0.5f, 0.5f), new Vector2(860, 560));
+        var cardImg = cardObj.AddComponent<Image>();
+        cardImg.sprite = RoundedBox();
+        cardImg.type = Image.Type.Sliced;
+        AddRole(cardObj, ThemeColor.TileEmpty);
+        var questionObj = CreateUIObject("Question", cardObj.transform);
+        var questionRect = questionObj.GetComponent<RectTransform>();
+        questionRect.anchorMin = new Vector2(0f, 0.52f);
+        questionRect.anchorMax = new Vector2(1f, 1f);
+        questionRect.offsetMin = new Vector2(40, 0);
+        questionRect.offsetMax = new Vector2(-40, -30);
+        Localize(AutoSize(AddText(questionObj, "Erase all levels and coins?", 44, FontStyles.Bold, TextColor)), "reset_question");
+        AddRole(questionObj, ThemeColor.Text);
+        Button eraseBtn = CreateButton("EraseButton", cardObj.transform, "Erase", 44,
+            new Vector2(0.5f, 0.36f), new Vector2(560, 120), new Color(0.86f, 0.3f, 0.25f), Color.white);
+        Localize(eraseBtn, "reset_confirm");
+        Button cancelBtn = CreateButton("CancelButton", cardObj.transform, "Cancel", 40,
+            new Vector2(0.5f, 0.14f), new Vector2(560, 100), SecondaryButtonColor, TextColor);
+        Localize(cancelBtn, "cancel");
+        ThemeButton(cancelBtn, ThemeColor.Background, ThemeColor.Text); // Erase stays red
+
+        GameObject sourcesDialog = CreateWordSourcesDialog(safeArea.parent, out Button sourcesDimBtn, out Button sourcesCloseBtn);
+
+        var settings = pageObj.AddComponent<SettingsPanel>();
+        var so = new SerializedObject(settings);
+        so.FindProperty("languages").objectReferenceValue = languages;
+        so.FindProperty("soundLabel").objectReferenceValue = soundBtn.GetComponentInChildren<TMP_Text>();
+        so.FindProperty("vibrationLabel").objectReferenceValue = vibrationBtn.GetComponentInChildren<TMP_Text>();
+        so.FindProperty("languageLabel").objectReferenceValue = languageBtn.GetComponentInChildren<TMP_Text>();
+        so.FindProperty("versionText").objectReferenceValue = versionText;
+        so.FindProperty("confirmDialog").objectReferenceValue = dialogObj;
+        so.FindProperty("wordSourcesDialog").objectReferenceValue = sourcesDialog;
+        so.ApplyModifiedPropertiesWithoutUndo();
+
+        UnityEventTools.AddPersistentListener(backBtn.onClick, settings.OnCloseClicked);
+        UnityEventTools.AddPersistentListener(soundBtn.onClick, settings.OnSoundClicked);
+        UnityEventTools.AddPersistentListener(vibrationBtn.onClick, settings.OnVibrationClicked);
+        UnityEventTools.AddPersistentListener(languageBtn.onClick, settings.OnLanguageClicked);
+        UnityEventTools.AddPersistentListener(versionBtn.onClick, settings.OnVersionClicked);
+        UnityEventTools.AddPersistentListener(resetBtn.onClick, settings.OnResetClicked);
+        UnityEventTools.AddPersistentListener(eraseBtn.onClick, settings.OnResetConfirmed);
+        UnityEventTools.AddPersistentListener(cancelBtn.onClick, settings.OnResetCancelled);
+        UnityEventTools.AddPersistentListener(sourcesBtn.onClick, settings.OnWordSourcesClicked);
+        UnityEventTools.AddPersistentListener(sourcesDimBtn.onClick, settings.OnWordSourcesClosed);
+        UnityEventTools.AddPersistentListener(sourcesCloseBtn.onClick, settings.OnWordSourcesClosed);
+
+        dialogObj.SetActive(false);
+        sourcesDialog.SetActive(false);
+        pageObj.SetActive(false); // MenuController shows it (Settings button, or after a language change)
+        return pageObj;
+    }
+
+    // "Where the words come from": a card listing the word-list sources, over a dimmer
+    // (tap it or Close to dismiss).
+    private static GameObject CreateWordSourcesDialog(Transform parent, out Button dimBtn, out Button closeBtn)
+    {
+        var dialogObj = CreateUIObject("WordSourcesDialog", parent);
+        StretchFull(dialogObj);
+
+        // The dimmer is the card's sibling, not its parent, so taps on the card don't bubble up to it.
+        var dimObj = CreateUIObject("Dimmer", dialogObj.transform);
+        StretchFull(dimObj);
+        dimObj.AddComponent<Image>().color = new Color(0f, 0f, 0f, 0.45f);
+        dimBtn = dimObj.AddComponent<Button>();
+        dimBtn.transition = Selectable.Transition.None;
+
+        var cardObj = CreateUIObject("Card", dialogObj.transform);
+        Place(cardObj, new Vector2(0.5f, 0.5f), new Vector2(900, 1000));
+        var cardImg = cardObj.AddComponent<Image>();
+        cardImg.sprite = RoundedBox();
+        cardImg.type = Image.Type.Sliced;
+        AddRole(cardObj, ThemeColor.TileEmpty);
+
+        var titleObj = CreateUIObject("Title", cardObj.transform);
+        Place(titleObj, new Vector2(0.5f, 0.9f), new Vector2(800, 110));
+        Localize(AutoSize(AddText(titleObj, "Where the words come from", 46, FontStyles.Bold, TextColor)), "word_sources");
+        AddRole(titleObj, ThemeColor.Text);
+
+        var bodyObj = CreateUIObject("Sources", cardObj.transform);
+        var bodyRect = bodyObj.GetComponent<RectTransform>();
+        bodyRect.anchorMin = new Vector2(0f, 0.2f);
+        bodyRect.anchorMax = new Vector2(1f, 0.82f);
+        bodyRect.offsetMin = new Vector2(50, 0);
+        bodyRect.offsetMax = new Vector2(-50, 0);
+        AutoSize(AddText(bodyObj, WordSourcesText, 34, FontStyles.Normal, TextColor));
+        AddRole(bodyObj, ThemeColor.Text, 0.8f);
+
+        closeBtn = CreateButton("CloseButton", cardObj.transform, "Close", 44,
+            new Vector2(0.5f, 0.09f), new Vector2(500, 110), AccentColor, Color.white);
+        Localize(closeBtn, "close");
+        ThemeDialogButtons(closeBtn);
+        return dialogObj;
+    }
+
+    // A full-screen page over the menu (opaque, blocking taps to what's behind) in the full-screen
+    // background, so it covers the notch area too; its content goes in the returned safe area.
+    // themed = false keeps it white, e.g. the world map, where each banner has its own world's colours.
+    private static GameObject CreatePage(string name, Transform menuSafeArea, out Transform safeArea, bool themed = true)
+    {
+        var pageObj = CreateUIObject(name, menuSafeArea.parent);
+        StretchFull(pageObj);
+        pageObj.AddComponent<Image>().color = themed ? BackgroundColor : Color.white;
+        if (themed) AddRole(pageObj, ThemeColor.Background);
+        var safeObj = CreateUIObject("SafeArea", pageObj.transform);
+        StretchFull(safeObj);
+        safeObj.AddComponent<SafeArea>();
+        safeArea = safeObj.transform;
+        return pageObj;
     }
 
     private static void CreateCameraAndEventSystem()
@@ -566,6 +1464,8 @@ public static class GameBuilder
         so.ApplyModifiedPropertiesWithoutUndo();
     }
 
+    // Returns the canvas and the SafeArea rect inside its full-screen background: UI goes in
+    // the safe area; things that must cover the whole screen go in its parent.
     private static (GameObject canvas, GameObject background) CreateCanvas(string name)
     {
         var canvasObj = new GameObject(name, typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
@@ -580,7 +1480,33 @@ public static class GameBuilder
         var bgObj = CreateUIObject("Background", canvasObj.transform);
         StretchFull(bgObj);
         bgObj.AddComponent<Image>().color = BackgroundColor;
-        return (canvasObj, bgObj);
+        AddRole(bgObj, ThemeColor.Background);
+
+        // The world's backdrop, scaled to cover the whole screen (the overflow is cropped),
+        // and a black layer over it so the UI stands out. ThemeApplier fills both in.
+        var backdropObj = CreateUIObject("Backdrop", bgObj.transform);
+        backdropObj.AddComponent<Image>().raycastTarget = false;
+        var fit = backdropObj.AddComponent<AspectRatioFitter>();
+        fit.aspectMode = AspectRatioFitter.AspectMode.EnvelopeParent;
+        fit.aspectRatio = 1440f / 3120f;
+        var dimObj = CreateUIObject("Dim", bgObj.transform);
+        StretchFull(dimObj);
+        var dim = dimObj.AddComponent<Image>();
+        dim.color = new Color(0f, 0f, 0f, 0.15f);
+        dim.raycastTarget = false;
+
+        var safeObj = CreateUIObject("SafeArea", bgObj.transform);
+        StretchFull(safeObj);
+        safeObj.AddComponent<SafeArea>();
+
+        var theme = canvasObj.AddComponent<ThemeApplier>();
+        var so = new SerializedObject(theme);
+        so.FindProperty("themes").objectReferenceValue = AssetDatabase.LoadAssetAtPath<ThemeCatalog>(ThemeCatalogPath);
+        so.FindProperty("backdrop").objectReferenceValue = backdropObj.GetComponent<Image>();
+        so.FindProperty("backdropFit").objectReferenceValue = fit;
+        so.FindProperty("dim").objectReferenceValue = dim;
+        so.ApplyModifiedPropertiesWithoutUndo();
+        return (canvasObj, safeObj);
     }
 
     // ---------- Prefabs ----------
@@ -588,7 +1514,7 @@ public static class GameBuilder
     private static RectTransform CreateNodePrefab()
     {
         var node = new GameObject("LetterNode", typeof(RectTransform), typeof(Image));
-        ((RectTransform)node.transform).sizeDelta = new Vector2(130, 130);
+        ((RectTransform)node.transform).sizeDelta = new Vector2(140, 140);
         node.GetComponent<Image>().sprite = Circle();
 
         var letObj = CreateUIObject("Letter", node.transform);
@@ -602,11 +1528,22 @@ public static class GameBuilder
 
     private static RectTransform CreateBoxPrefab()
     {
+        // The box's own Image is the tile's border (and catches taps); "Fill" sits inset inside it.
         var box = new GameObject("LetterBox", typeof(RectTransform), typeof(Image));
         ((RectTransform)box.transform).sizeDelta = new Vector2(130, 130);
         var img = box.GetComponent<Image>();
         img.sprite = RoundedBox();
         img.type = Image.Type.Sliced; // corners keep their shape at any box size
+
+        var fillObj = CreateUIObject("Fill", box.transform);
+        StretchFull(fillObj);
+        var fillRect = fillObj.GetComponent<RectTransform>();
+        fillRect.offsetMin = new Vector2(4, 4);
+        fillRect.offsetMax = new Vector2(-4, -4);
+        var fill = fillObj.AddComponent<Image>();
+        fill.sprite = RoundedBox();
+        fill.type = Image.Type.Sliced;
+        fill.raycastTarget = false;
 
         var letObj = CreateUIObject("Letter", box.transform);
         StretchFull(letObj);
@@ -617,34 +1554,191 @@ public static class GameBuilder
         return (RectTransform)prefab.transform;
     }
 
-    private static Button CreateLevelButtonPrefab()
+    // A world's banner on the map: background, a hill in the corner, name and subtitle on the
+    // left, the progress chip (or a lock) on the right. WorldBanner colours it per world.
+    private static void CreateWorldBannerPrefab()
     {
-        var btnObj = new GameObject("LevelButton", typeof(RectTransform), typeof(Image), typeof(Button));
-        ((RectTransform)btnObj.transform).sizeDelta = new Vector2(260, 260);
-        var img = btnObj.GetComponent<Image>();
-        img.sprite = RoundedBox();
-        img.type = Image.Type.Sliced;
+        var obj = new GameObject("WorldBanner", typeof(RectTransform), typeof(Image), typeof(Button));
+        ((RectTransform)obj.transform).sizeDelta = new Vector2(972, 234);
+        var background = obj.GetComponent<Image>();
+        background.sprite = RoundedBox();
+        background.type = Image.Type.Sliced;
+        obj.AddComponent<RectMask2D>(); // clips the hill to the banner
+        obj.AddComponent<LayoutElement>().preferredHeight = 234;
+        var button = obj.GetComponent<Button>();
+        ColorBlock colors = button.colors;
+        colors.disabledColor = Color.white; // locked worlds keep their own colours
+        button.colors = colors;
+        obj.AddComponent<ClickSound>();
 
-        var numObj = CreateUIObject("Number", btnObj.transform);
-        var numRect = numObj.GetComponent<RectTransform>();
-        numRect.anchorMin = new Vector2(0f, 0.32f);
-        numRect.anchorMax = new Vector2(1f, 1f);
-        numRect.offsetMin = Vector2.zero;
-        numRect.offsetMax = Vector2.zero;
-        AddText(numObj, "1", 110, FontStyles.Bold, TextColor);
+        var hillObj = CreateUIObject("Hill", obj.transform);
+        var hillRect = hillObj.GetComponent<RectTransform>();
+        hillRect.anchorMin = hillRect.anchorMax = hillRect.pivot = new Vector2(1f, 0f);
+        hillRect.sizeDelta = new Vector2(560, 175);
+        var hill = hillObj.AddComponent<Image>();
+        hill.sprite = BannerHill();
+        hill.raycastTarget = false;
 
-        var statusObj = CreateUIObject("Status", btnObj.transform);
-        var statusRect = statusObj.GetComponent<RectTransform>();
-        statusRect.anchorMin = new Vector2(0f, 0.06f);
-        statusRect.anchorMax = new Vector2(1f, 0.36f);
-        statusRect.offsetMin = Vector2.zero;
-        statusRect.offsetMax = Vector2.zero;
-        AddText(statusObj, "New", 38, FontStyles.Normal, TextColor);
-        btnObj.AddComponent<ClickSound>();
+        TMP_Text title = AddBannerText(obj.transform, "Title", new Vector2(0f, 0.5f), new Vector2(0.66f, 1f), 56, FontStyles.Bold);
+        title.rectTransform.offsetMax = new Vector2(0, -24);
+        TMP_Text subtitle = AddBannerText(obj.transform, "Subtitle", new Vector2(0f, 0f), new Vector2(0.66f, 0.5f), 38, FontStyles.Normal);
+        subtitle.rectTransform.offsetMin = new Vector2(50, 24);
 
-        var prefab = PrefabUtility.SaveAsPrefabAsset(btnObj, LevelButtonPrefabPath);
-        Object.DestroyImmediate(btnObj);
-        return prefab.GetComponent<Button>();
+        var chipObj = CreateUIObject("Chip", obj.transform);
+        Place(chipObj, new Vector2(1f, 0.5f), new Vector2(210, 84));
+        ((RectTransform)chipObj.transform).anchoredPosition = new Vector2(-50 - 105, 0);
+        Image chip = AddPillImage(chipObj, Color.white);
+        var checkObj = CreateUIObject("Check", chipObj.transform);
+        Place(checkObj, new Vector2(0f, 0.5f), new Vector2(46, 46));
+        ((RectTransform)checkObj.transform).anchoredPosition = new Vector2(46, 0);
+        var check = checkObj.AddComponent<Image>();
+        check.sprite = CheckIcon();
+        check.raycastTarget = false;
+        var chipTextObj = CreateUIObject("Text", chipObj.transform);
+        StretchFull(chipTextObj);
+        TMP_Text chipText = AddText(chipTextObj, "0/15", 38, FontStyles.Bold, TextColor);
+
+        var lockObj = CreateUIObject("Lock", obj.transform);
+        Place(lockObj, new Vector2(1f, 0.5f), new Vector2(76, 76));
+        ((RectTransform)lockObj.transform).anchoredPosition = new Vector2(-50 - 38, 0);
+        var lockIcon = lockObj.AddComponent<Image>();
+        lockIcon.sprite = LockIcon();
+        lockIcon.raycastTarget = false;
+
+        var banner = obj.AddComponent<WorldBanner>();
+        var so = new SerializedObject(banner);
+        so.FindProperty("background").objectReferenceValue = background;
+        so.FindProperty("hill").objectReferenceValue = hill;
+        so.FindProperty("title").objectReferenceValue = title;
+        so.FindProperty("subtitle").objectReferenceValue = subtitle;
+        so.FindProperty("chip").objectReferenceValue = chip;
+        so.FindProperty("chipText").objectReferenceValue = chipText;
+        so.FindProperty("checkIcon").objectReferenceValue = check;
+        so.FindProperty("lockIcon").objectReferenceValue = lockIcon;
+        so.ApplyModifiedPropertiesWithoutUndo();
+
+        PrefabUtility.SaveAsPrefabAsset(obj, WorldBannerPrefabPath);
+        Object.DestroyImmediate(obj);
+    }
+
+    // Left-aligned banner text filling the given anchor box, inset from the left edge.
+    private static TMP_Text AddBannerText(Transform parent, string name, Vector2 anchorMin, Vector2 anchorMax, float size, FontStyles style)
+    {
+        var textObj = CreateUIObject(name, parent);
+        var rect = textObj.GetComponent<RectTransform>();
+        rect.anchorMin = anchorMin;
+        rect.anchorMax = anchorMax;
+        rect.offsetMin = new Vector2(50, 0);
+        rect.offsetMax = Vector2.zero;
+        TMP_Text text = AutoSize(AddText(textObj, name, size, style, TextColor));
+        text.alignment = TextAlignmentOptions.Left;
+        return text;
+    }
+
+    // A level on the map's path: a ring (current level only) behind a tappable disc, with the
+    // level number or a lock. MapNode sets its size and colours.
+    private static void CreateMapNodePrefab()
+    {
+        var obj = new GameObject("MapNode", typeof(RectTransform));
+        ((RectTransform)obj.transform).sizeDelta = new Vector2(144, 144);
+
+        var ringObj = CreateUIObject("Ring", obj.transform);
+        StretchFull(ringObj);
+        var ringRect = ringObj.GetComponent<RectTransform>();
+        ringRect.offsetMin = new Vector2(-16, -16);
+        ringRect.offsetMax = new Vector2(16, 16);
+        var ring = ringObj.AddComponent<Image>();
+        ring.sprite = Circle();
+        ring.raycastTarget = false;
+
+        var discObj = CreateUIObject("Disc", obj.transform);
+        StretchFull(discObj);
+        var disc = discObj.AddComponent<Image>();
+        disc.sprite = Circle();
+        var button = discObj.AddComponent<Button>();
+        ColorBlock colors = button.colors;
+        colors.disabledColor = Color.white; // MapNode greys locked levels itself
+        button.colors = colors;
+        discObj.AddComponent<ClickSound>();
+
+        var numberObj = CreateUIObject("Number", obj.transform);
+        StretchFull(numberObj);
+        TMP_Text number = AddText(numberObj, "1", 56, FontStyles.Bold, TextColor);
+
+        var lockObj = CreateUIObject("Lock", obj.transform);
+        var lockRect = lockObj.GetComponent<RectTransform>();
+        lockRect.anchorMin = new Vector2(0.3f, 0.3f);
+        lockRect.anchorMax = new Vector2(0.7f, 0.7f);
+        lockRect.offsetMin = lockRect.offsetMax = Vector2.zero;
+        var lockIcon = lockObj.AddComponent<Image>();
+        lockIcon.sprite = LockIcon();
+        lockIcon.raycastTarget = false;
+
+        var node = obj.AddComponent<MapNode>();
+        var so = new SerializedObject(node);
+        so.FindProperty("ring").objectReferenceValue = ring;
+        so.FindProperty("disc").objectReferenceValue = disc;
+        so.FindProperty("number").objectReferenceValue = number;
+        so.FindProperty("lockIcon").objectReferenceValue = lockIcon;
+        so.FindProperty("button").objectReferenceValue = button;
+        so.ApplyModifiedPropertiesWithoutUndo();
+
+        PrefabUtility.SaveAsPrefabAsset(obj, MapNodePrefabPath);
+        Object.DestroyImmediate(obj);
+    }
+
+    // ---------- Font ----------
+
+    // Creates the Montserrat TMP font assets once; delete them to regenerate.
+    private static void CreateFontAssets()
+    {
+        if (AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(FontRegularPath) != null) return;
+
+        TMP_FontAsset bold = CreateFontAsset(FontBoldTtf, FontBoldPath);
+        TMP_FontAsset regular = CreateFontAsset(FontRegularTtf, FontRegularPath);
+        if (bold == null || regular == null) return;
+
+        // Weight table slot 7 = weight 700, the one TMP uses for FontStyles.Bold.
+        var so = new SerializedObject(regular);
+        so.FindProperty("m_FontWeightTable.Array.data[7].regularTypeface").objectReferenceValue = bold;
+        so.ApplyModifiedPropertiesWithoutUndo();
+        AssetDatabase.SaveAssets();
+    }
+
+    private static TMP_FontAsset CreateFontAsset(string ttfPath, string assetPath)
+    {
+        var font = AssetDatabase.LoadAssetAtPath<Font>(ttfPath);
+        if (font == null)
+        {
+            Debug.LogWarning($"No font at {ttfPath}; text keeps the default font.");
+            return null;
+        }
+
+        // SDF: glyphs are stored as distance fields, so text stays sharp at any size.
+        // Created dynamic so glyphs can be drawn from the TTF, then frozen as static below.
+        var asset = TMP_FontAsset.CreateFontAsset(font, 72, 7, GlyphRenderMode.SDFAA, 2048, 1024,
+            AtlasPopulationMode.Dynamic, true);
+        asset.name = System.IO.Path.GetFileNameWithoutExtension(assetPath);
+        AssetDatabase.CreateAsset(asset, assetPath);
+        // The atlas texture and material are separate objects; store them inside the asset file.
+        asset.atlasTextures[0].name = asset.name + " Atlas";
+        AssetDatabase.AddObjectToAsset(asset.atlasTextures[0], asset);
+        asset.material.name = asset.name + " Material";
+        AssetDatabase.AddObjectToAsset(asset.material, asset);
+
+        if (!asset.TryAddCharacters(FontCharacters, out string missing) && !string.IsNullOrEmpty(missing))
+            Debug.LogWarning($"{asset.name} is missing: {missing}");
+
+        // Static: TMP empties dynamic assets when the editor closes (ClearDynamicDataOnBuild),
+        // and a dynamic asset would keep changing in git. Every character is drawn now, so
+        // freeze it; the TTF then isn't needed in the app either.
+        asset.atlasPopulationMode = AtlasPopulationMode.Static;
+        var so = new SerializedObject(asset);
+        so.FindProperty("m_ClearDynamicDataOnBuild").boolValue = false;
+        so.ApplyModifiedPropertiesWithoutUndo();
+        EditorUtility.SetDirty(asset);
+        foreach (Texture2D atlas in asset.atlasTextures) EditorUtility.SetDirty(atlas);
+        return asset;
     }
 
     // ---------- Sound ----------
@@ -708,6 +1802,9 @@ public static class GameBuilder
     // Small texture with rounded corners; the border marks the corners for 9-slicing,
     // so the middle stretches while the corners stay sharp.
     private static Sprite RoundedBox() => RoundedSprite(RoundedBoxPath, 128, 24, 32);
+
+    // Fully rounded ends at any length (pills and chips); 9-sliced like RoundedBox.
+    private static Sprite Pill() => RoundedSprite(PillPath, 128, 64, 64);
 
     private static Sprite RoundedSprite(string path, int size, float cornerRadius, int border)
     {
@@ -774,73 +1871,166 @@ public static class GameBuilder
         return SaveSprite(ShuffleIconPath, tex, 0);
     }
 
-    // A speaker with sound waves (on) or a cross (off), drawn like ShuffleIcon.
-    private static Sprite SpeakerIcon(bool on)
+    // A gear: 8 teeth around a ring with a hole, anti-aliased like the other icons.
+    private static Sprite GearIcon()
     {
-        string path = on ? SoundOnIconPath : SoundOffIconPath;
-        var existing = AssetDatabase.LoadAssetAtPath<Sprite>(path);
+        var existing = AssetDatabase.LoadAssetAtPath<Sprite>(GearIconPath);
         if (existing != null) return existing;
 
         const int size = 256;
-        const float halfWidth = 11f;
-        Vector2[] speaker =
-        {
-            new Vector2(36, 100), new Vector2(84, 100), new Vector2(140, 52),
-            new Vector2(140, 204), new Vector2(84, 156), new Vector2(36, 156),
-        };
-        var center = new Vector2(140, 128);
-        float[] waveRadii = { 44, 80 };
-        const float waveAngle = 45f; // degrees either side of straight right
-        Vector2[][] cross =
-        {
-            new[] { new Vector2(172, 100), new Vector2(228, 156) },
-            new[] { new Vector2(172, 156), new Vector2(228, 100) },
-        };
+        const int teeth = 8;
+        const float outer = 116f, body = 88f, hole = 40f;
+        const float toothHalfAngle = 12f; // degrees
+        var center = new Vector2(size / 2f, size / 2f);
 
         var tex = new Texture2D(size, size, TextureFormat.RGBA32, false);
         for (int y = 0; y < size; y++)
         {
             for (int x = 0; x < size; x++)
             {
-                var p = new Vector2(x + 0.5f, y + 0.5f);
+                Vector2 d = new Vector2(x + 0.5f, y + 0.5f) - center;
+                float r = d.magnitude;
+                float angle = Mathf.Atan2(d.y, d.x) * Mathf.Rad2Deg;
+                float step = 360f / teeth;
+                float fromTooth = Mathf.Abs(Mathf.Repeat(angle + step / 2f, step) - step / 2f); // degrees to the nearest tooth centre
 
-                // Filled speaker: distance to its outline, positive inside.
-                float edge = float.MaxValue;
-                bool inside = false;
-                for (int i = 0, j = speaker.Length - 1; i < speaker.Length; j = i++)
-                {
-                    edge = Mathf.Min(edge, DistanceToSegment(p, speaker[j], speaker[i]));
-                    if ((speaker[i].y > p.y) != (speaker[j].y > p.y) &&
-                        p.x < (speaker[j].x - speaker[i].x) * (p.y - speaker[i].y) / (speaker[j].y - speaker[i].y) + speaker[i].x)
-                        inside = !inside; // ray crossing test
-                }
-                float alpha = Mathf.Clamp01(0.5f + (inside ? edge : -edge));
-
-                // Strokes: arcs or a cross.
-                float stroke = float.MaxValue;
-                if (on)
-                {
-                    Vector2 d = p - center;
-                    float angle = Mathf.Atan2(d.y, d.x) * Mathf.Rad2Deg;
-                    foreach (float r in waveRadii)
-                    {
-                        if (Mathf.Abs(angle) <= waveAngle) stroke = Mathf.Min(stroke, Mathf.Abs(d.magnitude - r));
-                        foreach (float end in new[] { -waveAngle, waveAngle }) // rounded ends
-                        {
-                            float rad = end * Mathf.Deg2Rad;
-                            stroke = Mathf.Min(stroke, Vector2.Distance(p, center + r * new Vector2(Mathf.Cos(rad), Mathf.Sin(rad))));
-                        }
-                    }
-                }
-                else
-                {
-                    foreach (Vector2[] seg in cross) stroke = Mathf.Min(stroke, DistanceToSegment(p, seg[0], seg[1]));
-                }
-                alpha = Mathf.Max(alpha, Mathf.Clamp01(halfWidth + 0.5f - stroke));
+                float ring = Mathf.Clamp01(body - r + 0.5f);
+                float toothSide = (toothHalfAngle - fromTooth) * Mathf.Deg2Rad * r; // distance to the tooth's side, in pixels
+                float tooth = Mathf.Min(Mathf.Clamp01(outer - r + 0.5f), Mathf.Clamp01(toothSide + 0.5f));
+                float alpha = Mathf.Max(ring, tooth) * Mathf.Clamp01(r - hole + 0.5f);
                 tex.SetPixel(x, y, new Color(1f, 1f, 1f, alpha));
             }
         }
+        return SaveSprite(GearIconPath, tex, 0);
+    }
+
+    // Five-pointed star, point up.
+    private static Sprite StarIcon()
+    {
+        const float outer = 120f, inner = 52f;
+        var center = new Vector2(128f, 134f); // the points' centre sits a bit high, so nudge it
+        var corners = new Vector2[10];
+        for (int i = 0; i < 10; i++)
+        {
+            float angle = (90f + 36f * i) * Mathf.Deg2Rad; // texture y points up
+            corners[i] = center + new Vector2(Mathf.Cos(angle), Mathf.Sin(angle)) * (i % 2 == 0 ? outer : inner);
+        }
+        return DrawIcon(StarIconPath, p => Polygon(p, corners));
+    }
+
+    // Three bars: the ☰ menu button.
+    private static Sprite MenuIcon() => DrawIcon(MenuIconPath, p => Mathf.Max(
+        Stroke(p, new Vector2(60, 76), new Vector2(196, 76), 13f),
+        Stroke(p, new Vector2(60, 128), new Vector2(196, 128), 13f),
+        Stroke(p, new Vector2(60, 180), new Vector2(196, 180), 13f)));
+
+    // Light bulb (Hint): a round glass, a tapering neck and two base rings.
+    private static Sprite BulbIcon()
+    {
+        Vector2[] neck = { new Vector2(86, 128), new Vector2(170, 128), new Vector2(154, 82), new Vector2(102, 82) };
+        return DrawIcon(BulbIconPath, p => Mathf.Max(
+            Mathf.Max(Disc(p, new Vector2(128, 156), 70f), Polygon(p, neck)),
+            Mathf.Max(Stroke(p, new Vector2(104, 62), new Vector2(152, 62), 11f),
+                      Stroke(p, new Vector2(114, 34), new Vector2(142, 34), 11f))));
+    }
+
+    // Mouse pointer (Pick: choose a tile).
+    private static Sprite PickIcon()
+    {
+        Vector2[] arrow =
+        {
+            new Vector2(70, 228), new Vector2(70, 58), new Vector2(110, 98), new Vector2(140, 28),
+            new Vector2(160, 38), new Vector2(130, 108), new Vector2(190, 108),
+        };
+        return DrawIcon(PickIconPath, p => Polygon(p, arrow));
+    }
+
+    // Coin: a disc with an engraved ring.
+    private static Sprite CoinIcon()
+    {
+        var c = new Vector2(128, 128);
+        return DrawIcon(CoinIconPath, p => Disc(p, c, 116f) * (1f - (Disc(p, c, 94f) - Disc(p, c, 80f))));
+    }
+
+    // Padlock: a shackle arc over a body with a keyhole.
+    private static Sprite LockIcon()
+    {
+        var arcCenter = new Vector2(128, 150);
+        Vector2[] body = { new Vector2(62, 36), new Vector2(194, 36), new Vector2(194, 150), new Vector2(62, 150) };
+        return DrawIcon(LockIconPath, p =>
+        {
+            float shackle = p.y >= arcCenter.y ? Mathf.Clamp01(15f - Mathf.Abs(Vector2.Distance(p, arcCenter) - 46f) + 0.5f) : 0f;
+            float keyhole = Disc(p, new Vector2(128, 100), 15f);
+            return Mathf.Max(shackle, Polygon(p, body) * (1f - keyhole));
+        });
+    }
+
+    private static Sprite CheckIcon() => DrawIcon(CheckIconPath, p => Mathf.Max(
+        Stroke(p, new Vector2(56, 132), new Vector2(104, 84), 18f),
+        Stroke(p, new Vector2(104, 84), new Vector2(200, 180), 18f)));
+
+    // Fortune wheel: a rim, eight spokes and a hub.
+    private static Sprite WheelIcon()
+    {
+        var c = new Vector2(128, 128);
+        return DrawIcon(WheelIconPath, p =>
+        {
+            float rim = Mathf.Clamp01(13f - Mathf.Abs(Vector2.Distance(p, c) - 100f) + 0.5f);
+            float spokes = 0f;
+            for (int i = 0; i < 4; i++)
+            {
+                float angle = i * Mathf.PI / 4f;
+                Vector2 d = new Vector2(Mathf.Cos(angle), Mathf.Sin(angle)) * 96f;
+                spokes = Mathf.Max(spokes, Stroke(p, c - d, c + d, 7f));
+            }
+            return Mathf.Max(Mathf.Max(rim, spokes), Disc(p, c, 26f));
+        });
+    }
+
+    // The wheel's pointer: a triangle pointing down.
+    private static Sprite PointerIcon() => DrawIcon(PointerIconPath, p => Polygon(p, new[]
+    {
+        new Vector2(28, 240), new Vector2(228, 240), new Vector2(128, 16),
+    }));
+
+    // Two soft humps rising from the bottom-right, for the world banners (512 × 160).
+    private static Sprite BannerHill() => DrawIcon(BannerHillPath, p => Mathf.Max(
+        Disc(p, new Vector2(320, -150), 265f), Disc(p, new Vector2(490, -40), 125f)), 512, 160);
+
+    // Draws a white icon (256 px square by default; y up) from a coverage function: 0 = clear,
+    // 1 = solid, in between = an anti-aliased edge. Only if missing; delete the PNG to redraw.
+    private static Sprite DrawIcon(string path, System.Func<Vector2, float> coverage, int width = 256, int height = 256)
+    {
+        var existing = AssetDatabase.LoadAssetAtPath<Sprite>(path);
+        if (existing != null) return existing;
+
+        var tex = new Texture2D(width, height, TextureFormat.RGBA32, false);
+        for (int y = 0; y < height; y++)
+            for (int x = 0; x < width; x++)
+                tex.SetPixel(x, y, new Color(1f, 1f, 1f, Mathf.Clamp01(coverage(new Vector2(x + 0.5f, y + 0.5f)))));
         return SaveSprite(path, tex, 0);
+    }
+
+    // Coverage of a pixel centre p by shapes, softened over one pixel at the edge.
+    private static float Disc(Vector2 p, Vector2 center, float radius) =>
+        Mathf.Clamp01(radius - Vector2.Distance(p, center) + 0.5f);
+
+    private static float Stroke(Vector2 p, Vector2 a, Vector2 b, float halfWidth) =>
+        Mathf.Clamp01(halfWidth - DistanceToSegment(p, a, b) + 0.5f);
+
+    private static float Polygon(Vector2 p, Vector2[] corners)
+    {
+        // Inside test (even-odd ray crossing) and distance to the outline.
+        bool inside = false;
+        float edge = float.MaxValue;
+        for (int i = 0, j = corners.Length - 1; i < corners.Length; j = i++)
+        {
+            Vector2 a = corners[i], b = corners[j];
+            if ((a.y > p.y) != (b.y > p.y) && p.x < (b.x - a.x) * (p.y - a.y) / (b.y - a.y) + a.x)
+                inside = !inside;
+            edge = Mathf.Min(edge, DistanceToSegment(p, a, b));
+        }
+        return Mathf.Clamp01((inside ? edge : -edge) + 0.5f);
     }
 
     private static float DistanceToSegment(Vector2 p, Vector2 a, Vector2 b)
@@ -957,20 +2147,55 @@ public static class GameBuilder
         return text;
     }
 
-    private static void CreateMuteButton(Transform parent, Vector2 anchor)
+    // Gives an Image or text a colour role from the world's palette (set by ThemeApplier).
+    private static ThemeRole AddRole(GameObject obj, ThemeColor role, float alpha = 1f)
     {
-        Button button = CreateIconButton("MuteButton", parent, SpeakerIcon(true), anchor, 90, Color.white, TextColor);
-        var mute = button.gameObject.AddComponent<MuteButton>();
-        var so = new SerializedObject(mute);
-        so.FindProperty("icon").objectReferenceValue = button.transform.Find("Icon").GetComponent<Image>();
-        so.FindProperty("soundOn").objectReferenceValue = SpeakerIcon(true);
-        so.FindProperty("soundOff").objectReferenceValue = SpeakerIcon(false);
-        so.ApplyModifiedPropertiesWithoutUndo();
+        var themeRole = obj.AddComponent<ThemeRole>();
+        themeRole.role = role;
+        themeRole.alpha = alpha;
+        return themeRole;
+    }
+
+    // Colours a button's background and its label or icon from the palette.
+    private static void ThemeButton(Button button, ThemeColor background, ThemeColor content)
+    {
+        AddRole(button.gameObject, background);
+        Transform label = button.transform.Find("Text");
+        if (label == null) label = button.transform.Find("Icon");
+        AddRole(label.gameObject, content);
+    }
+
+    // Buttons on a themed card or sheet: the first is the main action (the world's accent),
+    // the rest are secondary (the world's background colour).
+    private static void ThemeDialogButtons(Button primary, params Button[] secondary)
+    {
+        ThemeButton(primary, ThemeColor.Select, ThemeColor.SelectText);
+        foreach (Button button in secondary) ThemeButton(button, ThemeColor.Background, ThemeColor.Text);
+    }
+
+    private static Image AddPillImage(GameObject obj, Color color)
+    {
+        var img = obj.AddComponent<Image>();
+        img.sprite = Pill();
+        img.type = Image.Type.Sliced;
+        img.color = color;
+        img.raycastTarget = false;
+        return img;
+    }
+
+    // Saved scenes show the first world's colours, so they look right in the editor before Play.
+    private static void PreviewFirstTheme(GameObject canvas)
+    {
+        var themes = AssetDatabase.LoadAssetAtPath<ThemeCatalog>(ThemeCatalogPath);
+        canvas.GetComponent<ThemeApplier>().Apply(themes.worlds[0]);
     }
 
     private static TMP_Text AddText(GameObject obj, string text, float size, FontStyles style, Color color)
     {
         var tmp = obj.AddComponent<TextMeshProUGUI>();
+        // Loaded each time: scene creation unloads assets held from before (see Build).
+        var font = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(FontRegularPath);
+        if (font != null) tmp.font = font;
         tmp.text = text;
         tmp.fontSize = size;
         tmp.fontStyle = style;

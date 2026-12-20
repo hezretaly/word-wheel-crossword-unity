@@ -16,13 +16,28 @@ public class LevelProgress
 }
 
 [Serializable]
+public class WheelState
+{
+    public int owedLevelSpins;    // earned on levels 5, 10 (first completion), not spun yet
+    public int owedWorldSpins;    // earned on a world's last level, not spun yet
+    public string lastDailySpin = ""; // local day of the last daily spin, WheelSpin.DayKey
+    public bool welcomeSpun;      // the first spin ever is the labelled welcome prize
+}
+
+[Serializable]
 public class ProgressData
 {
-    public const int StartingCoins = 10;
+    public const int StartingCoins = 100;
+    // 1: coins ×10 (Hint 5 → 50), so the fortune wheel's prizes fit. Older saves are converted on load.
+    public const int CurrentVersion = 1;
 
-    // A brand-new save starts with a few coins so new players can try hints. JsonUtility
-    // runs this initializer before reading the file, so existing saves keep their balance.
-    public int coins = StartingCoins;
+    // JsonUtility runs these initializers before reading the file, so a field missing from an
+    // older save keeps its initial value: version 0, and existing saves keep their coin balance.
+    public int version;
+    public int coins = StartingCoins; // a brand-new save starts with enough for a couple of hints
+    public int hintStock;             // free Hint and Pick uses won on the fortune wheel
+    public int pickStock;
+    public WheelState wheel = new WheelState();
     public List<LevelProgress> levels = new List<LevelProgress>();
 }
 
@@ -40,6 +55,31 @@ public static partial class ProgressStore
     {
         get { Load(); return data.coins; }
         set { Load(); data.coins = value; }
+    }
+
+    /// <summary>Free hints won on the wheel, used before coins. Call Save after changing them.</summary>
+    public static int HintStock
+    {
+        get { Load(); return data.hintStock; }
+        set { Load(); data.hintStock = value; }
+    }
+
+    public static int PickStock
+    {
+        get { Load(); return data.pickStock; }
+        set { Load(); data.pickStock = value; }
+    }
+
+    /// <summary>Fortune-wheel spins owed and the daily spin's day (see FortuneWheel). Call Save after changing it.</summary>
+    public static WheelState Wheel
+    {
+        get { Load(); return data.wheel; }
+    }
+
+    /// <summary>Levels completed in any language.</summary>
+    public static int CompletedCount
+    {
+        get { Load(); return data.levels.FindAll(l => l.completed).Count; }
     }
 
     private static string FilePath => Path.Combine(Application.persistentDataPath, "progress.json");
@@ -91,9 +131,13 @@ public static partial class ProgressStore
         {
             Debug.LogWarning($"Couldn't read saved progress, starting fresh: {e.Message}");
         }
-        data ??= new ProgressData();
+        data ??= new ProgressData { version = ProgressData.CurrentVersion };
 
-        // Saves from older versions lack newer fields; make sure lists are never null.
+        // Saves from older versions: convert, and make sure newer fields are never null.
+        if (data.version < 1) data.coins *= 10; // the ×10 economy
+        data.version = ProgressData.CurrentVersion;
+        data.wheel ??= new WheelState();
+        data.wheel.lastDailySpin ??= "";
         foreach (LevelProgress level in data.levels)
         {
             level.foundWords ??= new List<string>();

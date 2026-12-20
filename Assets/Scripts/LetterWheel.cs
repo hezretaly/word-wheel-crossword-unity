@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Text;
 using TMPro;
@@ -8,11 +9,13 @@ using UnityEngine.UI;
 
 /// <summary>
 /// Circular letter wheel. Place letters on a circle, detect swipes over them,
-/// draw the connecting line, and report the word being spelled.
+/// draw the connecting line, and report the word being spelled. Selected letters bounce;
+/// Shuffle slides the letters around the circle to their new places.
+/// Colours come from the world's palette (IThemed).
 /// Requirements: this object's pivot must be (0.5, 0.5) and it needs an Image
 /// with Raycast Target ON so it receives pointer events.
 /// </summary>
-public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler
+public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler, IThemed
 {
     [Header("References")]
     [SerializeField] private RectTransform nodePrefab;
@@ -23,10 +26,15 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
     [SerializeField] private float hitRadius = 34f;
 
     [Header("Colors")]
-    [SerializeField] private Color normalColor = Color.white;
+    [SerializeField] private Color normalColor = Color.clear; // unselected letters sit straight on the wheel
     [SerializeField] private Color selectedColor = new Color(0.2f, 0.6f, 1f);
     [SerializeField] private Color normalTextColor = new Color(0.15f, 0.15f, 0.2f);
     [SerializeField] private Color selectedTextColor = Color.white;
+
+    [Header("Animation (seconds)")]
+    [SerializeField] private float selectPopDuration = 0.1f;
+    [SerializeField] private float selectPopScale = 1.15f;
+    [SerializeField] private float shuffleDuration = 0.3f;
 
     /// <summary>Fires whenever the in-progress word changes (empty string when released).</summary>
     public event Action<string> WordChanged;
@@ -53,6 +61,7 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
     private RectTransform rectTransform;
     private Vector2 pointerLocal;
     private string letters = "";
+    private bool shuffling;
 
     private void Awake()
     {
@@ -61,6 +70,14 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
     }
 
     // ---------- Public API ----------
+
+    public void ApplyTheme(ThemePalette palette)
+    {
+        selectedColor = palette.select;
+        normalTextColor = palette.letter;
+        selectedTextColor = palette.selectText;
+        if (nodes.Count > 0) RefreshVisuals();
+    }
 
     public void SetLetters(string newLetters)
     {
@@ -77,9 +94,7 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
             rt.anchorMax = new Vector2(0.5f, 0.5f);
             rt.pivot = new Vector2(0.5f, 0.5f);
 
-            // Start at the top and go clockwise.
-            float angle = 2f * Mathf.PI * i / letters.Length;
-            rt.anchoredPosition = new Vector2(Mathf.Sin(angle), Mathf.Cos(angle)) * radius;
+            rt.anchoredPosition = PositionAt(SlotAngle(i, letters.Length));
 
             // Letters must not steal pointer events from the wheel itself.
             foreach (Graphic g in rt.GetComponentsInChildren<Graphic>())
@@ -100,17 +115,32 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
         RefreshLine();
     }
 
+    /// <summary>Mixes the letters into new places; they slide around the circle to get there.</summary>
     public void Shuffle()
     {
-        if (!chain.IsEmpty) return; // don't shuffle mid-swipe
+        if (!chain.IsEmpty || shuffling || nodes.Count < 2) return; // not mid-swipe or mid-shuffle
 
-        char[] arr = letters.ToCharArray();
-        for (int i = arr.Length - 1; i > 0; i--)
+        // order[newSlot] = old slot of the node that moves there (Fisher-Yates shuffle).
+        int n = nodes.Count;
+        int[] order = new int[n];
+        for (int i = 0; i < n; i++) order[i] = i;
+        for (int i = n - 1; i > 0; i--)
         {
             int j = UnityEngine.Random.Range(0, i + 1);
-            (arr[i], arr[j]) = (arr[j], arr[i]);
+            (order[i], order[j]) = (order[j], order[i]);
         }
-        SetLetters(new string(arr));
+
+        var oldNodes = new List<Node>(nodes);
+        var fromAngles = new float[n];
+        var sb = new StringBuilder();
+        for (int slot = 0; slot < n; slot++)
+        {
+            nodes[slot] = oldNodes[order[slot]];
+            fromAngles[slot] = SlotAngle(order[slot], n);
+            sb.Append(nodes[slot].Letter);
+        }
+        letters = sb.ToString();
+        StartCoroutine(SlideRoutine(fromAngles));
     }
 
     // ---------- Pointer events (work for mouse and touch) ----------
@@ -155,6 +185,7 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
         if (change != WordChain.Change.None)
         {
             RefreshVisuals();
+            if (change == WordChain.Change.Added) StartCoroutine(PopNode(nodes[hit].Rect));
             WordChanged?.Invoke(BuildWord());
         }
 
@@ -175,6 +206,38 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
             }
         }
         return bestIndex;
+    }
+
+    // Start at the top and go clockwise.
+    private static float SlotAngle(int slot, int count) => 2f * Mathf.PI * slot / count;
+
+    private Vector2 PositionAt(float angle) => new Vector2(Mathf.Sin(angle), Mathf.Cos(angle)) * radius;
+
+    private IEnumerator PopNode(RectTransform node)
+    {
+        // Half a sine wave: 1 -> selectPopScale -> 1.
+        yield return Tween.Run(selectPopDuration,
+            p => node.localScale = Vector3.one * Mathf.Lerp(1f, selectPopScale, Mathf.Sin(p * Mathf.PI)),
+            Tween.Linear);
+    }
+
+    private IEnumerator SlideRoutine(float[] fromAngles)
+    {
+        shuffling = true;
+        int n = nodes.Count;
+        var toAngles = new float[n];
+        for (int slot = 0; slot < n; slot++)
+        {
+            // Go the short way round: the difference wrapped into -pi..pi.
+            float delta = Mathf.DeltaAngle(fromAngles[slot] * Mathf.Rad2Deg, SlotAngle(slot, n) * Mathf.Rad2Deg) * Mathf.Deg2Rad;
+            toAngles[slot] = fromAngles[slot] + delta;
+        }
+        yield return Tween.Run(shuffleDuration, p =>
+        {
+            for (int slot = 0; slot < n; slot++)
+                nodes[slot].Rect.anchoredPosition = PositionAt(Mathf.Lerp(fromAngles[slot], toAngles[slot], p));
+        }, Tween.EaseInOut);
+        shuffling = false;
     }
 
     private string BuildWord()

@@ -9,13 +9,16 @@ using UnityEngine.UI;
 
 /// <summary>
 /// Shows the level's words as a crossword grid of letter boxes, empty until revealed.
-/// Revealed letters fly in from the wheel, then the word's boxes pop. Single letters can
-/// also be shown as hints, and tapping a box raises CellTapped.
+/// Revealed letters fly in from the wheel and each box pops as its letter lands. Single
+/// letters can be shown as hints (the box flips), found words can pulse, and tapping a box
+/// raises CellTapped.
 /// Boxes are sized to fit this rect and centred in it.
+/// Colours come from the world's palette (IThemed).
 /// Requirements: fxLayer should be a full-screen rect drawn on top of everything else;
-/// the box prefab's Image must be a raycast target for taps to register.
+/// the box prefab's Image (the tile's border) must be a raycast target for taps to register,
+/// with a child Image named "Fill" inset inside it and a TMP text.
 /// </summary>
-public class WordBoard : MonoBehaviour, IPointerClickHandler
+public class WordBoard : MonoBehaviour, IPointerClickHandler, IThemed
 {
     [Header("References")]
     [SerializeField] private RectTransform boxPrefab;
@@ -28,24 +31,29 @@ public class WordBoard : MonoBehaviour, IPointerClickHandler
 
     [Header("Colors")]
     [SerializeField] private Color emptyColor = Color.white;
+    [SerializeField] private Color emptyBorderColor = new Color(0.71f, 0.83f, 0.96f);
     [SerializeField] private Color filledColor = new Color(0.2f, 0.6f, 1f);
     [SerializeField] private Color filledTextColor = Color.white;
-    [SerializeField] private Color hintTextColor = new Color(0.2f, 0.6f, 1f);
+    [SerializeField] private Color hintTextColor = new Color(0.05f, 0.27f, 0.49f); // a hint letter on an empty tile
 
     [Header("Reveal animation (seconds)")]
-    [SerializeField] private float flightDuration = 0.35f;
-    [SerializeField] private float letterDelay = 0.07f;
+    [SerializeField] private float flightDuration = 0.25f;
+    [SerializeField] private float letterDelay = 0.05f;
     [SerializeField] private AnimationCurve flightCurve = AnimationCurve.EaseInOut(0f, 0f, 1f, 1f);
     [SerializeField] private float flightStartScale = 1f; // relative to the box size
     [SerializeField] private float popDuration = 0.25f;
-    [SerializeField] private float popScale = 1.15f;
+    [SerializeField] private float popScale = 1.2f;    // a landed box starts this big and settles to 1
+    [SerializeField] private float pulseDuration = 0.4f; // "already found": two pulses
+    [SerializeField] private float flipDuration = 0.3f;
     [SerializeField] private float celebrateDelay = 0.04f; // between boxes in the level-complete wave
 
     private class Box
     {
         public RectTransform Rect;
+        public Image Border;     // the box itself, a little bigger than Background
         public Image Background;
         public TMP_Text Label;
+        public bool Filled; // part of a found word (a hint mustn't repaint it)
     }
 
     /// <summary>A box was tapped; the argument is its index into the layout's Cells.</summary>
@@ -56,6 +64,15 @@ public class WordBoard : MonoBehaviour, IPointerClickHandler
     private float boxSize;
 
     // ---------- Public API ----------
+
+    public void ApplyTheme(ThemePalette palette)
+    {
+        emptyColor = palette.tileEmpty;
+        emptyBorderColor = palette.tileEmptyBorder;
+        filledColor = palette.tileFilled;
+        filledTextColor = palette.tileFilledText;
+        hintTextColor = palette.text;
+    }
 
     public void Build(CrosswordLayout newLayout)
     {
@@ -92,9 +109,11 @@ public class WordBoard : MonoBehaviour, IPointerClickHandler
             boxes[i] = new Box
             {
                 Rect = rt,
-                Background = rt.GetComponent<Image>(),
+                Border = rt.GetComponent<Image>(),
+                Background = rt.Find("Fill").GetComponent<Image>(),
                 Label = rt.GetComponentInChildren<TMP_Text>()
             };
+            boxes[i].Border.color = emptyBorderColor;
             boxes[i].Background.color = emptyColor;
             boxes[i].Label.fontSize = boxSize * fontScale;
             boxes[i].Label.text = "";
@@ -118,13 +137,29 @@ public class WordBoard : MonoBehaviour, IPointerClickHandler
         foreach (int c in layout.CellsOf(wordIndex)) Fill(boxes[c], LetterOf(c));
     }
 
-    /// <summary>Shows one letter as a hint (coloured text on an empty box), with a pop if animate.</summary>
+    /// <summary>Shows one letter as a hint (coloured text on an empty box); animate flips the box over.</summary>
     public void ShowLetter(int cellIndex, bool animate)
     {
         Box box = boxes[cellIndex];
+        if (animate)
+        {
+            StartCoroutine(FlipRoutine(box, cellIndex));
+            return;
+        }
         box.Label.color = hintTextColor;
         box.Label.text = LetterOf(cellIndex).ToString();
-        if (animate) StartCoroutine(Pop(new List<Box> { box }));
+    }
+
+    /// <summary>"Already found": the word's boxes pulse twice.</summary>
+    public void Pulse(int wordIndex)
+    {
+        var wordBoxes = new List<Box>();
+        foreach (int c in layout.CellsOf(wordIndex)) wordBoxes.Add(boxes[c]);
+        StartCoroutine(Tween.Run(pulseDuration, p =>
+        {
+            float k = Mathf.Abs(Mathf.Sin(p * Mathf.PI * 2f)); // two bumps
+            foreach (Box b in wordBoxes) b.Rect.localScale = Vector3.one * Mathf.Lerp(1f, 1.12f, k);
+        }, Tween.Linear));
     }
 
     // Clicks on a box bubble up to this parent: uGUI sends the event to the nearest
@@ -161,6 +196,7 @@ public class WordBoard : MonoBehaviour, IPointerClickHandler
         if (from == null || from.Count != wordBoxes.Count || fxLayer == null)
         {
             for (int i = 0; i < wordBoxes.Count; i++) Fill(wordBoxes[i], LetterOf(cellIndices[i]));
+            yield return Pop(wordBoxes);
         }
         else
         {
@@ -173,14 +209,15 @@ public class WordBoard : MonoBehaviour, IPointerClickHandler
                 {
                     Fill(wordBoxes[index], letter);
                     AudioManager.Play(Sound.LetterLand);
+                    StartCoroutine(Settle(wordBoxes[index]));
                     arrived++;
                 }));
                 yield return new WaitForSeconds(letterDelay);
             }
             while (arrived < wordBoxes.Count) yield return null;
+            yield return new WaitForSeconds(popDuration); // let the last box settle
         }
 
-        yield return Pop(wordBoxes);
         onComplete?.Invoke();
     }
 
@@ -191,6 +228,7 @@ public class WordBoard : MonoBehaviour, IPointerClickHandler
         foreach (Graphic g in flyer.GetComponentsInChildren<Graphic>())
             g.raycastTarget = false; // must not block swipes on the wheel
         flyer.GetComponent<Image>().color = filledColor;
+        flyer.Find("Fill").GetComponent<Image>().color = filledColor;
         var label = flyer.GetComponentInChildren<TMP_Text>();
         label.color = filledTextColor;
         label.fontSize = boxSize * fontScale;
@@ -206,6 +244,25 @@ public class WordBoard : MonoBehaviour, IPointerClickHandler
 
         Destroy(flyer.gameObject);
         onArrived();
+    }
+
+    // A landed box: starts at popScale and eases back to 1.
+    private IEnumerator Settle(Box box)
+    {
+        yield return Tween.Run(popDuration, p => box.Rect.localScale = Vector3.one * Mathf.Lerp(popScale, 1f, p));
+    }
+
+    // Hint: the box turns edge-on (scale X to 0), the letter appears, and it turns back.
+    private IEnumerator FlipRoutine(Box box, int cellIndex)
+    {
+        float half = flipDuration / 2f;
+        yield return Tween.Run(half, p => box.Rect.localScale = new Vector3(1f - p, 1f, 1f), Tween.Linear);
+        if (!box.Filled) // the hint may have completed a word mid-flip
+        {
+            box.Label.color = hintTextColor;
+            box.Label.text = LetterOf(cellIndex).ToString();
+        }
+        yield return Tween.Run(half, p => box.Rect.localScale = new Vector3(p, 1f, 1f));
     }
 
     private IEnumerator Pop(List<Box> targets)
@@ -224,6 +281,8 @@ public class WordBoard : MonoBehaviour, IPointerClickHandler
 
     private void Fill(Box box, char letter)
     {
+        box.Filled = true;
+        box.Border.color = filledColor;
         box.Background.color = filledColor;
         box.Label.color = filledTextColor;
         box.Label.text = letter.ToString();

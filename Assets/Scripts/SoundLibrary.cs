@@ -18,6 +18,10 @@ public enum Sound
     Shuffle,
     LastWord,
     LevelComplete,
+    WorldComplete,    // played together with WorldCompleteHit
+    WorldCompleteHit,
+    WheelTick,        // a slice edge passing the wheel's pointer
+    WheelPrize,
 }
 
 /// <summary>

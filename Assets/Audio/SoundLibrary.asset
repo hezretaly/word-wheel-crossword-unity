@@ -77,3 +77,20 @@ MonoBehaviour:
     clips:
     - {fileID: 8300000, guid: 3dc0b7dfc66754ad58f17479812fbaa7, type: 3}
     volume: 0.9
+  - sound: 14
+    clips:
+    - {fileID: 8300000, guid: b7c5db9ecaa0d48f7842b91c86618ec9, type: 3}
+    volume: 0.9
+  - sound: 15
+    clips:
+    - {fileID: 8300000, guid: d8fed2cd1d39b4f88b99cff7430dcf92, type: 3}
+    volume: 0.6
+  - sound: 16
+    clips:
+    - {fileID: 8300000, guid: 61a3e2a5a268948fda5669bbe0717b77, type: 3}
+    - {fileID: 8300000, guid: a949dae2857f0408e88e1ec063f4b765, type: 3}
+    volume: 0.5
+  - sound: 17
+    clips:
+    - {fileID: 8300000, guid: dd63e8d6e9a7948dcba1170fbe86f3ec, type: 3}
+    volume: 0.9

@@ -13,6 +13,12 @@ public class UILineGraphic : MaskableGraphic
 
     private readonly List<Vector2> points = new List<Vector2>();
 
+    public float Thickness
+    {
+        get => thickness;
+        set { thickness = value; SetVerticesDirty(); }
+    }
+
     public void SetPoints(List<Vector2> newPoints)
     {
         points.Clear();

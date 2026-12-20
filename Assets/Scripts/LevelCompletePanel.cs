@@ -4,6 +4,9 @@ using UnityEngine;
 
 /// <summary>
 /// Level-complete reward: dims the screen, springs the card in, bursts confetti.
+/// Finishing a world shows the World complete version: the next world's name and twice the
+/// confetti. When a fortune-wheel spin is owed, a Spin button stands in for Next until
+/// SpinsDone. Colours come from the world's theme (ThemeRoles set by the builder).
 /// Starts inactive; Show() activates it. Its full-screen Image blocks input behind it.
 /// </summary>
 public class LevelCompletePanel : MonoBehaviour
@@ -12,22 +15,50 @@ public class LevelCompletePanel : MonoBehaviour
     [SerializeField] private CanvasGroup group;
     [SerializeField] private RectTransform card;
     [SerializeField] private TMP_Text title;
+    [SerializeField] private TMP_Text subtitle; // World complete only: the world that opens next
     [SerializeField] private GameObject nextButton;
+    [SerializeField] private GameObject spinButton;
     [SerializeField] private ConfettiBurst confetti;
 
     [Header("Animation (seconds)")]
     [SerializeField] private float fadeDuration = 0.25f;
     [SerializeField] private float cardDuration = 0.45f;
 
-    public void Show(int levelNumber, bool hasNextLevel)
+    private bool hasNextLevel;
+
+    public void Show(int levelNumber, bool hasNextLevel, bool spin)
     {
         title.text = hasNextLevel ? Strings.Get("level_complete", levelNumber) : Strings.Get("all_complete");
-        nextButton.SetActive(hasNextLevel);
-        gameObject.SetActive(true); // coroutines only run on active objects
-        StartCoroutine(ShowRoutine());
+        subtitle.gameObject.SetActive(false);
+        Open(hasNextLevel, spin, bursts: 1);
     }
 
-    private IEnumerator ShowRoutine()
+    /// <summary>The last level of a world: next is the world it opens, or null after the last world.</summary>
+    public void ShowWorldComplete(ThemePalette finished, ThemePalette next, bool spin)
+    {
+        title.text = Strings.Get("world_complete", finished.DisplayName);
+        subtitle.gameObject.SetActive(next != null);
+        if (next != null) subtitle.text = Strings.Get("world_unlocked", next.DisplayName);
+        Open(next != null, spin, bursts: 2);
+    }
+
+    /// <summary>Every owed spin is used: Next takes the Spin button's place.</summary>
+    public void SpinsDone()
+    {
+        spinButton.SetActive(false);
+        nextButton.SetActive(hasNextLevel);
+    }
+
+    private void Open(bool hasNextLevel, bool spin, int bursts)
+    {
+        this.hasNextLevel = hasNextLevel;
+        spinButton.SetActive(spin);
+        nextButton.SetActive(hasNextLevel && !spin);
+        gameObject.SetActive(true); // coroutines only run on active objects
+        StartCoroutine(ShowRoutine(bursts));
+    }
+
+    private IEnumerator ShowRoutine(int bursts)
     {
         group.alpha = 0f;
         group.interactable = false; // no button presses until the card has landed
@@ -40,7 +71,7 @@ public class LevelCompletePanel : MonoBehaviour
         }
         group.alpha = 1f;
 
-        confetti.Burst();
+        for (int i = 0; i < bursts; i++) confetti.Burst();
 
         for (float t = 0f; t < cardDuration; t += Time.deltaTime)
         {

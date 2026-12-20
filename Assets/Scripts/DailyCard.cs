@@ -50,7 +50,7 @@ public class DailyCard : MonoBehaviour, IThemed
         }
 
         playButton.interactable = available && DailyPuzzle.CanPlayToday;
-        if (!DailyPuzzle.Unlocked) playLabel.text = Strings.Get("wheel_locked", DailyPuzzle.UnlockLevels);
+        if (!DailyPuzzle.Unlocked) playLabel.text = MenuController.UnlockProgress(DailyPuzzle.UnlockLevels);
         else if (!DailyPuzzle.CanPlayToday) playLabel.text = Strings.Get("daily_next", WheelPanel.Countdown(DailyPuzzle.UntilNext));
         else playLabel.text = Strings.Get(started ? "daily_continue" : "daily_play");
     }

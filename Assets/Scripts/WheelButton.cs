@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 /// <summary>
 /// The menu's fortune-wheel button. It pulses with a badge while a spin is waiting, shows the
-/// countdown to the next daily spin, or a lock and the level that opens the wheel.
+/// countdown to the next daily spin, or a lock and the levels done toward opening it.
 /// MenuController decides what it shows; tapping it opens the WheelPanel.
 /// </summary>
 public class WheelButton : MonoBehaviour

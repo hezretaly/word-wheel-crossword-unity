@@ -96,6 +96,14 @@ public static partial class ProgressStore
         get { Load(); return data.levels.FindAll(l => l.completed && !l.levelId.StartsWith(DailyPuzzle.IdPrefix)).Count; }
     }
 
+    /// <summary>True if level number N (from 1) is completed in any language (level ids end in "-NNN").</summary>
+    public static bool CompletedInAnyLanguage(int levelNumber)
+    {
+        Load();
+        string suffix = $"-{levelNumber:000}";
+        return data.levels.Exists(l => l.completed && l.levelId.EndsWith(suffix) && !l.levelId.StartsWith(DailyPuzzle.IdPrefix));
+    }
+
     /// <summary>Drops the progress of every daily puzzle but this one, so old days don't pile up.</summary>
     public static void ForgetOtherDailies(LevelData keep)
     {

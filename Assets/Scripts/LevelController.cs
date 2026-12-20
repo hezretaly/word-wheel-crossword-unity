@@ -39,6 +39,7 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
 
     [Header("Hints")]
     [SerializeField] private int coinsPerBonusWord = 20; // only on a level's first playthrough
+    [SerializeField] private int paidBonusWords = 5;     // per playthrough; later ones still count, for no coins
     [SerializeField] private int randomHintCost = 50;
     [SerializeField] private int pickHintCost = 100;
     [SerializeField] private Color pickModeColor = new Color(1f, 0.82f, 0.35f);
@@ -189,12 +190,10 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         }
         else
         {
+            int coins = BonusCoins;
             progress.bonusWords.Add(word);
             AudioManager.Play(Sound.BonusWord);
             Haptics.Light();
-            // Replays of a finished level start with no bonus words, so paying again
-            // would let a player farm coins on an easy level.
-            int coins = BonusCoins;
             ProgressStore.Coins += coins;
             ProgressStore.Save();
             pill.FlyTo((RectTransform)bonusButton.transform); // the word goes into the star
@@ -202,8 +201,10 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         }
     }
 
-    // What each bonus word pays in this playthrough.
-    private int BonusCoins => progress.completed ? 0 : coinsPerBonusWord;
+    // What the next bonus word pays. Nothing on replays (a finished level starts again with no
+    // bonus words, so paying again would let players farm an easy level), and nothing after the
+    // first few: big wheels hold 50-120 findable words, which would outpay every other reward.
+    private int BonusCoins => progress.completed || progress.bonusWords.Count >= paidBonusWords ? 0 : coinsPerBonusWord;
 
     private IEnumerator BonusArrives(int count, int coins)
     {
@@ -331,7 +332,18 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         bool worldEnd = !hasNext || ThemeCatalog.WorldOf(levelIndex + 1) != ThemeCatalog.WorldOf(levelIndex);
         // A wheel spin every few levels, on the first completion only (like bonus coins), saved
         // together with the completion so it can't be lost or earned twice.
-        if (dailyDay == null && firstCompletion && FortuneWheel.IsSpinLevel(levelIndex)) FortuneWheel.EarnSpin(worldEnd);
+        // A wheel spin every few levels: on a first completion, and once per level number in any
+        // language. Saved together with the completion, so it can't be lost or earned twice.
+        int spinProgress = 0; // the complete card's pips: progress toward a spin still to earn
+        if (dailyDay == null && firstCompletion)
+        {
+            int done = FortuneWheel.SpinProgress(levelIndex);
+            if (FortuneWheel.SpinStillToEarn(levelIndex + FortuneWheel.LevelsPerSpin - done))
+            {
+                spinProgress = done;
+                if (FortuneWheel.IsSpinLevel(levelIndex)) FortuneWheel.EarnSpin(worldEnd);
+            }
+        }
         int dailyCoins = dailyDay != null ? DailyPuzzle.Complete(dailyDay) : 0;
 
         progress.completed = true;
@@ -365,7 +377,7 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         else
         {
             AudioManager.Play(Sound.LevelComplete);
-            completePanel.Show(levelIndex + 1, hasNext, spin);
+            completePanel.Show(levelIndex + 1, hasNext, spin, spinProgress);
         }
     }
 
@@ -395,7 +407,7 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
     public void OnBonusClicked()
     {
         if (picking) CancelPick();
-        bonusPanel.Show(progress.bonusWords, BonusCoins, progress.completed);
+        bonusPanel.Show(progress.bonusWords, progress.completed ? 0 : coinsPerBonusWord, paidBonusWords, progress.completed);
     }
 
     public void OnShuffleClicked()

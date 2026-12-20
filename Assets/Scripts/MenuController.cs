@@ -93,12 +93,16 @@ public class MenuController : MonoBehaviour, IBackHandler
         if (owed > 0)
             wheelButton.Set(Strings.Get("wheel_ready"), ready: true, locked: false, badgeCount: owed);
         else if (!FortuneWheel.DailyUnlocked)
-            wheelButton.Set(Strings.Get("wheel_locked", FortuneWheel.DailyUnlockLevels), ready: false, locked: true, badgeCount: 0);
+            wheelButton.Set(UnlockProgress(FortuneWheel.DailyUnlockLevels), ready: false, locked: true, badgeCount: 0);
         else if (FortuneWheel.DailyReady)
             wheelButton.Set(Strings.Get("wheel_free"), ready: true, locked: false, badgeCount: 1);
         else
             wheelButton.Set(WheelPanel.Countdown(FortuneWheel.UntilDaily), ready: false, locked: false, badgeCount: 0);
     }
+
+    /// <summary>Levels done toward an unlock, e.g. "Levels 3/5": progress, not just the goal.</summary>
+    public static string UnlockProgress(int needed) =>
+        Strings.Get("unlock_progress", Mathf.Min(ProgressStore.CompletedCount, needed), needed);
 
     private void OnWheelClosed()
     {

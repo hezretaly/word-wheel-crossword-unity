@@ -14,7 +14,9 @@ Anything the research doesn't support is listed under "Left out" at the end, wit
 - A level spin every 5 levels.
 - Extra spins for watching ads come later.
 
-**Status:** steps 1–7 of section 7 were built on 2026-12-20 and are waiting for a phone test.
+**Status:** steps 1–7 of section 7 are built and committed.
+
+**Follow-up research:** `fortune_wheel_evidence.md` checks the choices marked weak here, with sources, and lists changes in order of evidence.
 
 ## 1. Where the game stands today
 

@@ -176,6 +176,7 @@ public static class GameBuilder
     private const int RandomHintCost = 50;
     private const int PickHintCost = 100;
     private const int CoinsPerBonusWord = 20;
+    private const int PaidBonusWords = 5; // per playthrough: big wheels hold 50-120 bonus words
     private const string RoundedBoxPath = "Assets/UI/RoundedBox.png";
 
     private static readonly Color BackgroundColor = new Color(0.95f, 0.96f, 0.97f);
@@ -633,6 +634,7 @@ public static class GameBuilder
         levelSo.FindProperty("pickHint").objectReferenceValue = pickHint;
         levelSo.FindProperty("wheelPanel").objectReferenceValue = wheelPanel;
         levelSo.FindProperty("coinsPerBonusWord").intValue = CoinsPerBonusWord;
+        levelSo.FindProperty("paidBonusWords").intValue = PaidBonusWords;
         levelSo.FindProperty("randomHintCost").intValue = RandomHintCost;
         levelSo.FindProperty("pickHintCost").intValue = PickHintCost;
         levelSo.FindProperty("wheel").objectReferenceValue = wheel;
@@ -874,9 +876,9 @@ public static class GameBuilder
         scroll.viewport = viewportObj.GetComponent<RectTransform>();
         scroll.content = listRect;
 
-        var noteObj = CreateUIObject("ReplayNote", cardObj.transform);
+        var noteObj = CreateUIObject("Note", cardObj.transform);
         Place(noteObj, new Vector2(0.5f, 0.175f), new Vector2(760, 60));
-        Localize(AutoSize(AddText(noteObj, "No coins on replays", 32, FontStyles.Normal, MutedTextColor)), "bonus_replay");
+        TMP_Text note = AutoSize(AddText(noteObj, "Coins for the first 5 bonus words", 32, FontStyles.Normal, MutedTextColor));
         AddRole(noteObj, ThemeColor.Text, 0.7f);
 
         Button closeBtn = CreateButton("CloseButton", cardObj.transform, "Close", 44,
@@ -890,7 +892,7 @@ public static class GameBuilder
         so.FindProperty("card").objectReferenceValue = cardObj.GetComponent<RectTransform>();
         so.FindProperty("countText").objectReferenceValue = countText;
         so.FindProperty("listText").objectReferenceValue = listText;
-        so.FindProperty("replayNote").objectReferenceValue = noteObj;
+        so.FindProperty("note").objectReferenceValue = note;
         so.FindProperty("coinColor").colorValue = StarColor;
         so.ApplyModifiedPropertiesWithoutUndo();
 
@@ -909,7 +911,7 @@ public static class GameBuilder
         var group = panelObj.AddComponent<CanvasGroup>();
 
         var cardObj = CreateUIObject("Card", panelObj.transform);
-        Place(cardObj, new Vector2(0.5f, 0.55f), new Vector2(820, 680));
+        Place(cardObj, new Vector2(0.5f, 0.55f), new Vector2(820, 780));
         var cardImg = cardObj.AddComponent<Image>();
         cardImg.sprite = RoundedBox();
         cardImg.type = Image.Type.Sliced;
@@ -917,7 +919,7 @@ public static class GameBuilder
 
         var titleObj = CreateUIObject("Title", cardObj.transform);
         var titleRect = titleObj.GetComponent<RectTransform>();
-        titleRect.anchorMin = new Vector2(0f, 0.56f);
+        titleRect.anchorMin = new Vector2(0f, 0.6f);
         titleRect.anchorMax = new Vector2(1f, 1f);
         titleRect.offsetMin = new Vector2(30, 0);
         titleRect.offsetMax = new Vector2(-30, -30);
@@ -925,17 +927,31 @@ public static class GameBuilder
         AddRole(titleObj, ThemeColor.Text);
 
         var subtitleObj = CreateUIObject("Subtitle", cardObj.transform);
-        Place(subtitleObj, new Vector2(0.5f, 0.52f), new Vector2(740, 70));
+        Place(subtitleObj, new Vector2(0.5f, 0.555f), new Vector2(740, 70));
         TMP_Text subtitle = AutoSize(AddText(subtitleObj, "New world: Home", 42, FontStyles.Normal, TextColor));
         AddRole(subtitleObj, ThemeColor.Text);
 
+        // Progress toward the next wheel spin: a pip per level, coloured by LevelCompletePanel.
+        var pipsObj = CreateUIObject("SpinProgress", cardObj.transform);
+        Place(pipsObj, new Vector2(0.5f, 0.48f), new Vector2(400, 40));
+        var pips = new Image[FortuneWheel.LevelsPerSpin];
+        for (int i = 0; i < pips.Length; i++)
+        {
+            var pipObj = CreateUIObject($"Pip{i}", pipsObj.transform);
+            Place(pipObj, new Vector2(0.5f, 0.5f), new Vector2(34, 34));
+            ((RectTransform)pipObj.transform).anchoredPosition = new Vector2((i - (pips.Length - 1) / 2f) * 58f, 0);
+            pips[i] = pipObj.AddComponent<Image>();
+            pips[i].sprite = Circle();
+            pips[i].raycastTarget = false;
+        }
+
         nextBtn = CreateButton("NextButton", cardObj.transform, "Next Level", 48,
-            new Vector2(0.5f, 0.36f), new Vector2(500, 130), AccentColor, Color.white);
+            new Vector2(0.5f, 0.33f), new Vector2(500, 130), AccentColor, Color.white);
         menuBtn = CreateButton("MenuButton", cardObj.transform, "Menu", 40,
-            new Vector2(0.5f, 0.13f), new Vector2(500, 110), SecondaryButtonColor, TextColor);
+            new Vector2(0.5f, 0.12f), new Vector2(500, 110), SecondaryButtonColor, TextColor);
         // In Next's place while a wheel spin is owed (LevelCompletePanel swaps them).
         spinBtn = CreateButton("SpinButton", cardObj.transform, "Spin the wheel", 48,
-            new Vector2(0.5f, 0.36f), new Vector2(500, 130), AccentColor, Color.white);
+            new Vector2(0.5f, 0.33f), new Vector2(500, 130), AccentColor, Color.white);
         Localize(nextBtn, "next_level");
         Localize(menuBtn, "menu");
         Localize(spinBtn, "wheel_spin_reward");
@@ -956,6 +972,8 @@ public static class GameBuilder
         so.FindProperty("subtitle").objectReferenceValue = subtitle;
         so.FindProperty("nextButton").objectReferenceValue = nextBtn.gameObject;
         so.FindProperty("spinButton").objectReferenceValue = spinBtn.gameObject;
+        so.FindProperty("spinPipsRow").objectReferenceValue = pipsObj;
+        SetArray(so.FindProperty("spinPips"), pips);
         so.FindProperty("confetti").objectReferenceValue = confetti;
         so.ApplyModifiedPropertiesWithoutUndo();
         return panel;

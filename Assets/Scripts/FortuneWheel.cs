@@ -6,7 +6,8 @@ public enum WheelKind { Daily, Level, World }
 /// <summary>
 /// The fortune wheel's rules (design and reasons in Assets/Research/fortune_wheel_plan.md):
 /// - Level spins: the first completion of every LevelsPerSpin-th level earns a spin, from the
-///   richer world table on a world's last level. Spins are owed in the save until spun, so
+///   richer world table on a world's last level; once per level number, whichever language
+///   finishes it first (each language is new words, but the same journey). Spins are owed in the save until spun, so
 ///   leaving before spinning doesn't lose them.
 /// - Daily spin: one free spin per local calendar day, once DailyUnlockLevels levels are done.
 /// - The first spin ever is the welcome spin: labelled, and always WelcomeHints free hints.
@@ -20,6 +21,15 @@ public static class FortuneWheel
     public const int WelcomeHints = 2;
 
     public static bool IsSpinLevel(int levelIndex) => (levelIndex + 1) % LevelsPerSpin == 0;
+
+    /// <summary>
+    /// True while a spin level's spin hasn't been earned in any language. Ask before marking the
+    /// level completed, since its own completion would count.
+    /// </summary>
+    public static bool SpinStillToEarn(int spinLevelIndex) => !ProgressStore.CompletedInAnyLanguage(spinLevelIndex + 1);
+
+    /// <summary>Levels done toward the next spin once this level is done: 1..LevelsPerSpin (a spin level).</summary>
+    public static int SpinProgress(int levelIndex) => levelIndex % LevelsPerSpin + 1;
 
     /// <summary>Records a spin earned on a level's first completion (the caller saves).</summary>
     public static void EarnSpin(bool worldEnd)

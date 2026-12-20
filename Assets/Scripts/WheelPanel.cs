@@ -58,6 +58,7 @@ public class WheelPanel : MonoBehaviour, IThemed
     private ThemePalette palette;
     private WheelKind kind;
     private WheelTable table;
+    private WheelSlice[] slices; // as shown, with this week's top prize; the spin pays from the same
     private readonly List<RectTransform> labels = new List<RectTransform>();
     private bool spinning;
     private bool spun; // the prize is showing; the main button now closes
@@ -80,6 +81,7 @@ public class WheelPanel : MonoBehaviour, IThemed
             _ => "wheel_world",
         });
 
+        slices = table.SlicesFor(DateTime.Now);
         BuildSlices();
         FillOdds();
         wheel.localEulerAngles = Vector3.zero;
@@ -112,7 +114,13 @@ public class WheelPanel : MonoBehaviour, IThemed
     {
         bool canSpin = FortuneWheel.CanSpin(kind);
         mainButton.interactable = canSpin;
-        if (canSpin) subtitle.text = FortuneWheel.IsWelcome ? Strings.Get("wheel_welcome") : "";
+        if (canSpin)
+        {
+            // The rotating top prize, named so its change each week is noticed.
+            if (FortuneWheel.IsWelcome) subtitle.text = Strings.Get("wheel_welcome");
+            else if (table.featured.Length > 0) subtitle.text = Strings.Get("wheel_featured", FortuneWheel.PrizeText(slices[WheelSpin.Rarest(slices)]));
+            else subtitle.text = "";
+        }
         else subtitle.text = kind == WheelKind.Daily ? Strings.Get("wheel_next", Countdown(FortuneWheel.UntilDaily)) : "";
     }
 
@@ -149,9 +157,9 @@ public class WheelPanel : MonoBehaviour, IThemed
         mainButton.interactable = false;
         oddsPanel.SetActive(false);
         oddsButton.SetActive(false);
-        int index = FortuneWheel.Spin(kind, table); // decided and saved before the wheel moves
+        int index = FortuneWheel.Spin(kind, slices); // decided and saved before the wheel moves
 
-        int count = table.slices.Length;
+        int count = slices.Length;
         float start = Mathf.Repeat(wheel.localEulerAngles.z, 360f);
         float stop = WheelSpin.StopRotation(index, count, start, Turns, UnityEngine.Random.Range(-MaxStopOffset, MaxStopOffset));
         float distance = start - stop;
@@ -193,7 +201,7 @@ public class WheelPanel : MonoBehaviour, IThemed
         spinning = false;
         spun = true;
         subtitle.text = "";
-        resultText.text = FortuneWheel.PrizeText(table.slices[index]);
+        resultText.text = FortuneWheel.PrizeText(slices[index]);
         mainLabel.text = Strings.Get("wheel_collect");
         mainButton.interactable = true;
         AudioManager.Play(Sound.WheelPrize);
@@ -215,14 +223,14 @@ public class WheelPanel : MonoBehaviour, IThemed
         foreach (Transform child in wheel) Destroy(child.gameObject);
         labels.Clear();
 
-        int count = table.slices.Length;
+        int count = slices.Length;
         float sliceAngle = 360f / count;
         float radius = wheel.rect.width / 2f;
-        int rarest = WheelSpin.Rarest(table.slices);
+        int rarest = WheelSpin.Rarest(slices);
 
         for (int i = 0; i < count; i++)
         {
-            WheelSlice slice = table.slices[i];
+            WheelSlice slice = slices[i];
             // Slices alternate the world's two soft colours; the top prize gets its strong one.
             bool top = i == rarest;
             Color fill = top ? palette.tileFilled : i % 2 == 0 ? palette.tileEmpty : palette.tileEmptyBorder;
@@ -277,10 +285,10 @@ public class WheelPanel : MonoBehaviour, IThemed
     private void FillOdds()
     {
         var text = new StringBuilder();
-        foreach (int i in Enumerable.Range(0, table.slices.Length).OrderByDescending(i => table.slices[i].weight))
+        foreach (int i in Enumerable.Range(0, slices.Length).OrderByDescending(i => slices[i].weight))
         {
-            float percent = WheelSpin.Chance(table.slices, i) * 100f;
-            text.Append(FortuneWheel.PrizeText(table.slices[i]))
+            float percent = WheelSpin.Chance(slices, i) * 100f;
+            text.Append(FortuneWheel.PrizeText(slices[i]))
                 .Append("<pos=78%>").Append(percent.ToString("0.#", CultureInfo.InvariantCulture)).Append("%\n");
         }
         oddsText.text = text.ToString().TrimEnd('\n');

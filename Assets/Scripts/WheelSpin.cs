@@ -67,6 +67,25 @@ public static class WheelSpin
         return rarest;
     }
 
+    /// <summary>
+    /// The slices with the top prize (the rarest slice) swapped for this week's featured prize,
+    /// taking the featured prizes in turn, one per week. The slice keeps its weight, so the odds
+    /// don't change; featured prizes should be worth the same, so the economy doesn't either.
+    /// Varied rewards hold their appeal longer than the same one every time (see
+    /// Assets/Research/fortune_wheel_evidence.md). No featured prizes: the slices unchanged.
+    /// </summary>
+    public static WheelSlice[] WithFeatured(IReadOnlyList<WheelSlice> slices, IReadOnlyList<WheelSlice> featured, int week)
+    {
+        var result = new WheelSlice[slices.Count];
+        for (int i = 0; i < slices.Count; i++) result[i] = slices[i];
+        if (featured == null || featured.Count == 0 || slices.Count == 0) return result;
+
+        int top = Rarest(slices);
+        WheelSlice pick = featured[((week % featured.Count) + featured.Count) % featured.Count];
+        result[top] = new WheelSlice { kind = pick.kind, amount = pick.amount, weight = slices[top].weight };
+        return result;
+    }
+
     // ---------- Daily wheel ----------
 
     /// <summary>A local calendar day as "yyyy-MM-dd", which sorts in date order as plain text.</summary>

@@ -63,13 +63,14 @@ public static class FortuneWheel
 
     /// <summary>
     /// Uses up the spin, picks the slice (the welcome spin lands on its hint prize), pays the
-    /// prize and saves. Returns the slice index for the wheel to stop on. Check CanSpin first.
+    /// prize and saves. slices: the wheel as shown (WheelTable.SlicesFor, with this week's top
+    /// prize). Returns the slice index for the wheel to stop on. Check CanSpin first.
     /// </summary>
-    public static int Spin(WheelKind kind, WheelTable table)
+    public static int Spin(WheelKind kind, WheelSlice[] slices)
     {
         WheelState wheel = ProgressStore.Wheel;
-        int index = wheel.welcomeSpun ? -1 : WheelSpin.Find(table.slices, PrizeKind.Hint, WelcomeHints);
-        if (index < 0) index = WheelSpin.Pick(table.slices, UnityEngine.Random.value);
+        int index = wheel.welcomeSpun ? -1 : WheelSpin.Find(slices, PrizeKind.Hint, WelcomeHints);
+        if (index < 0) index = WheelSpin.Pick(slices, UnityEngine.Random.value);
 
         switch (kind)
         {
@@ -79,7 +80,7 @@ public static class FortuneWheel
         }
         wheel.welcomeSpun = true;
 
-        WheelSlice prize = table.slices[index];
+        WheelSlice prize = slices[index];
         switch (prize.kind)
         {
             case PrizeKind.Coins: ProgressStore.Coins += prize.amount; break;

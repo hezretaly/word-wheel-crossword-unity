@@ -37,3 +37,10 @@ MonoBehaviour:
   - kind: 0
     amount: 750
     weight: 3
+  featured:
+  - kind: 0
+    amount: 750
+    weight: 0
+  - kind: 1
+    amount: 15
+    weight: 0

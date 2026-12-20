@@ -16,12 +16,14 @@ public static class DailySchedule
 
     public static DateTime WeekStart(DateTime day) => day.Date.AddDays(-Weekday(day));
 
+    /// <summary>Weeks since the epoch Monday (negative before it); changes each Monday.</summary>
+    public static int WeekNumber(DateTime day) => FloorDiv((day.Date - Epoch).Days, 7);
+
     /// <summary>The pool index of a date's puzzle; poolSize is a whole number of weeks.</summary>
     public static int PuzzleIndex(DateTime day, int poolSize)
     {
         int weeks = Math.Max(1, poolSize / 7);
-        int days = (day.Date - Epoch).Days;
-        int week = FloorDiv(days, 7) % weeks;
+        int week = WeekNumber(day) % weeks;
         if (week < 0) week += weeks; // dates before the epoch
         return week * 7 + Weekday(day);
     }

@@ -75,26 +75,30 @@ public static class GameBuilder
     // created, so odds tuned in the Inspector survive rebuilds.
     private const string WheelFolder = "Assets/Wheel";
     [NoAutoStaticsCleanup]
-    private static readonly (string name, (PrizeKind kind, int amount, float weight)[] slices)[] DefaultWheels =
+    private static readonly (string name, (PrizeKind kind, int amount, float weight)[] slices, (PrizeKind kind, int amount)[] featured)[] DefaultWheels =
     {
         // Average ≈ 70 coins (Hint = 50, Pick = 100); 29% hints; top prize 20× the smallest.
         ("DailyWheel", new[]
         {
             (PrizeKind.Coins, 25, 30f), (PrizeKind.Coins, 100, 12f), (PrizeKind.Hint, 1, 15f), (PrizeKind.Coins, 250, 3f),
             (PrizeKind.Coins, 50, 24f), (PrizeKind.Pick, 1, 9f), (PrizeKind.Hint, 2, 5f), (PrizeKind.Coins, 500, 2f),
-        }),
+        },
+        // The top slice's prize changes each Monday, between prizes worth the same (500).
+        new[] { (PrizeKind.Coins, 500), (PrizeKind.Hint, 10), (PrizeKind.Pick, 5) }),
         // Levels 5 and 10 of each world: average ≈ 90; 47% hints.
         ("LevelWheel", new[]
         {
             (PrizeKind.Coins, 50, 28f), (PrizeKind.Pick, 1, 12f), (PrizeKind.Hint, 1, 22f), (PrizeKind.Coins, 150, 7f),
             (PrizeKind.Coins, 100, 16f), (PrizeKind.Pick, 2, 4f), (PrizeKind.Hint, 2, 9f), (PrizeKind.Coins, 400, 2f),
-        }),
+        },
+        new[] { (PrizeKind.Coins, 400), (PrizeKind.Hint, 8), (PrizeKind.Pick, 4) }),
         // A world's last level: average ≈ 150; 52% hints.
         ("WorldWheel", new[]
         {
             (PrizeKind.Coins, 100, 25f), (PrizeKind.Pick, 1, 15f), (PrizeKind.Hint, 2, 20f), (PrizeKind.Coins, 300, 5f),
             (PrizeKind.Coins, 150, 15f), (PrizeKind.Pick, 2, 7f), (PrizeKind.Hint, 3, 10f), (PrizeKind.Coins, 750, 3f),
-        }),
+        },
+        new[] { (PrizeKind.Coins, 750), (PrizeKind.Hint, 15) }), // no Pick count is worth 750
     };
 
     // Worlds: one ThemePalette per world (Assets/Themes/<key>.asset) and the catalog listing them.
@@ -453,17 +457,26 @@ public static class GameBuilder
 
     // ---------- Fortune wheel ----------
 
-    // One WheelTable per wheel, from DefaultWheels only if missing (Inspector tweaks survive).
+    // One WheelTable per wheel, from DefaultWheels only if missing (Inspector tweaks survive);
+    // an empty featured list is filled too, so tables made before the weekly prize get one.
     private static void CreateWheelTables()
     {
         EnsureFolder(WheelFolder);
-        foreach (var (name, slices) in DefaultWheels)
+        foreach (var (name, slices, featured) in DefaultWheels)
         {
             string path = $"{WheelFolder}/{name}.asset";
-            if (AssetDatabase.LoadAssetAtPath<WheelTable>(path) != null) continue;
-            var table = ScriptableObject.CreateInstance<WheelTable>();
-            table.slices = System.Array.ConvertAll(slices, s => new WheelSlice { kind = s.kind, amount = s.amount, weight = s.weight });
-            AssetDatabase.CreateAsset(table, path);
+            var table = AssetDatabase.LoadAssetAtPath<WheelTable>(path);
+            if (table == null)
+            {
+                table = ScriptableObject.CreateInstance<WheelTable>();
+                table.slices = System.Array.ConvertAll(slices, s => new WheelSlice { kind = s.kind, amount = s.amount, weight = s.weight });
+                AssetDatabase.CreateAsset(table, path);
+            }
+            if (table.featured == null || table.featured.Length == 0)
+            {
+                table.featured = System.Array.ConvertAll(featured, f => new WheelSlice { kind = f.kind, amount = f.amount });
+                EditorUtility.SetDirty(table);
+            }
         }
         AssetDatabase.SaveAssets();
     }

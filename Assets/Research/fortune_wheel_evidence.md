@@ -160,7 +160,7 @@ Ordered by strength of evidence, then by cost:
    - Locked wheel tile and daily card: "3/5" instead of "Level 5".
    - *Files:* `LevelCompletePanel`, `WheelButton`, `DailyCard`, `GameBuilder`, `Strings`.
 2. **Store-dashboard baseline.** No code. Note the day-1, 7 and 28 retention for each release in App Store Connect and the Play Console.
-3. **Weekly featured top prize.** Medium evidence, small change.
+3. **Weekly featured top prize.** Medium evidence, small change. *Built 2026-12-20.*
    - A `featuredPrizes` list on `WheelTable` (all of equal value); the top slice's prize comes from the week number.
    - The odds list shows the week's prize.
    - *Files:* `WheelTable`, `WheelSpin` (week index, pure and testable), `FortuneWheel`, `WheelPanel`.

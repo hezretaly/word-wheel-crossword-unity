@@ -6,7 +6,8 @@ using UnityEngine;
 using UnityEngine.UI;
 
 /// <summary>
-/// Runs the level chosen in the menu (GameSession.LevelIndex): restores saved progress,
+/// Runs the level chosen in the menu (GameSession.LevelIndex), or today's daily puzzle
+/// (GameSession.DailyDay, see DailyPuzzle), wearing the player's world: restores saved progress,
 /// checks submitted words (grid words, then bonus words from the dictionary), sells
 /// letter hints for coins earned with bonus words (free hints from the fortune wheel are
 /// used first), saves after every change, and celebrates when the level is done; every
@@ -44,6 +45,7 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
 
     private LevelCatalog catalog;
     private int levelIndex;
+    private string dailyDay; // the daily puzzle's day, or null for a main level
     private CrosswordLayout layout;
     private WordTargets targets;
     private WordDictionary dictionary;
@@ -67,9 +69,15 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         LanguageCatalog.Language language = languages.Current;
         catalog = language.levels;
         levelIndex = Mathf.Clamp(GameSession.LevelIndex, 0, catalog.Count - 1);
-        LevelData level = catalog[levelIndex];
+        dailyDay = GameSession.DailyDay;
+        LevelData level = dailyDay != null ? DailyPuzzle.Load(language, dailyDay) : catalog[levelIndex];
+        if (level == null) // this language has no daily pool
+        {
+            SceneFader.Load(GameSession.MenuScene);
+            return;
+        }
         ThemePalette palette = theme.ApplyForLevel(levelIndex); // before anything reads the colours
-        levelTitle.text = $"{palette.DisplayName} · {levelIndex + 1}";
+        levelTitle.text = dailyDay != null ? Strings.Get("daily_title") : $"{palette.DisplayName} · {levelIndex + 1}";
 
         layout = new CrosswordLayout(level.words);
         targets = new WordTargets(level.words.Select(w => w.word));
@@ -82,6 +90,7 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
 
         // Resume: show the words and hint letters already found, without animation.
         progress = ProgressStore.GetOrCreate(level);
+        if (dailyDay != null) ProgressStore.ForgetOtherDailies(level);
         firstCompletion = !progress.completed;
         foreach (string found in progress.foundWords)
         {
@@ -322,7 +331,8 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         bool worldEnd = !hasNext || ThemeCatalog.WorldOf(levelIndex + 1) != ThemeCatalog.WorldOf(levelIndex);
         // A wheel spin every few levels, on the first completion only (like bonus coins), saved
         // together with the completion so it can't be lost or earned twice.
-        if (firstCompletion && FortuneWheel.IsSpinLevel(levelIndex)) FortuneWheel.EarnSpin(worldEnd);
+        if (dailyDay == null && firstCompletion && FortuneWheel.IsSpinLevel(levelIndex)) FortuneWheel.EarnSpin(worldEnd);
+        int dailyCoins = dailyDay != null ? DailyPuzzle.Complete(dailyDay) : 0;
 
         progress.completed = true;
         // Replaying a finished level starts from an empty board, with bonus words to find again.
@@ -335,6 +345,14 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         AudioManager.Play(Sound.LastWord);
         Haptics.Heavy();
         yield return board.Celebrate();
+
+        if (dailyDay != null)
+        {
+            AudioManager.Play(Sound.LevelComplete);
+            completePanel.ShowDaily(dailyCoins, DailyPuzzle.Streak, DailyPuzzle.BestStreak);
+            if (dailyCoins > 0) UpdateCoinText(animate: true, delay: 0.5f);
+            yield break;
+        }
 
         bool spin = FortuneWheel.OwedSpins > 0; // this level's spin, or one left from before
         if (firstCompletion && worldEnd)

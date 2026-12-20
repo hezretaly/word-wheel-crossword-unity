@@ -25,6 +25,13 @@ public class WheelState
 }
 
 [Serializable]
+public class DailyState
+{
+    public List<string> doneDays = new List<string>(); // WheelSpin.DayKey of each day the daily puzzle was done
+    public int bestStreak;
+}
+
+[Serializable]
 public class ProgressData
 {
     public const int StartingCoins = 100;
@@ -38,6 +45,7 @@ public class ProgressData
     public int hintStock;             // free Hint and Pick uses won on the fortune wheel
     public int pickStock;
     public WheelState wheel = new WheelState();
+    public DailyState daily = new DailyState();
     public List<LevelProgress> levels = new List<LevelProgress>();
 }
 
@@ -76,10 +84,23 @@ public static partial class ProgressStore
         get { Load(); return data.wheel; }
     }
 
-    /// <summary>Levels completed in any language.</summary>
+    /// <summary>Daily puzzles done and the best streak (see DailyPuzzle). Call Save after changing it.</summary>
+    public static DailyState Daily
+    {
+        get { Load(); return data.daily; }
+    }
+
+    /// <summary>Levels completed in any language (daily puzzles don't count).</summary>
     public static int CompletedCount
     {
-        get { Load(); return data.levels.FindAll(l => l.completed).Count; }
+        get { Load(); return data.levels.FindAll(l => l.completed && !l.levelId.StartsWith(DailyPuzzle.IdPrefix)).Count; }
+    }
+
+    /// <summary>Drops the progress of every daily puzzle but this one, so old days don't pile up.</summary>
+    public static void ForgetOtherDailies(LevelData keep)
+    {
+        Load();
+        data.levels.RemoveAll(l => l.levelId.StartsWith(DailyPuzzle.IdPrefix) && l.levelId != keep.name);
     }
 
     private static string FilePath => Path.Combine(Application.persistentDataPath, "progress.json");
@@ -138,6 +159,8 @@ public static partial class ProgressStore
         data.version = ProgressData.CurrentVersion;
         data.wheel ??= new WheelState();
         data.wheel.lastDailySpin ??= "";
+        data.daily ??= new DailyState();
+        data.daily.doneDays ??= new List<string>();
         foreach (LevelProgress level in data.levels)
         {
             level.foundWords ??= new List<string>();

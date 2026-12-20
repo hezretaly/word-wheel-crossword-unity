@@ -68,6 +68,7 @@ public static class GameBuilder
     private const string StarIconPath = "Assets/UI/StarIcon.png";
     private const string WheelIconPath = "Assets/UI/WheelIcon.png";
     private const string PointerIconPath = "Assets/UI/PointerIcon.png";
+    private const string FlameIconPath = "Assets/UI/FlameIcon.png";
 
     // Fortune wheels (Assets/Research/fortune_wheel_plan.md): slices clockwise from the top,
     // big prizes spread apart. Weights are percentages. Only used when a table asset is first
@@ -184,6 +185,13 @@ public static class GameBuilder
     private static readonly Color SecondaryButtonColor = new Color(0.86f, 0.90f, 0.96f);
     private static readonly Color StarColor = new Color(0.73f, 0.46f, 0.09f); // the drafts' #BA7517, also for coin amounts
     private static readonly Color BadgeColor = new Color(0.89f, 0.29f, 0.24f);
+    private static readonly Color FlameColor = new Color(0.85f, 0.35f, 0.19f); // the drafts' #D85A30
+
+    // Home screen bottom row, under Start: the daily card and, to its right, the wheel tile.
+    private const float DailyRowBottom = 50f;
+    private const float DailyRowHeight = 470f;
+    private const float WheelTileWidth = 230f;
+    private const float RowGap = 24f;
 
     // The shape of levels.json, for JsonUtility.
     [System.Serializable]
@@ -331,6 +339,9 @@ public static class GameBuilder
             var words = AssetDatabase.LoadAssetAtPath<TextAsset>($"{DataFolder}/{code}/words.txt");
             if (words == null)
                 Debug.LogWarning($"No {DataFolder}/{code}/words.txt: bonus words are off for {name}.");
+            var daily = AssetDatabase.LoadAssetAtPath<TextAsset>($"{DataFolder}/{code}/daily.json");
+            if (daily == null)
+                Debug.LogWarning($"No {DataFolder}/{code}/daily.json: no daily puzzle for {name}. Run Tools/LevelGen/make_daily.py.");
 
             languages.Add(new LanguageCatalog.Language
             {
@@ -338,6 +349,7 @@ public static class GameBuilder
                 displayName = name,
                 levels = CreateLanguageLevels(code, JsonUtility.FromJson<LevelFile>(json.text).levels),
                 words = words,
+                daily = daily,
             });
         }
         if (languages.Count == 0)
@@ -990,10 +1002,15 @@ public static class GameBuilder
 
         TMP_Text coinText = CreateCoinPill(bgObj.transform); // same as in the game
 
+        // Start, with the daily card and the wheel tile in a row under it (sizes in canvas
+        // units from the bottom of the safe area, so the row always fits above the home indicator).
         Button startBtn = CreateButton("StartButton", bgObj.transform, "Start Level 1", 64,
-            new Vector2(0.5f, 0.12f), new Vector2(820, 180), AccentColor, Color.white);
+            Vector2.zero, Vector2.zero, AccentColor, Color.white);
         ThemeButton(startBtn, ThemeColor.Select, ThemeColor.SelectText);
+        float startBottom = DailyRowBottom + DailyRowHeight + 40f;
+        SetBottomRow((RectTransform)startBtn.transform, ScreenPadding, ScreenPadding, startBottom, 180f);
 
+        DailyCard dailyCard = CreateDailyCard(bgObj.transform, out Button dailyBtn);
         WheelButton wheelButton = CreateWheelButton(bgObj.transform, out Button wheelBtn);
 
         // World map: a full-screen page over the home screen, hidden until Levels is tapped
@@ -1067,6 +1084,7 @@ public static class GameBuilder
         so.FindProperty("levelListPanel").objectReferenceValue = listObj;
         so.FindProperty("worldMap").objectReferenceValue = map;
         so.FindProperty("wheelButton").objectReferenceValue = wheelButton;
+        so.FindProperty("dailyCard").objectReferenceValue = dailyCard;
         WheelPanel wheelPanel = CreateWheelPanel(bgObj.transform.parent); // full screen, over the pages
         so.FindProperty("wheelPanel").objectReferenceValue = wheelPanel;
         so.ApplyModifiedPropertiesWithoutUndo();
@@ -1076,6 +1094,7 @@ public static class GameBuilder
         UnityEventTools.AddPersistentListener(settingsBtn.onClick, menu.OnSettingsClicked);
         UnityEventTools.AddPersistentListener(backBtn.onClick, menu.OnCloseLevelsClicked);
         UnityEventTools.AddPersistentListener(wheelBtn.onClick, menu.OnWheelClicked);
+        UnityEventTools.AddPersistentListener(dailyBtn.onClick, menu.OnDailyClicked);
 
         listObj.SetActive(false); // MenuController fills the map at Start even while hidden
         wheelPanel.gameObject.SetActive(false);
@@ -1083,38 +1102,181 @@ public static class GameBuilder
         EditorSceneManager.SaveScene(scene, path);
     }
 
-    // The menu's wheel button: an icon button with a badge, a lock and a caption pill below.
+    // Stretches a rect across the screen (less the side insets) at a height from the bottom.
+    private static void SetBottomRow(RectTransform rect, float left, float right, float bottom, float height)
+    {
+        rect.anchorMin = new Vector2(0f, 0f);
+        rect.anchorMax = new Vector2(1f, 0f);
+        rect.pivot = new Vector2(0.5f, 0f);
+        rect.offsetMin = new Vector2(left, bottom);
+        rect.offsetMax = new Vector2(-right, bottom + height);
+    }
+
+    // The daily-puzzle card (from the drafts): title, date, streak chip, this week's seven days
+    // and the Play button. DailyCard fills it in.
+    private static DailyCard CreateDailyCard(Transform parent, out Button playBtn)
+    {
+        var cardObj = CreateUIObject("DailyCard", parent);
+        SetBottomRow((RectTransform)cardObj.transform, ScreenPadding, ScreenPadding + WheelTileWidth + RowGap, DailyRowBottom, DailyRowHeight);
+        var cardImg = cardObj.AddComponent<Image>();
+        cardImg.sprite = RoundedBox();
+        cardImg.type = Image.Type.Sliced;
+        cardImg.raycastTarget = false;
+        AddRole(cardObj, ThemeColor.TileEmpty, 0.92f);
+
+        var titleObj = CreateUIObject("Title", cardObj.transform);
+        SetTopRow((RectTransform)titleObj.transform, 32f, 160f, 24f, 64f);
+        TMP_Text title = AutoSize(AddText(titleObj, "Daily puzzle", 40, FontStyles.Bold, TextColor));
+        title.alignment = TextAlignmentOptions.Left;
+        title.margin = Vector4.zero;
+        Localize(title, "daily_title");
+        AddRole(titleObj, ThemeColor.Text);
+
+        var dateObj = CreateUIObject("Date", cardObj.transform);
+        SetTopRow((RectTransform)dateObj.transform, 32f, 160f, 88f, 48f);
+        TMP_Text date = AutoSize(AddText(dateObj, "Sat, Dec 19", 30, FontStyles.Normal, TextColor));
+        date.alignment = TextAlignmentOptions.Left;
+        date.margin = Vector4.zero;
+        AddRole(dateObj, ThemeColor.Text, 0.75f);
+
+        // Streak chip: a flame and the number of days, top right
+        var chipObj = CreateUIObject("Streak", cardObj.transform);
+        Place(chipObj, new Vector2(1f, 1f), new Vector2(124, 60));
+        ((RectTransform)chipObj.transform).anchoredPosition = new Vector2(-24 - 62, -30 - 30);
+        AddRole(AddPillImage(chipObj, Color.white).gameObject, ThemeColor.Background);
+        var flameObj = CreateUIObject("Flame", chipObj.transform);
+        Place(flameObj, new Vector2(0f, 0.5f), new Vector2(40, 40));
+        ((RectTransform)flameObj.transform).anchoredPosition = new Vector2(36, 0);
+        var flame = flameObj.AddComponent<Image>();
+        flame.sprite = FlameIcon();
+        flame.color = FlameColor;
+        flame.raycastTarget = false;
+        var streakObj = CreateUIObject("Count", chipObj.transform);
+        StretchFull(streakObj);
+        ((RectTransform)streakObj.transform).offsetMin = new Vector2(52, 0);
+        TMP_Text streak = AddText(streakObj, "5", 32, FontStyles.Bold, TextColor);
+        AddRole(streakObj, ThemeColor.Text);
+
+        // The week, Monday to Sunday: a label over a disc (ring behind it for today, check on top when done)
+        var weekObj = CreateUIObject("Week", cardObj.transform);
+        SetTopRow((RectTransform)weekObj.transform, 24f, 24f, 150f, 150f);
+        var labels = new TMP_Text[7];
+        var rings = new Image[7];
+        var discs = new Image[7];
+        var checks = new Image[7];
+        for (int i = 0; i < 7; i++)
+        {
+            var dayObj = CreateUIObject($"Day{i}", weekObj.transform);
+            var dayRect = (RectTransform)dayObj.transform;
+            dayRect.anchorMin = new Vector2(i / 7f, 0f);
+            dayRect.anchorMax = new Vector2((i + 1) / 7f, 1f);
+            dayRect.offsetMin = dayRect.offsetMax = Vector2.zero;
+
+            var labelObj = CreateUIObject("Label", dayObj.transform);
+            Place(labelObj, new Vector2(0.5f, 1f), new Vector2(80, 40));
+            ((RectTransform)labelObj.transform).anchoredPosition = new Vector2(0, -20);
+            labels[i] = AddText(labelObj, "M", 26, FontStyles.Bold, TextColor);
+
+            rings[i] = AddDayCircle("Ring", dayObj.transform, 76f);
+            discs[i] = AddDayCircle("Disc", dayObj.transform, 62f);
+            var checkObj = CreateUIObject("Check", discs[i].transform);
+            Place(checkObj, new Vector2(0.5f, 0.5f), new Vector2(38, 38));
+            checks[i] = checkObj.AddComponent<Image>();
+            checks[i].sprite = CheckIcon();
+            checks[i].raycastTarget = false;
+        }
+
+        playBtn = CreateButton("PlayButton", cardObj.transform, "Play daily", 40, Vector2.zero, Vector2.zero, AccentColor, Color.white);
+        SetBottomRow((RectTransform)playBtn.transform, 24f, 24f, 24f, 110f);
+        ThemeButton(playBtn, ThemeColor.Select, ThemeColor.SelectText);
+
+        var card = cardObj.AddComponent<DailyCard>();
+        var so = new SerializedObject(card);
+        so.FindProperty("dateText").objectReferenceValue = date;
+        so.FindProperty("streakChip").objectReferenceValue = chipObj;
+        so.FindProperty("streakText").objectReferenceValue = streak;
+        SetArray(so.FindProperty("dayLabels"), labels);
+        SetArray(so.FindProperty("dayRings"), rings);
+        SetArray(so.FindProperty("dayDiscs"), discs);
+        SetArray(so.FindProperty("dayChecks"), checks);
+        so.FindProperty("playButton").objectReferenceValue = playBtn;
+        so.FindProperty("playLabel").objectReferenceValue = playBtn.GetComponentInChildren<TMP_Text>();
+        so.ApplyModifiedPropertiesWithoutUndo();
+        return card;
+    }
+
+    // A week-strip circle, centred low in its day column.
+    private static Image AddDayCircle(string name, Transform day, float size)
+    {
+        var obj = CreateUIObject(name, day);
+        Place(obj, new Vector2(0.5f, 0f), new Vector2(size, size));
+        ((RectTransform)obj.transform).anchoredPosition = new Vector2(0, 48);
+        var img = obj.AddComponent<Image>();
+        img.sprite = Circle();
+        img.raycastTarget = false;
+        return img;
+    }
+
+    // Stretches a rect across its parent (less the side insets) at a distance from the top.
+    private static void SetTopRow(RectTransform rect, float left, float right, float top, float height)
+    {
+        rect.anchorMin = new Vector2(0f, 1f);
+        rect.anchorMax = new Vector2(1f, 1f);
+        rect.pivot = new Vector2(0.5f, 1f);
+        rect.offsetMin = new Vector2(left, -top - height);
+        rect.offsetMax = new Vector2(-right, -top);
+    }
+
+    private static void SetArray(SerializedProperty property, Object[] values)
+    {
+        property.arraySize = values.Length;
+        for (int i = 0; i < values.Length; i++) property.GetArrayElementAtIndex(i).objectReferenceValue = values[i];
+    }
+
+    // The wheel tile beside the daily card: the wheel icon over a caption (Free spin, the
+    // countdown, or the level that opens it), a badge for waiting spins and a lock.
     private static WheelButton CreateWheelButton(Transform parent, out Button button)
     {
-        button = CreateIconButton("WheelButton", parent, WheelIcon(), new Vector2(0.15f, 0.29f), 160, Color.white, TextColor);
-        ThemeButton(button, ThemeColor.Button, ThemeColor.ButtonIcon);
-        button.gameObject.AddComponent<ClickSound>();
+        var tileObj = CreateUIObject("WheelTile", parent);
+        Place(tileObj, new Vector2(1f, 0f), new Vector2(WheelTileWidth, DailyRowHeight));
+        // Centre pivot, so WheelButton's pulse grows from the middle.
+        ((RectTransform)tileObj.transform).anchoredPosition = new Vector2(-ScreenPadding - WheelTileWidth / 2f, DailyRowBottom + DailyRowHeight / 2f);
+        var tileImg = tileObj.AddComponent<Image>();
+        tileImg.sprite = RoundedBox();
+        tileImg.type = Image.Type.Sliced;
+        AddRole(tileObj, ThemeColor.TileEmpty, 0.92f);
+        button = tileObj.AddComponent<Button>();
+        tileObj.AddComponent<ClickSound>();
 
-        GameObject badge = CreateBadge(button.transform, out TMP_Text badgeText);
+        var iconObj = CreateUIObject("Icon", tileObj.transform);
+        Place(iconObj, new Vector2(0.5f, 0.6f), new Vector2(150, 150));
+        var icon = iconObj.AddComponent<Image>();
+        icon.sprite = WheelIcon();
+        icon.raycastTarget = false;
+        AddRole(iconObj, ThemeColor.Select);
 
-        var lockObj = CreateUIObject("Lock", button.transform);
-        Place(lockObj, new Vector2(0.85f, 0.15f), new Vector2(64, 64));
+        GameObject badge = CreateBadge(tileObj.transform, out TMP_Text badgeText);
+
+        var lockObj = CreateUIObject("Lock", tileObj.transform);
+        Place(lockObj, new Vector2(0.5f, 0.6f), new Vector2(64, 64));
+        ((RectTransform)lockObj.transform).anchoredPosition = new Vector2(55, -55);
         var lockDisc = lockObj.AddComponent<Image>();
         lockDisc.sprite = Circle();
         lockDisc.raycastTarget = false;
-        AddRole(lockObj, ThemeColor.ButtonIcon);
+        AddRole(lockObj, ThemeColor.Text);
         var lockIconObj = CreateUIObject("LockIcon", lockObj.transform);
         Place(lockIconObj, new Vector2(0.5f, 0.5f), new Vector2(40, 40));
         var lockImg = lockIconObj.AddComponent<Image>();
         lockImg.sprite = LockIcon();
         lockImg.raycastTarget = false;
-        AddRole(lockIconObj, ThemeColor.Button);
+        AddRole(lockIconObj, ThemeColor.TileEmpty);
 
-        var captionObj = CreateUIObject("Caption", button.transform);
-        Place(captionObj, new Vector2(0.5f, 0f), new Vector2(280, 64));
-        ((RectTransform)captionObj.transform).anchoredPosition = new Vector2(0, -44);
-        AddRole(AddPillImage(captionObj, Color.white).gameObject, ThemeColor.TileEmpty, 0.9f);
-        var captionTextObj = CreateUIObject("Text", captionObj.transform);
-        StretchFull(captionTextObj);
-        TMP_Text caption = AutoSize(AddText(captionTextObj, "Free spin", 34, FontStyles.Bold, TextColor));
-        AddRole(captionTextObj, ThemeColor.Text);
+        var captionObj = CreateUIObject("Caption", tileObj.transform);
+        SetBottomRow((RectTransform)captionObj.transform, 12f, 12f, 24f, 110f);
+        TMP_Text caption = AutoSize(AddText(captionObj, "Free spin", 36, FontStyles.Bold, TextColor));
+        AddRole(captionObj, ThemeColor.Text);
 
-        var wheelButton = button.gameObject.AddComponent<WheelButton>();
+        var wheelButton = tileObj.AddComponent<WheelButton>();
         var so = new SerializedObject(wheelButton);
         so.FindProperty("button").objectReferenceValue = button;
         so.FindProperty("lockIcon").objectReferenceValue = lockObj;
@@ -1986,6 +2148,15 @@ public static class GameBuilder
             return Mathf.Max(Mathf.Max(rim, spokes), Disc(p, c, 26f));
         });
     }
+
+    // A flame for the daily streak: a round base under a pointed, slightly leaning tip.
+    private static Sprite FlameIcon() => DrawIcon(FlameIconPath, p => Mathf.Max(
+        Disc(p, new Vector2(128, 92), 72f),
+        Polygon(p, new[]
+        {
+            new Vector2(58, 100), new Vector2(198, 100), new Vector2(166, 186),
+            new Vector2(142, 244), new Vector2(116, 178), new Vector2(84, 166),
+        })));
 
     // The wheel's pointer: a triangle pointing down.
     private static Sprite PointerIcon() => DrawIcon(PointerIconPath, p => Polygon(p, new[]

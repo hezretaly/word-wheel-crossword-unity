@@ -6,7 +6,8 @@ using UnityEngine;
 /// completed. The Start button plays it; the Levels button opens the world map (WorldMap),
 /// where finished levels and the current one are playable and later ones are locked. The
 /// gear opens the settings page (SettingsPanel), which also switches language, and the
-/// wheel button opens the fortune wheel (owed level spins first, else the daily spin). The
+/// daily card under Start plays today's puzzle (DailyPuzzle), and the wheel tile beside it
+/// opens the fortune wheel (owed level spins first, else the daily spin). The
 /// menu wears the theme of the current level's world. Back (BackGesture) closes the open
 /// card or page, sliding pages away with the finger.
 /// </summary>
@@ -24,6 +25,9 @@ public class MenuController : MonoBehaviour, IBackHandler
     [SerializeField] private GameObject levelListPanel;
     [SerializeField] private WorldMap worldMap;
 
+    [Header("Daily")]
+    [SerializeField] private DailyCard dailyCard;
+
     [Header("Fortune wheel")]
     [SerializeField] private WheelButton wheelButton;
     [SerializeField] private WheelPanel wheelPanel;
@@ -31,7 +35,9 @@ public class MenuController : MonoBehaviour, IBackHandler
     private SettingsPanel settings;
     private LevelCatalog catalog; // the current language's levels
     private int currentIndex; // first level not yet completed; == catalog.Count when all are done
-    private float nextWheelRefresh; // the wheel button's countdown changes once a second
+    private float nextRefresh;     // the daily and wheel countdowns change once a second
+    private bool dailyAvailable;   // this language has a daily pool
+    private bool dailyStarted;     // today's puzzle has found words
 
     private void Start()
     {
@@ -62,13 +68,23 @@ public class MenuController : MonoBehaviour, IBackHandler
         worldMap.Build(catalog, currentIndex, Play);
         levelListPanel.SetActive(false);
         wheelPanel.Closed += OnWheelClosed;
+
+        LanguageCatalog.Language language = languages.Current;
+        dailyAvailable = DailyPuzzle.Available(language);
+        if (dailyAvailable)
+        {
+            LevelData today = DailyPuzzle.Load(language, DailyPuzzle.TodayKey);
+            dailyStarted = ProgressStore.Find(today)?.foundWords.Count > 0;
+            Destroy(today); // made at runtime, so nothing else frees it
+        }
     }
 
     private void Update()
     {
-        if (Time.unscaledTime < nextWheelRefresh) return;
-        nextWheelRefresh = Time.unscaledTime + 1f;
+        if (Time.unscaledTime < nextRefresh) return;
+        nextRefresh = Time.unscaledTime + 1f;
         RefreshWheelButton();
+        dailyCard.Refresh(dailyAvailable, dailyStarted);
     }
 
     private void RefreshWheelButton()
@@ -132,12 +148,22 @@ public class MenuController : MonoBehaviour, IBackHandler
 
     public void OnSettingsClicked() => settingsPanel.SetActive(true);
 
+    /// <summary>Today's daily puzzle, in the theme of the player's current world.</summary>
+    public void OnDailyClicked()
+    {
+        if (!DailyPuzzle.CanPlayToday) return;
+        GameSession.DailyDay = DailyPuzzle.TodayKey;
+        GameSession.LevelIndex = Mathf.Min(currentIndex, catalog.Count - 1);
+        SceneFader.Load(GameSession.GameScene);
+    }
+
     /// <summary>Owed level spins first; otherwise the daily wheel (which shows its countdown when used up).</summary>
     public void OnWheelClicked() => wheelPanel.Show(FortuneWheel.OwedSpins > 0 ? FortuneWheel.NextOwed : WheelKind.Daily);
 
     private void Play(int index)
     {
         GameSession.LevelIndex = index;
+        GameSession.DailyDay = null;
         SceneFader.Load(GameSession.GameScene);
     }
 }

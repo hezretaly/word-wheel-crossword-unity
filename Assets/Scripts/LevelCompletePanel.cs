@@ -5,7 +5,7 @@ using UnityEngine;
 /// <summary>
 /// Level-complete reward: dims the screen, springs the card in, bursts confetti.
 /// Finishing a world shows the World complete version: the next world's name and twice the
-/// confetti. When a fortune-wheel spin is owed, a Spin button stands in for Next until
+/// confetti; the daily puzzle shows its coins and streak. When a fortune-wheel spin is owed, a Spin button stands in for Next until
 /// SpinsDone. Colours come from the world's theme (ThemeRoles set by the builder).
 /// Starts inactive; Show() activates it. Its full-screen Image blocks input behind it.
 /// </summary>
@@ -40,6 +40,15 @@ public class LevelCompletePanel : MonoBehaviour
         subtitle.gameObject.SetActive(next != null);
         if (next != null) subtitle.text = Strings.Get("world_unlocked", next.DisplayName);
         Open(next != null, spin, bursts: 2);
+    }
+
+    /// <summary>The daily puzzle: the coins it paid (0 if already done today), the streak and the best streak.</summary>
+    public void ShowDaily(int coins, int streak, int best)
+    {
+        title.text = Strings.Get("daily_complete");
+        subtitle.gameObject.SetActive(true);
+        subtitle.text = Strings.Get("daily_result", coins, streak, best);
+        Open(hasNextLevel: false, spin: false, bursts: 1);
     }
 
     /// <summary>Every owed spin is used: Next takes the Spin button's place.</summary>

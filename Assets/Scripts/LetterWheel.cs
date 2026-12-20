@@ -11,6 +11,8 @@ using UnityEngine.UI;
 /// Circular letter wheel. Place letters on a circle, detect swipes over them,
 /// draw the connecting line, and report the word being spelled. Selected letters bounce;
 /// Shuffle slides the letters around the circle to their new places.
+/// Each letter's touch area reaches hitRadius, but less on its inner side when letters are
+/// close (see ZoneDistance), so a swipe between two letters doesn't catch the one between them.
 /// Colours come from the world's palette (IThemed).
 /// Requirements: this object's pivot must be (0.5, 0.5) and it needs an Image
 /// with Raycast Target ON so it receives pointer events.
@@ -23,7 +25,16 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
 
     [Header("Layout (canvas units)")]
     [SerializeField] private float radius = 100f;
-    [SerializeField] private float hitRadius = 34f;
+    [SerializeField] private float hitRadius = 34f; // the most a letter's touch area reaches
+
+    // A swipe from a letter to the one after next passes inside the letter between them, by
+    // radius × (1 − cos(slot angle)): 70 units with 7 letters, 92 with 6. Touch areas reach at
+    // most this share of that gap inwards, and this share of the distance to the next letter sideways.
+    private const float InwardShare = 0.6f;
+    private const float SideShare = 0.45f;
+    // Going back onto the previous letter (which undoes the last one) needs the finger this
+    // deep in its area, so brushing past it on the way to another letter doesn't.
+    private const float BacktrackDepth = 0.5f;
 
     [Header("Colors")]
     [SerializeField] private Color normalColor = Color.clear; // unselected letters sit straight on the wheel
@@ -62,6 +73,7 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
     private Vector2 pointerLocal;
     private string letters = "";
     private bool shuffling;
+    private float inwardReach, sideReach; // this wheel's touch area, set with the letters
 
     private void Awake()
     {
@@ -83,6 +95,14 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
     {
         letters = newLetters.ToUpperInvariant();
         chain.Clear();
+
+        inwardReach = sideReach = hitRadius;
+        if (letters.Length >= 3)
+        {
+            float slot = 2f * Mathf.PI / letters.Length;
+            inwardReach = Mathf.Min(hitRadius, InwardShare * radius * (1f - Mathf.Cos(slot)));
+            sideReach = Mathf.Min(hitRadius, SideShare * 2f * radius * Mathf.Sin(slot / 2f));
+        }
 
         foreach (Node old in nodes) Destroy(old.Rect.gameObject);
         nodes.Clear();
@@ -180,6 +200,8 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
             rectTransform, eventData.position, eventData.pressEventCamera, out pointerLocal);
 
         int hit = FindNodeAt(pointerLocal);
+        if (chain.IsPrevious(hit) && ZoneDistance(nodes[hit].Rect.anchoredPosition, pointerLocal) > BacktrackDepth)
+            hit = -1; // only grazing the previous letter: keep the word as it is
         WordChain.Change change = chain.Hover(hit);
 
         if (change != WordChain.Change.None)
@@ -192,13 +214,14 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
         RefreshLine(); // every move, because the last segment follows the finger
     }
 
+    // The letter whose touch area the point is deepest in, or -1.
     private int FindNodeAt(Vector2 local)
     {
-        float best = hitRadius * hitRadius;
+        float best = 1f;
         int bestIndex = -1;
         for (int i = 0; i < nodes.Count; i++)
         {
-            float d = (nodes[i].Rect.anchoredPosition - local).sqrMagnitude;
+            float d = ZoneDistance(nodes[i].Rect.anchoredPosition, local);
             if (d <= best)
             {
                 best = d;
@@ -206,6 +229,22 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
             }
         }
         return bestIndex;
+    }
+
+    /// <summary>
+    /// How deep a point is in a letter's touch area: 0 at the letter's centre, 1 at the edge.
+    /// The area is an oval: inwardReach towards the wheel's centre, hitRadius outwards and
+    /// sideReach along the circle towards the neighbours.
+    /// </summary>
+    private float ZoneDistance(Vector2 letter, Vector2 point)
+    {
+        Vector2 outward = letter.normalized;
+        Vector2 side = new Vector2(-outward.y, outward.x);
+        Vector2 offset = point - letter;
+        float along = Vector2.Dot(offset, outward);
+        along /= along < 0f ? inwardReach : hitRadius;
+        float across = Vector2.Dot(offset, side) / sideReach;
+        return Mathf.Sqrt(along * along + across * across);
     }
 
     // Start at the top and go clockwise.

@@ -15,6 +15,7 @@ public class LanguageCatalog : ScriptableObject
         public string displayName; // in the language itself: "Русский"
         public LevelCatalog levels;
         public TextAsset words;    // bonus words, one per line
+        public TextAsset daily;    // the daily-puzzle pool (daily.json), or null
     }
 
     public Language[] languages = new Language[0];

@@ -13,6 +13,9 @@ public class WordChain
     public IReadOnlyList<int> Indices => indices;
     public bool IsEmpty => indices.Count == 0;
 
+    /// <summary>True if the letter is the one before the last: going back onto it undoes the last.</summary>
+    public bool IsPrevious(int index) => indices.Count >= 2 && indices[indices.Count - 2] == index;
+
     /// <param name="index">Index of the letter under the finger, or -1 if none.</param>
     public Change Hover(int index)
     {
@@ -21,7 +24,7 @@ public class WordChain
         int count = indices.Count;
 
         // Finger moved back onto the previous letter: undo the last one (backtracking).
-        if (count >= 2 && indices[count - 2] == index)
+        if (IsPrevious(index))
         {
             indices.RemoveAt(count - 1);
             return Change.Removed;

@@ -164,7 +164,7 @@ Ordered by strength of evidence, then by cost:
    - A `featuredPrizes` list on `WheelTable` (all of equal value); the top slice's prize comes from the week number.
    - The odds list shows the week's prize.
    - *Files:* `WheelTable`, `WheelSpin` (week index, pure and testable), `FortuneWheel`, `WheelPanel`.
-4. **Daily puzzle streak freeze.** Medium evidence, small change.
+4. **Daily puzzle streak freeze.** Medium evidence, small change. *Built 2026-12-20.*
    - One free freeze per week, used automatically when a day is missed. A snowflake on that day in the week strip.
    - *Files:* `DailySchedule.Streak`, `DailyState`, `DailyCard`.
 5. **Unity Analytics plus Remote Config.** Strong method, bigger job.

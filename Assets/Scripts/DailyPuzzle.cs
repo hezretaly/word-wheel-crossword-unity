@@ -1,11 +1,13 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 /// <summary>
 /// The daily puzzle's rules: one puzzle per local day from the language's pool
 /// (Assets/Data/&lt;code&gt;/daily.json), playable today only, Reward coins the first time it's
-/// done, and a streak of days in a row. Done days are shared by all languages, so switching
-/// language doesn't pay twice. Opens with the fortune wheel's daily spin, after UnlockLevels
+/// done, and a streak of days in a row (one missed day a week is forgiven, see
+/// DailySchedule.Streak). Done days are shared by all languages, so switching language
+/// doesn't pay twice. Opens with the fortune wheel's daily spin, after UnlockLevels
 /// levels (always in TestMode, which also allows replays, without coins).
 /// </summary>
 public static class DailyPuzzle
@@ -38,6 +40,9 @@ public static class DailyPuzzle
     public static bool CanPlayToday => Unlocked && (!IsDone(TodayKey) || TestMode.Enabled);
 
     public static int Streak => DailySchedule.Streak(ProgressStore.Daily.doneDays, DateTime.Now);
+
+    /// <summary>Missed days the streak freeze forgave (one a week), shown with a snowflake.</summary>
+    public static HashSet<string> FrozenDays => DailySchedule.FrozenDays(ProgressStore.Daily.doneDays, DateTime.Now);
 
     public static int BestStreak => ProgressStore.Daily.bestStreak;
 

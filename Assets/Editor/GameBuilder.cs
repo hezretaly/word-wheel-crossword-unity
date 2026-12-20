@@ -69,6 +69,7 @@ public static class GameBuilder
     private const string WheelIconPath = "Assets/UI/WheelIcon.png";
     private const string PointerIconPath = "Assets/UI/PointerIcon.png";
     private const string FlameIconPath = "Assets/UI/FlameIcon.png";
+    private const string SnowflakeIconPath = "Assets/UI/SnowflakeIcon.png";
 
     // Fortune wheels (Assets/Research/fortune_wheel_plan.md): slices clockwise from the top,
     // big prizes spread apart. Weights are percentages. Only used when a table asset is first
@@ -1195,6 +1196,7 @@ public static class GameBuilder
         var rings = new Image[7];
         var discs = new Image[7];
         var checks = new Image[7];
+        var freezes = new Image[7];
         for (int i = 0; i < 7; i++)
         {
             var dayObj = CreateUIObject($"Day{i}", weekObj.transform);
@@ -1215,6 +1217,11 @@ public static class GameBuilder
             checks[i] = checkObj.AddComponent<Image>();
             checks[i].sprite = CheckIcon();
             checks[i].raycastTarget = false;
+            var freezeObj = CreateUIObject("Freeze", discs[i].transform); // a missed day the streak freeze forgave
+            Place(freezeObj, new Vector2(0.5f, 0.5f), new Vector2(42, 42));
+            freezes[i] = freezeObj.AddComponent<Image>();
+            freezes[i].sprite = SnowflakeIcon();
+            freezes[i].raycastTarget = false;
         }
 
         playBtn = CreateButton("PlayButton", cardObj.transform, "Play daily", 40, Vector2.zero, Vector2.zero, AccentColor, Color.white);
@@ -1230,6 +1237,7 @@ public static class GameBuilder
         SetArray(so.FindProperty("dayRings"), rings);
         SetArray(so.FindProperty("dayDiscs"), discs);
         SetArray(so.FindProperty("dayChecks"), checks);
+        SetArray(so.FindProperty("dayFreezes"), freezes);
         so.FindProperty("playButton").objectReferenceValue = playBtn;
         so.FindProperty("playLabel").objectReferenceValue = playBtn.GetComponentInChildren<TMP_Text>();
         so.ApplyModifiedPropertiesWithoutUndo();
@@ -2188,6 +2196,29 @@ public static class GameBuilder
             new Vector2(58, 100), new Vector2(198, 100), new Vector2(166, 186),
             new Vector2(142, 244), new Vector2(116, 178), new Vector2(84, 166),
         })));
+
+    // A snowflake for a streak-freeze day: six arms, each with a small V near its tip.
+    private static Sprite SnowflakeIcon()
+    {
+        var c = new Vector2(128, 128);
+        return DrawIcon(SnowflakeIconPath, p =>
+        {
+            float cover = 0f;
+            for (int arm = 0; arm < 6; arm++)
+            {
+                float angle = arm * Mathf.PI / 3f;
+                var dir = new Vector2(Mathf.Cos(angle), Mathf.Sin(angle));
+                Vector2 fork = c + dir * 66f;
+                cover = Mathf.Max(cover, Stroke(p, c, c + dir * 106f, 10f));
+                foreach (float side in new[] { -1f, 1f })
+                {
+                    float branch = angle + side * Mathf.PI / 4f;
+                    cover = Mathf.Max(cover, Stroke(p, fork, fork + new Vector2(Mathf.Cos(branch), Mathf.Sin(branch)) * 34f, 8f));
+                }
+            }
+            return cover;
+        });
+    }
 
     // The wheel's pointer: a triangle pointing down.
     private static Sprite PointerIcon() => DrawIcon(PointerIconPath, p => Polygon(p, new[]

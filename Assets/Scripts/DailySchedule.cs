@@ -29,20 +29,46 @@ public static class DailySchedule
     }
 
     /// <summary>
-    /// Days in a row with the puzzle done, ending today, or yesterday while today's isn't done
-    /// yet (the streak isn't broken until a whole day passes without one).
+    /// Days with the puzzle done in an unbroken run, ending today, or yesterday while today's
+    /// isn't done yet (the streak isn't broken until a whole day passes without one).
+    /// A streak freeze bridges a single missed day, once per calendar week: missing one day
+    /// doesn't undo a forming habit, but missing many does (Lally et al. 2010, see
+    /// Assets/Research/fortune_wheel_evidence.md). A bridged day keeps the run going but
+    /// doesn't count in it; two misses in a row, or a second in the same week, end it.
     /// </summary>
-    public static int Streak(ICollection<string> doneDays, DateTime today)
+    public static int Streak(ICollection<string> doneDays, DateTime today) => Walk(doneDays, today, null);
+
+    /// <summary>The missed days the current streak's freezes bridged ("yyyy-MM-dd").</summary>
+    public static HashSet<string> FrozenDays(ICollection<string> doneDays, DateTime today)
+    {
+        var frozen = new HashSet<string>();
+        Walk(doneDays, today, frozen);
+        return frozen;
+    }
+
+    // Walks back from today counting done days, bridging allowed misses (added to frozen if given).
+    private static int Walk(ICollection<string> doneDays, DateTime today, ISet<string> frozen)
     {
         DateTime day = today.Date;
         if (!doneDays.Contains(WheelSpin.DayKey(day))) day = day.AddDays(-1);
         int streak = 0;
-        while (doneDays.Contains(WheelSpin.DayKey(day)))
+        var weeksFrozen = new HashSet<int>();
+        while (true)
         {
-            streak++;
+            if (doneDays.Contains(WheelSpin.DayKey(day)))
+            {
+                streak++;
+            }
+            else if (doneDays.Contains(WheelSpin.DayKey(day.AddDays(-1))) && weeksFrozen.Add(WeekNumber(day)))
+            {
+                frozen?.Add(WheelSpin.DayKey(day)); // a single missed day, this week's freeze still unused
+            }
+            else
+            {
+                return streak;
+            }
             day = day.AddDays(-1);
         }
-        return streak;
     }
 
     private static int FloorDiv(int a, int b) => a >= 0 ? a / b : -((-a + b - 1) / b);

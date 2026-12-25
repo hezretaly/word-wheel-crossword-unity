@@ -7,7 +7,8 @@ using UnityEngine;
 /// where finished levels and the current one are playable and later ones are locked. The
 /// gear opens the settings page (SettingsPanel), which also switches language, and the
 /// daily card under Start plays today's puzzle (DailyPuzzle), and the wheel tile beside it
-/// opens the fortune wheel (owed level spins first, else the daily spin). The
+/// opens the fortune wheel (owed level spins first, else the daily spin). The book opens
+/// every word found so far with its meaning (WordsPage). The
 /// menu wears the theme of the current level's world. Back (BackGesture) closes the open
 /// card or page, sliding pages away with the finger.
 /// </summary>
@@ -32,6 +33,10 @@ public class MenuController : MonoBehaviour, IBackHandler
     [SerializeField] private WheelButton wheelButton;
     [SerializeField] private WheelPanel wheelPanel;
 
+    [Header("My words")]
+    [SerializeField] private WordsPage wordsPage;
+    [SerializeField] private MeaningSheet meaningSheet;
+
     private SettingsPanel settings;
     private LevelCatalog catalog; // the current language's levels
     private int currentIndex; // first level not yet completed; == catalog.Count when all are done
@@ -42,6 +47,7 @@ public class MenuController : MonoBehaviour, IBackHandler
     private void Start()
     {
         catalog = languages.Current.levels;
+        WordCollection.CollectEarlierWords(languages);
         settings = settingsPanel.GetComponent<SettingsPanel>();
         settingsPanel.SetActive(SettingsPanel.ReopenAfterReload()); // back where the player was after a language change
 
@@ -116,16 +122,19 @@ public class MenuController : MonoBehaviour, IBackHandler
     {
         get
         {
-            if (wheelPanel.gameObject.activeSelf) return null;
+            if (wheelPanel.gameObject.activeSelf || meaningSheet.gameObject.activeSelf) return null;
+            if (wordsPage.gameObject.activeSelf) return (RectTransform)wordsPage.transform;
             if (settingsPanel.activeSelf) return settings.HasDialog ? null : (RectTransform)settingsPanel.transform;
             return levelListPanel.activeSelf ? (RectTransform)levelListPanel.transform : null;
         }
     }
 
-    /// <summary>Closes the topmost thing: the wheel card, a settings dialog, then a page. Nothing on the home screen.</summary>
+    /// <summary>Closes the topmost thing: the wheel card, a word's meaning, a settings dialog, then a page. Nothing on the home screen.</summary>
     public void Back()
     {
         if (wheelPanel.gameObject.activeSelf) wheelPanel.OnDimmerClicked();
+        else if (meaningSheet.gameObject.activeSelf) meaningSheet.Hide();
+        else if (wordsPage.gameObject.activeSelf) wordsPage.Hide();
         else if (settingsPanel.activeSelf)
         {
             if (!settings.CloseDialog()) settingsPanel.SetActive(false);
@@ -149,6 +158,8 @@ public class MenuController : MonoBehaviour, IBackHandler
     }
 
     public void OnCloseLevelsClicked() => levelListPanel.SetActive(false);
+
+    public void OnWordsClicked() => wordsPage.Show(languages.Current);
 
     public void OnSettingsClicked() => settingsPanel.SetActive(true);
 

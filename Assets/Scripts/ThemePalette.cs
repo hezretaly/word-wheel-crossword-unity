@@ -21,6 +21,8 @@ public class ThemePalette : ScriptableObject
     public Sprite backdrop;
     [Range(0f, 1f)] public float backdropDim = 0.15f; // black layer over the backdrop, so the UI stands out
 
+    public Sprite banner; // a strip of the backdrop for the world map, made by the builder: clear on the left
+
     [Header("Colours")]
     public Color background;
     public Color text;

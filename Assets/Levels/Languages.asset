@@ -18,13 +18,16 @@ MonoBehaviour:
     levels: {fileID: 11400000, guid: ebdf16b38aabb43cf952b67cfa9709df, type: 2}
     words: {fileID: 4900000, guid: f1fc51d4edfe94069acab67aa609841b, type: 3}
     daily: {fileID: 4900000, guid: 30648e5ec62b5490a81442dc82ffc230, type: 3}
+    meanings: {fileID: 4900000, guid: d3d2484ee43174f0ab2cad949fed58bd, type: 3}
   - code: ru
     displayName: "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
     levels: {fileID: 11400000, guid: 16fbd3964ff724f4bb34527987c1e2c9, type: 2}
     words: {fileID: 4900000, guid: 63463944b93324835aa9d8a6ebe31fa4, type: 3}
     daily: {fileID: 4900000, guid: 5adb0f535a4e849a78dd95263785e7eb, type: 3}
+    meanings: {fileID: 4900000, guid: 81c51706141c741e08660ca38ef9bf3f, type: 3}
   - code: tk
     displayName: "T\xFCrkmen"
     levels: {fileID: 11400000, guid: c01ee15c6fd1a43349c6be3043c95d84, type: 2}
     words: {fileID: 4900000, guid: 5c07c5ecd1d6844429554acb24d78f93, type: 3}
     daily: {fileID: 4900000, guid: 819d6978b93e743bebace55862d48ab0, type: 3}
+    meanings: {fileID: 4900000, guid: 6bb464f2a10a3404b8c986b4c96f438d, type: 3}

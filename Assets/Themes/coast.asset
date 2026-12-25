@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: coast
   m_EditorClassIdentifier: Assembly-CSharp::ThemePalette
   key: coast
-  backdrop: {fileID: 896982520150905026, guid: 68addc298afd04274b51245fce7febd8, type: 3}
+  backdrop: {fileID: 896982520150905026, guid: b0cde00a2514e45489c995e06e38b422, type: 3}
   backdropDim: 0.15
+  banner: {fileID: 21300000, guid: be9b3d3c0efd44908948d7c0aecd2a18, type: 3}
   background: {r: 0.9019608, g: 0.94509804, b: 0.9843137, a: 1}
   text: {r: 0.047058824, g: 0.26666668, b: 0.4862745, a: 1}
   tileEmpty: {r: 1, g: 1, b: 1, a: 1}

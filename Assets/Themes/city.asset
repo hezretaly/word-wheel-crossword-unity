@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: city
   m_EditorClassIdentifier: Assembly-CSharp::ThemePalette
   key: city
-  backdrop: {fileID: -1656166294940094332, guid: d31cd939809ed461cbf64a0184772dfd, type: 3}
+  backdrop: {fileID: -1656166294940094332, guid: 02aa4732e7adc45d7be4e7ff9e2d3e5c, type: 3}
   backdropDim: 0.15
+  banner: {fileID: 21300000, guid: f512b79210eb34eb49f5d4ae058582e7, type: 3}
   background: {r: 0.93333334, g: 0.92941177, b: 0.99607843, a: 1}
   text: {r: 0.23529412, g: 0.20392157, b: 0.5372549, a: 1}
   tileEmpty: {r: 1, g: 1, b: 1, a: 1}

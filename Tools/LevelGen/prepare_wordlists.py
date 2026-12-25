@@ -33,6 +33,7 @@ import argparse
 import re
 import subprocess
 from collections import Counter
+from functools import cached_property
 from pathlib import Path
 
 from make_levels import DATA_DIR, HERE, MAX_WHEEL_LEN, MIN_LEN, normalize_word, read_word_lines
@@ -266,6 +267,27 @@ class Hunspell:
                     forms.add(norm)
         return stems, forms
 
+    @cached_property
+    def suffixes(self) -> dict[str, list[tuple[str, str, re.Pattern]]]:
+        """Added ending -> (flag, what it replaces, condition) of the suffix rules that add it."""
+        by_suffix: dict[str, list[tuple[str, str, re.Pattern]]] = {}
+        for flag, (kind, entries) in self.rules.items():
+            if kind == "SFX":
+                for strip, add, _, pattern in entries:
+                    by_suffix.setdefault(add, []).append((flag, strip, pattern))
+        return by_suffix
+
+    def stems_of(self, token: str) -> set[str]:
+        """The dictionary stems a (lowercase) word is a form of, itself included if it's one."""
+        stems = {token} if token in self.words else set()
+        for cut in range(1, len(token) + 1):
+            for flag, strip, pattern in self.suffixes.get(token[cut:], ()):
+                base = token[:cut] + strip
+                flags = self.words.get(base)
+                if flags and flag in flags and pattern.search(base):
+                    stems.add(base)
+        return stems
+
     def lemma_counts(self, token_counts: Counter[str]) -> Counter[str]:
         """Adds each corpus word's count to the dictionary stem(s) it is a form of.
 
@@ -273,22 +295,9 @@ class Hunspell:
         inflection of a word counts towards it. Words no stem explains (typos, names,
         text typed without the language's letters) are dropped.
         """
-        by_suffix: dict[str, list[tuple[str, str, re.Pattern]]] = {}
-        for flag, (kind, entries) in self.rules.items():
-            if kind == "SFX":
-                for strip, add, _, pattern in entries:
-                    by_suffix.setdefault(add, []).append((flag, strip, pattern))
-
         lemmas: Counter[str] = Counter()
         for token, n in token_counts.items():
-            stems = {token} if token in self.words else set()
-            for cut in range(1, len(token) + 1):
-                for flag, strip, pattern in by_suffix.get(token[cut:], ()):
-                    base = token[:cut] + strip
-                    flags = self.words.get(base)
-                    if flags and flag in flags and pattern.search(base):
-                        stems.add(base)
-            for stem in stems:
+            for stem in self.stems_of(token):
                 lemmas[stem] += n
         return lemmas
 

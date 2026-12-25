@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: cosmos
   m_EditorClassIdentifier: Assembly-CSharp::ThemePalette
   key: cosmos
-  backdrop: {fileID: -342957106038319679, guid: 1bd66eb6df7264220ad2323956c574a9, type: 3}
+  backdrop: {fileID: -342957106038319679, guid: 8ced762edfd834589bf7768ea986f6df, type: 3}
   backdropDim: 0
+  banner: {fileID: 21300000, guid: dbec0810793db4bee98513ec7971e4fb, type: 3}
   background: {r: 0.14901961, g: 0.12941177, b: 0.36078432, a: 1}
   text: {r: 0.93333334, g: 0.92941177, b: 0.99607843, a: 1}
   tileEmpty: {r: 0.23529412, g: 0.20392157, b: 0.5372549, a: 1}

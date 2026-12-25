@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: mountain
   m_EditorClassIdentifier: Assembly-CSharp::ThemePalette
   key: mountain
-  backdrop: {fileID: -6680556436121249758, guid: 38f531958fce84d29a3c9d225cb24872, type: 3}
+  backdrop: {fileID: -6680556436121249758, guid: 1ae081c51b4db44b4bcd10a0754166dc, type: 3}
   backdropDim: 0.15
+  banner: {fileID: 21300000, guid: bd4846b69967545718806f6d4e223c80, type: 3}
   background: {r: 0.94509804, g: 0.9372549, b: 0.9098039, a: 1}
   text: {r: 0.17254902, g: 0.17254902, b: 0.16470589, a: 1}
   tileEmpty: {r: 1, g: 1, b: 1, a: 1}

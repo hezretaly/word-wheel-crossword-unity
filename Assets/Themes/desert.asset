@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: desert
   m_EditorClassIdentifier: Assembly-CSharp::ThemePalette
   key: desert
-  backdrop: {fileID: 603645287242772497, guid: 87b58cc0d8d664602ae3117daae365eb, type: 3}
+  backdrop: {fileID: 603645287242772497, guid: 42248ad7036524767add1e729e50ccd2, type: 3}
   backdropDim: 0.15
+  banner: {fileID: 21300000, guid: e3829911f36b34de4b1b30ede3403a35, type: 3}
   background: {r: 0.98039216, g: 0.93333334, b: 0.85490197, a: 1}
   text: {r: 0.3882353, g: 0.21960784, b: 0.023529412, a: 1}
   tileEmpty: {r: 1, g: 1, b: 1, a: 1}

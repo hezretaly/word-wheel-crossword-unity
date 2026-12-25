@@ -4083,55 +4083,55 @@
    "words": [
     {
      "word": "ИСТУКАН",
-     "row": 0,
-     "col": 4,
-     "across": false
-    },
-    {
-     "word": "СУКИН",
-     "row": 1,
-     "col": 7,
-     "across": false
-    },
-    {
-     "word": "НАТИСК",
-     "row": 2,
-     "col": 2,
-     "across": false
-    },
-    {
-     "word": "УСИК",
-     "row": 3,
-     "col": 4,
-     "across": true
-    },
-    {
-     "word": "КНУТ",
-     "row": 2,
-     "col": 1,
+     "row": 7,
+     "col": 0,
      "across": true
     },
     {
      "word": "ТУНИКА",
-     "row": 0,
-     "col": 1,
+     "row": 2,
+     "col": 5,
+     "across": false
+    },
+    {
+     "word": "САТИН",
+     "row": 2,
+     "col": 3,
      "across": true
     },
     {
      "word": "САНКИ",
-     "row": 6,
+     "row": 0,
      "col": 2,
      "across": true
     },
     {
      "word": "АНТИК",
-     "row": 4,
+     "row": 1,
+     "col": 7,
+     "across": false
+    },
+    {
+     "word": "АИСТ",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "КНУТ",
+     "row": 3,
      "col": 0,
      "across": true
     },
     {
-     "word": "САТИН",
-     "row": 3,
+     "word": "НАТИСК",
+     "row": 5,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "УСИК",
+     "row": 0,
      "col": 0,
      "across": false
     }

@@ -1,0 +1,133 @@
+# Irregular forms for make_meanings.py (WNdb-3.0 has no exception lists): part of speech, base form, its forms.
+noun man men
+noun woman women
+noun child children
+noun foot feet
+noun tooth teeth
+noun goose geese
+noun mouse mice
+noun louse lice
+noun ox oxen
+noun die dice
+noun leaf leaves
+noun loaf loaves
+noun half halves
+noun calf calves
+noun knife knives
+noun life lives
+noun wife wives
+noun wolf wolves
+noun shelf shelves
+noun self selves
+noun elf elves
+noun thief thieves
+noun scarf scarves
+noun hoof hooves
+noun penny pence
+verb be am is are was were been being
+verb have has had
+verb do does did done
+verb go goes went gone
+verb say said
+verb get got gotten
+verb make made
+verb know knew known
+verb think thought
+verb take took taken
+verb see saw seen
+verb come came
+verb give gave given
+verb find found
+verb tell told
+verb feel felt
+verb leave left
+verb keep kept
+verb begin began begun
+verb show shown
+verb hear heard
+verb run ran
+verb hold held
+verb bring brought
+verb write wrote written
+verb sit sat
+verb stand stood
+verb lose lost
+verb pay paid
+verb meet met
+verb lead led
+verb grow grew grown
+verb speak spoke spoken
+verb spend spent
+verb win won
+verb teach taught
+verb buy bought
+verb send sent
+verb build built
+verb fall fell fallen
+verb sell sold
+verb break broke broken
+verb drive drove driven
+verb wear wore worn
+verb eat ate eaten
+verb draw drew drawn
+verb fly flew flown
+verb sleep slept
+verb rise rose risen
+verb throw threw thrown
+verb catch caught
+verb seek sought
+verb deal dealt
+verb bear bore borne born
+verb tear tore torn
+verb swear swore sworn
+verb sing sang sung
+verb ring rang rung
+verb sink sank sunk
+verb drink drank drunk
+verb swim swam swum
+verb shine shone
+verb shoot shot
+verb lie lay lain
+verb lay laid
+verb ride rode ridden
+verb hide hid hidden
+verb bite bit bitten
+verb slide slid
+verb feed fed
+verb bleed bled
+verb breed bred
+verb flee fled
+verb fight fought
+verb bind bound
+verb wind wound
+verb grind ground
+verb hang hung
+verb dig dug
+verb stick stuck
+verb strike struck
+verb swing swung
+verb spin spun
+verb sting stung
+verb steal stole stolen
+verb freeze froze frozen
+verb choose chose chosen
+verb wake woke woken
+verb weave wove woven
+verb shake shook shaken
+verb blow blew blown
+verb bend bent
+verb lend lent
+verb mean meant
+verb weep wept
+verb sweep swept
+verb creep crept
+verb kneel knelt
+verb light lit
+verb spit spat
+verb tread trod
+verb arise arose arisen
+verb dream dreamt
+verb learn learnt
+verb burn burnt
+adj good better best
+adj bad worse worst

@@ -1929,44 +1929,44 @@
     {
      "word": "ÝAKDYR",
      "row": 0,
-     "col": 3,
-     "across": false
-    },
-    {
-     "word": "ADYK",
-     "row": 0,
-     "col": 5,
-     "across": false
-    },
-    {
-     "word": "YRAK",
-     "row": 0,
-     "col": 7,
-     "across": false
-    },
-    {
-     "word": "ÝARYK",
-     "row": 5,
      "col": 1,
-     "across": true
+     "across": false
     },
     {
      "word": "ARYK",
-     "row": 2,
+     "row": 5,
      "col": 0,
      "across": true
     },
     {
      "word": "AKDYR",
-     "row": 1,
-     "col": 3,
+     "row": 0,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "DAÝY",
+     "row": 2,
+     "col": 4,
      "across": true
     },
     {
+     "word": "YRAK",
+     "row": 2,
+     "col": 7,
+     "across": false
+    },
+    {
      "word": "DARY",
+     "row": 3,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "ÝARYK",
      "row": 1,
      "col": 0,
-     "across": false
+     "across": true
     }
    ]
   },
@@ -3405,57 +3405,57 @@
    "words": [
     {
      "word": "GORHANA",
-     "row": 7,
-     "col": 1,
-     "across": true
-    },
-    {
-     "word": "GANHOR",
-     "row": 2,
-     "col": 3,
+     "row": 1,
+     "col": 7,
      "across": false
-    },
-    {
-     "word": "ARAN",
-     "row": 0,
-     "col": 6,
-     "across": false
-    },
-    {
-     "word": "GARAN",
-     "row": 2,
-     "col": 3,
-     "across": true
     },
     {
      "word": "GARNA",
      "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "GAHAR",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ARAN",
+     "row": 6,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "GON",
+     "row": 7,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "NAHAR",
+     "row": 3,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "GANHOR",
+     "row": 3,
      "col": 2,
      "across": true
     },
     {
      "word": "ANHA",
+     "row": 0,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "GARAN",
      "row": 3,
-     "col": 0,
-     "across": true
-    },
-    {
-     "word": "GON",
-     "row": 1,
-     "col": 1,
+     "col": 2,
      "across": false
-    },
-    {
-     "word": "ARGA",
-     "row": 4,
-     "col": 5,
-     "across": false
-    },
-    {
-     "word": "GAHAR",
-     "row": 5,
-     "col": 1,
-     "across": true
     }
    ]
   },
@@ -4438,63 +4438,63 @@
    "words": [
     {
      "word": "GABADYL",
-     "row": 0,
+     "row": 1,
      "col": 5,
      "across": false
     },
     {
-     "word": "ABDAL",
-     "row": 4,
+     "word": "ADAGLY",
+     "row": 7,
+     "col": 1,
+     "across": true
+    },
+    {
+     "word": "DAGA",
+     "row": 1,
      "col": 3,
      "across": true
     },
     {
-     "word": "GABAL",
-     "row": 3,
+     "word": "ADAG",
+     "row": 0,
      "col": 3,
      "across": false
     },
     {
-     "word": "GADA",
-     "row": 0,
+     "word": "BADA",
+     "row": 2,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "BAGLY",
+     "row": 2,
      "col": 0,
      "across": false
     },
     {
      "word": "BALA",
      "row": 0,
-     "col": 2,
-     "across": false
-    },
-    {
-     "word": "ADAGLY",
-     "row": 6,
-     "col": 1,
-     "across": true
-    },
-    {
-     "word": "ADAG",
-     "row": 3,
      "col": 0,
      "across": true
     },
     {
-     "word": "BADA",
-     "row": 1,
-     "col": 4,
+     "word": "GYL",
+     "row": 4,
+     "col": 0,
      "across": true
     },
     {
-     "word": "DAGA",
+     "word": "GABAL",
      "row": 3,
-     "col": 1,
-     "across": false
+     "col": 3,
+     "across": true
     },
     {
-     "word": "BADAL",
-     "row": 0,
-     "col": 7,
-     "across": false
+     "word": "ABDAL",
+     "row": 5,
+     "col": 3,
+     "across": true
     }
    ]
   },

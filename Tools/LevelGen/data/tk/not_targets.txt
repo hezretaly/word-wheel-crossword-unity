@@ -14,3 +14,6 @@ ermeni
 gruzin
 ýapon
 owgan
+# Real but too rare to have to guess.
+arga
+badal

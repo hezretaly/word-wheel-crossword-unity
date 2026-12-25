@@ -32,6 +32,13 @@ public class DailyState
 }
 
 [Serializable]
+public class LanguageWords
+{
+    public string code;
+    public List<string> words = new List<string>(); // upper case, in the order found
+}
+
+[Serializable]
 public class ProgressData
 {
     public const int StartingCoins = 100;
@@ -47,6 +54,8 @@ public class ProgressData
     public WheelState wheel = new WheelState();
     public DailyState daily = new DailyState();
     public List<LevelProgress> levels = new List<LevelProgress>();
+    public List<LanguageWords> collection = new List<LanguageWords>(); // every word ever found (WordCollection)
+    public bool earlierWordsCollected; // words from before the collection existed were added
 }
 
 /// <summary>
@@ -88,6 +97,21 @@ public static partial class ProgressStore
     public static DailyState Daily
     {
         get { Load(); return data.daily; }
+    }
+
+    /// <summary>The words found in a language, for WordCollection. Call Save after changing it.</summary>
+    public static List<string> WordsOf(string languageCode)
+    {
+        Load();
+        LanguageWords entry = data.collection.Find(c => c.code == languageCode);
+        if (entry == null) data.collection.Add(entry = new LanguageWords { code = languageCode });
+        return entry.words;
+    }
+
+    public static bool EarlierWordsCollected
+    {
+        get { Load(); return data.earlierWordsCollected; }
+        set { Load(); data.earlierWordsCollected = value; }
     }
 
     /// <summary>Levels completed in any language (daily puzzles don't count).</summary>
@@ -169,6 +193,8 @@ public static partial class ProgressStore
         data.wheel.lastDailySpin ??= "";
         data.daily ??= new DailyState();
         data.daily.doneDays ??= new List<string>();
+        data.collection ??= new List<LanguageWords>();
+        foreach (LanguageWords entry in data.collection) entry.words ??= new List<string>();
         foreach (LevelProgress level in data.levels)
         {
             level.foundWords ??= new List<string>();

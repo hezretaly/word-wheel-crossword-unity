@@ -146,7 +146,7 @@ MonoBehaviour:
   m_text: A
   m_TextDirection: 0
   m_fontAsset: {fileID: 11400000, guid: 9365df93fc98945969da4a69c2e6003f, type: 2}
-  m_sharedMaterial: {fileID: 6143174361164523258, guid: 9365df93fc98945969da4a69c2e6003f, type: 2}
+  m_sharedMaterial: {fileID: 4770085580817434367, guid: 9365df93fc98945969da4a69c2e6003f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []

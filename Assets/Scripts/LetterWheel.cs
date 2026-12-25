@@ -163,6 +163,21 @@ public class LetterWheel : MonoBehaviour, IPointerDownHandler, IDragHandler, IPo
         StartCoroutine(SlideRoutine(fromAngles));
     }
 
+    /// <summary>World positions of the letters that spell word, in order (empty if the wheel can't spell it).</summary>
+    public List<Vector3> PositionsOf(string word)
+    {
+        var positions = new List<Vector3>();
+        var used = new HashSet<Node>();
+        foreach (char letter in word)
+        {
+            Node node = nodes.Find(n => n.Letter == letter && !used.Contains(n));
+            if (node == null) return new List<Vector3>();
+            used.Add(node);
+            positions.Add(node.Rect.position);
+        }
+        return positions;
+    }
+
     // ---------- Pointer events (work for mouse and touch) ----------
 
     public void OnPointerDown(PointerEventData eventData)

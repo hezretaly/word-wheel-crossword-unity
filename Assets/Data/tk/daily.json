@@ -2065,27 +2065,9 @@
      "across": true
     },
     {
-     "word": "DAGA",
-     "row": 0,
-     "col": 4,
-     "across": true
-    },
-    {
-     "word": "AGDAR",
-     "row": 0,
-     "col": 2,
-     "across": false
-    },
-    {
      "word": "AGTAR",
      "row": 0,
      "col": 7,
-     "across": false
-    },
-    {
-     "word": "GADA",
-     "row": 2,
-     "col": 0,
      "across": false
     },
     {
@@ -2095,10 +2077,28 @@
      "across": false
     },
     {
+     "word": "ADA",
+     "row": 0,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "DAGA",
+     "row": 0,
+     "col": 4,
+     "across": true
+    },
+    {
      "word": "DARGA",
      "row": 4,
      "col": 0,
      "across": true
+    },
+    {
+     "word": "AGDAR",
+     "row": 0,
+     "col": 2,
+     "across": false
     }
    ]
   },
@@ -4240,37 +4240,31 @@
     {
      "word": "GAHAR",
      "row": 0,
-     "col": 3,
-     "across": false
-    },
-    {
-     "word": "AGAR",
-     "row": 4,
-     "col": 0,
-     "across": true
-    },
-    {
-     "word": "HAR",
-     "row": 0,
-     "col": 1,
+     "col": 4,
      "across": false
     },
     {
      "word": "GAR",
      "row": 0,
-     "col": 3,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "AGAR",
+     "row": 1,
+     "col": 2,
      "across": true
     },
     {
-     "word": "GARA",
-     "row": 1,
+     "word": "HAR",
+     "row": 2,
      "col": 0,
      "across": true
     },
     {
-     "word": "ARGA",
-     "row": 3,
-     "col": 3,
+     "word": "GARA",
+     "row": 4,
+     "col": 2,
      "across": true
     }
    ]
@@ -6177,39 +6171,39 @@
    "words": [
     {
      "word": "AGDAR",
-     "row": 1,
-     "col": 2,
-     "across": true
-    },
-    {
-     "word": "DAGA",
-     "row": 0,
-     "col": 5,
-     "across": false
-    },
-    {
-     "word": "DAR",
-     "row": 0,
+     "row": 4,
      "col": 0,
-     "across": false
-    },
-    {
-     "word": "GADA",
-     "row": 0,
-     "col": 2,
-     "across": false
+     "across": true
     },
     {
      "word": "DARGA",
-     "row": 3,
-     "col": 1,
-     "across": true
+     "row": 0,
+     "col": 0,
+     "across": false
     },
     {
      "word": "DAG",
      "row": 0,
      "col": 0,
      "across": true
+    },
+    {
+     "word": "ADAG",
+     "row": 2,
+     "col": 3,
+     "across": true
+    },
+    {
+     "word": "DAGA",
+     "row": 1,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "DAR",
+     "row": 1,
+     "col": 5,
+     "across": false
     }
    ]
   },
@@ -7699,55 +7693,55 @@
     {
      "word": "DAGYNYK",
      "row": 0,
-     "col": 5,
-     "across": false
-    },
-    {
-     "word": "DYN",
-     "row": 4,
-     "col": 3,
-     "across": true
-    },
-    {
-     "word": "DAKYN",
-     "row": 2,
-     "col": 1,
-     "across": false
-    },
-    {
-     "word": "AGDYK",
-     "row": 2,
-     "col": 3,
+     "col": 2,
      "across": false
     },
     {
      "word": "ANYK",
+     "row": 3,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "DAN",
+     "row": 4,
+     "col": 4,
+     "across": true
+    },
+    {
+     "word": "DAKYN",
      "row": 6,
      "col": 0,
      "across": true
     },
     {
-     "word": "KYN",
-     "row": 6,
-     "col": 5,
-     "across": true
-    },
-    {
      "word": "AKGYN",
      "row": 2,
-     "col": 3,
+     "col": 0,
      "across": true
     },
     {
-     "word": "DAN",
-     "row": 4,
-     "col": 7,
+     "word": "AGY",
+     "row": 2,
+     "col": 0,
      "across": false
     },
     {
-     "word": "ADYK",
+     "word": "DYN",
+     "row": 4,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "KYN",
      "row": 0,
      "col": 4,
+     "across": false
+    },
+    {
+     "word": "AGDYK",
+     "row": 0,
+     "col": 0,
      "across": true
     }
    ]
@@ -10875,50 +10869,50 @@
    "words": [
     {
      "word": "AGDARYL",
-     "row": 0,
-     "col": 2,
-     "across": false
-    },
-    {
-     "word": "DAGA",
-     "row": 2,
-     "col": 0,
-     "across": false
-    },
-    {
-     "word": "AGDAR",
-     "row": 1,
-     "col": 5,
-     "across": false
-    },
-    {
-     "word": "GYRALA",
-     "row": 4,
-     "col": 0,
+     "row": 5,
+     "col": 1,
      "across": true
     },
     {
      "word": "ALAR",
      "row": 0,
-     "col": 0,
-     "across": true
+     "col": 4,
+     "across": false
     },
     {
-     "word": "GADA",
-     "row": 1,
+     "word": "GARA",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ALGY",
+     "row": 2,
      "col": 4,
      "across": true
     },
     {
-     "word": "AGAR",
+     "word": "GYRALA",
      "row": 1,
      "col": 7,
      "across": false
     },
     {
-     "word": "ALGY",
-     "row": 6,
-     "col": 1,
+     "word": "DAGA",
+     "row": 3,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "AGAR",
+     "row": 0,
+     "col": 2,
+     "across": true
+    },
+    {
+     "word": "AGDAR",
+     "row": 3,
+     "col": 0,
      "across": true
     }
    ]

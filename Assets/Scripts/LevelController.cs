@@ -36,10 +36,12 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
     [SerializeField] private HintButton pickHint;
     [SerializeField] private LevelCompletePanel completePanel;
     [SerializeField] private WheelPanel wheelPanel;
+    [SerializeField] private MeaningSheet meaningSheet;
+    [SerializeField] private Tutorial tutorial;
 
     [Header("Hints")]
-    [SerializeField] private int coinsPerBonusWord = 20; // only on a level's first playthrough
-    [SerializeField] private int paidBonusWords = 5;     // per playthrough; later ones still count, for no coins
+    [SerializeField] private int coinsPerBonusWord = 5;  // only on a level's first playthrough
+    [SerializeField] private int paidBonusWords = 10;    // per playthrough; later ones still count, for no coins
     [SerializeField] private int randomHintCost = 50;
     [SerializeField] private int pickHintCost = 100;
     [SerializeField] private Color pickModeColor = new Color(1f, 0.82f, 0.35f);
@@ -57,6 +59,14 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
     private bool completing;
     private bool firstCompletion; // not a replay: finishing a world's last level gets the World complete card
     private int lastWordLength; // to tell a new letter from a backtrack on the wheel
+    private string languageCode;
+    private WordPlacement[] placements;
+    private TextAsset meaningsFile;
+    private Meanings meanings;
+    // Read on first use: most levels are played without it.
+    private Meanings LevelMeanings => meanings ??= new Meanings(meaningsFile != null ? meaningsFile.text : null, dictionary);
+    private int meaningCell = -1; // the tile last tapped for a meaning, and how often in a row
+    private int meaningTurn;
     private int shownCoins;     // what the counter shows while it counts to the real balance
     private Coroutine coinCount;
 
@@ -66,6 +76,8 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         wheel.WordSubmitted += OnWordSubmitted;
         board.CellTapped += OnCellTapped;
         wheelPanel.Closed += OnWheelClosed;
+        bonusPanel.WordTapped += ShowMeaning;
+        tutorial.FreeHintGiven += UpdateHintButtons;
 
         LanguageCatalog.Language language = languages.Current;
         catalog = language.levels;
@@ -80,6 +92,9 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         ThemePalette palette = theme.ApplyForLevel(levelIndex); // before anything reads the colours
         levelTitle.text = dailyDay != null ? Strings.Get("daily_title") : $"{palette.DisplayName} · {levelIndex + 1}";
 
+        languageCode = language.code;
+        meaningsFile = language.meanings;
+        placements = level.words;
         layout = new CrosswordLayout(level.words);
         targets = new WordTargets(level.words.Select(w => w.word));
         // Bonus words are off for a language without a word list.
@@ -93,6 +108,8 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         progress = ProgressStore.GetOrCreate(level);
         if (dailyDay != null) ProgressStore.ForgetOtherDailies(level);
         firstCompletion = !progress.completed;
+        // Found before an update stopped accepting them.
+        if (dictionary.Count > 0) progress.bonusWords.RemoveAll(word => !dictionary.Contains(word));
         foreach (string found in progress.foundWords)
         {
             if (targets.Submit(found, out int index) != WordTargets.Result.Found) continue;
@@ -109,6 +126,9 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         UpdateCoinText();
         UpdateHintButtons();
 
+        if (dailyDay == null && firstCompletion && !targets.AllFound)
+            tutorial.Begin(levelIndex, Enumerable.Range(0, targets.Words.Count).Where(i => !targets.IsFound(i)).Select(i => targets.Words[i]).First(), pickHintCost);
+
         // Only possible if the app closed during the celebration.
         if (targets.AllFound) StartCoroutine(CompleteRoutine());
     }
@@ -124,6 +144,8 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         }
         if (board != null) board.CellTapped -= OnCellTapped;
         if (wheelPanel != null) wheelPanel.Closed -= OnWheelClosed;
+        if (bonusPanel != null) bonusPanel.WordTapped -= ShowMeaning;
+        if (tutorial != null) tutorial.FreeHintGiven -= UpdateHintButtons;
     }
 
     private void OnWordChanged(string word)
@@ -133,6 +155,7 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
             lastWordLength = 0;
             return;
         }
+        tutorial.Touched();
         if (picking) CancelPick();     // starting a swipe leaves tap mode
         pill.SetWord(word);
 
@@ -192,11 +215,13 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         {
             int coins = BonusCoins;
             progress.bonusWords.Add(word);
+            WordCollection.Add(languageCode, word);
             AudioManager.Play(Sound.BonusWord);
             Haptics.Light();
             ProgressStore.Coins += coins;
             ProgressStore.Save();
             pill.FlyTo((RectTransform)bonusButton.transform); // the word goes into the star
+            tutorial.BonusFound();
             StartCoroutine(BonusArrives(progress.bonusWords.Count, coins));
         }
     }
@@ -219,7 +244,9 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
     private void MarkFound(int index, IReadOnlyList<Vector3> from)
     {
         progress.foundWords.Add(targets.Words[index]);
+        WordCollection.Add(languageCode, targets.Words[index]);
         foreach (int c in layout.CellsOf(index)) cellShown[c] = true;
+        tutorial.WordFound();
         AudioManager.Play(Sound.WordFound);
         board.Reveal(index, from, () =>
         {
@@ -279,7 +306,11 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
 
     private void OnCellTapped(int cell)
     {
-        if (!picking) return;
+        if (!picking)
+        {
+            ShowMeaningAt(cell);
+            return;
+        }
         if (cellShown[cell])
         {
             pill.ShowMessage(Strings.Get("pick_empty"));
@@ -288,6 +319,31 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
         }
         CancelPick();
         RevealCell(cell, pick: true);
+    }
+
+    // ---------- Meanings ----------
+
+    // Tapping a found word shows its meaning. Where two found words cross, the first tap shows
+    // the across word and tapping the same tile again the down one.
+    private void ShowMeaningAt(int cell)
+    {
+        if (completing) return;
+        List<int> words = Enumerable.Range(0, targets.Words.Count)
+            .Where(i => targets.IsFound(i) && layout.CellsOf(i).Contains(cell))
+            .OrderBy(i => placements[i].across ? 0 : 1).ToList();
+        if (words.Count == 0) return;
+        meaningTurn = cell == meaningCell ? meaningTurn + 1 : 0;
+        meaningCell = cell;
+        int word = words[meaningTurn % words.Count];
+        board.Pulse(word);
+        ShowMeaning(targets.Words[word]);
+    }
+
+    private void ShowMeaning(string word)
+    {
+        tutorial.Touched();
+        AudioManager.Play(Sound.Tap);
+        meaningSheet.Show(word, LevelMeanings.Find(word));
     }
 
     private void CancelPick()
@@ -325,6 +381,7 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
     {
         if (completing) yield break; // two reveals can finish after the last word is found
         completing = true;
+        tutorial.End();
         if (picking) CancelPick();
         wheel.enabled = false; // disabled components stop receiving pointer events
 
@@ -388,6 +445,7 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
     public void Back()
     {
         if (wheelPanel.gameObject.activeSelf) wheelPanel.OnDimmerClicked();
+        else if (meaningSheet.gameObject.activeSelf) meaningSheet.Hide();
         else if (bonusPanel.gameObject.activeSelf) bonusPanel.Hide();
         else if (pauseMenu.gameObject.activeSelf) pauseMenu.OnResumeClicked();
         else if (completing) return; // the complete card's buttons decide where to go
@@ -406,12 +464,14 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
     /// <summary>Opens the list of bonus words found in this level.</summary>
     public void OnBonusClicked()
     {
+        tutorial.Touched();
         if (picking) CancelPick();
-        bonusPanel.Show(progress.bonusWords, progress.completed ? 0 : coinsPerBonusWord, paidBonusWords, progress.completed);
+        bonusPanel.Show(progress.bonusWords, LevelMeanings, progress.completed ? 0 : coinsPerBonusWord, paidBonusWords, progress.completed);
     }
 
     public void OnShuffleClicked()
     {
+        tutorial.Touched();
         wheel.Shuffle();
         AudioManager.Play(Sound.Shuffle);
         Haptics.Light();
@@ -421,6 +481,7 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
     public void OnRandomHintClicked()
     {
         if (completing) return;
+        tutorial.Touched();
         if (picking) CancelPick();
         if (!CanUse(pick: false)) return;
 
@@ -432,6 +493,7 @@ public class LevelController : MonoBehaviour, IThemed, IBackHandler
     public void OnPickHintClicked()
     {
         if (completing) return;
+        tutorial.Touched();
         if (picking)
         {
             CancelPick();

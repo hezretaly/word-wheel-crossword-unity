@@ -16,6 +16,7 @@ public class LanguageCatalog : ScriptableObject
         public LevelCatalog levels;
         public TextAsset words;    // bonus words, one per line
         public TextAsset daily;    // the daily-puzzle pool (daily.json), or null
+        public TextAsset meanings; // word meanings (meanings.txt), or null
     }
 
     public Language[] languages = new Language[0];

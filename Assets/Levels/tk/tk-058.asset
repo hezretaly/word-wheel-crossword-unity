@@ -16,29 +16,29 @@ MonoBehaviour:
   words:
   - word: "\xDDAKDYR"
     row: 0
-    col: 3
-    across: 0
-  - word: ADYK
-    row: 0
-    col: 5
-    across: 0
-  - word: YRAK
-    row: 0
-    col: 7
-    across: 0
-  - word: "\xDDARYK"
-    row: 5
     col: 1
-    across: 1
+    across: 0
   - word: ARYK
-    row: 2
+    row: 5
     col: 0
     across: 1
   - word: AKDYR
-    row: 1
-    col: 3
+    row: 0
+    col: 4
+    across: 0
+  - word: "DA\xDDY"
+    row: 2
+    col: 4
     across: 1
+  - word: YRAK
+    row: 2
+    col: 7
+    across: 0
   - word: DARY
+    row: 3
+    col: 1
+    across: 1
+  - word: "\xDDARYK"
     row: 1
     col: 0
-    across: 0
+    across: 1

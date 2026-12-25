@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: garden
   m_EditorClassIdentifier: Assembly-CSharp::ThemePalette
   key: garden
-  backdrop: {fileID: 5435936245034971430, guid: 84477748c029f47dabc59e0e7e67e811, type: 3}
+  backdrop: {fileID: 5435936245034971430, guid: 790c1365dfbe44ec8adc747d3d49a83b, type: 3}
   backdropDim: 0.15
+  banner: {fileID: 21300000, guid: 6bebe7a397f7745bc959aa9a9aa5efe4, type: 3}
   background: {r: 0.88235295, g: 0.9607843, b: 0.93333334, a: 1}
   text: {r: 0.03137255, g: 0.3137255, b: 0.25490198, a: 1}
   tileEmpty: {r: 1, g: 1, b: 1, a: 1}

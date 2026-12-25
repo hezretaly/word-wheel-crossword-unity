@@ -104,6 +104,7 @@ public partial class SettingsPanel : MonoBehaviour
     public void OnResetConfirmed()
     {
         ProgressStore.DeleteAll(); // levels and coins; language and sound settings stay
+        Tutorial.Forget();         // a fresh start shows the tips again
         SceneFader.Load(GameSession.MenuScene);
     }
 }

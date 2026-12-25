@@ -15,38 +15,38 @@ MonoBehaviour:
   letters: "\u041D\u0421\u0423\u0422\u041A\u0418\u0410"
   words:
   - word: "\u0418\u0421\u0422\u0423\u041A\u0410\u041D"
-    row: 0
-    col: 4
-    across: 0
-  - word: "\u0421\u0423\u041A\u0418\u041D"
-    row: 1
-    col: 7
-    across: 0
-  - word: "\u041D\u0410\u0422\u0418\u0421\u041A"
-    row: 2
-    col: 2
-    across: 0
-  - word: "\u0423\u0421\u0418\u041A"
-    row: 3
-    col: 4
-    across: 1
-  - word: "\u041A\u041D\u0423\u0422"
-    row: 2
-    col: 1
+    row: 7
+    col: 0
     across: 1
   - word: "\u0422\u0423\u041D\u0418\u041A\u0410"
-    row: 0
-    col: 1
+    row: 2
+    col: 5
+    across: 0
+  - word: "\u0421\u0410\u0422\u0418\u041D"
+    row: 2
+    col: 3
     across: 1
   - word: "\u0421\u0410\u041D\u041A\u0418"
-    row: 6
+    row: 0
     col: 2
     across: 1
   - word: "\u0410\u041D\u0422\u0418\u041A"
-    row: 4
+    row: 1
+    col: 7
+    across: 0
+  - word: "\u0410\u0418\u0421\u0422"
+    row: 0
+    col: 3
+    across: 0
+  - word: "\u041A\u041D\u0423\u0422"
+    row: 3
     col: 0
     across: 1
-  - word: "\u0421\u0410\u0422\u0418\u041D"
-    row: 3
+  - word: "\u041D\u0410\u0422\u0418\u0421\u041A"
+    row: 5
+    col: 2
+    across: 1
+  - word: "\u0423\u0421\u0418\u041A"
+    row: 0
     col: 0
     across: 0

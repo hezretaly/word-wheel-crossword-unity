@@ -1,0 +1,237 @@
+# Hand-written meanings, winning over WordNet: WORD, part of speech, base form, language, definition (tab-separated).
+RUNT	n			the smallest and weakest animal of a litter
+RUNTS	n	runt		the smallest and weakest animal of a litter
+SHRIMP	n			a small sea animal with a long tail and ten legs, often eaten as food
+LOCO	adj			crazy
+PETER	v			to become smaller or weaker little by little and stop (peter out)
+PETERS	v	peter		to become smaller or weaker little by little and stop (peter out)
+POM	n			a Pomeranian, a small dog with long thick hair
+POMS	n	pom		a Pomeranian, a small dog with long thick hair
+SADE	n			a letter of the Hebrew alphabet
+SADES	n	sade		a letter of the Hebrew alphabet
+DIKE	n			a long wall built to hold back water
+DIKES	n	dike		a long wall built to hold back water
+NOTE	n			a short piece of writing that helps you remember something
+AND	conj			used to join words or parts of a sentence
+THE	part			used before a noun when it is clear which one is meant
+OUR	pron			belonging to us
+HER	pron			belonging to a woman or girl already mentioned
+HERS	pron			the one belonging to her
+SHE	pron			the woman or girl already mentioned
+THESE	pron	this		the ones here
+THEE	pron			an old word for "you"
+ONTO	prep			to a place on the surface of something
+NOR	conj			and not either (used after "neither")
+AMEN	int			said at the end of a prayer to show agreement
+AYE	int			an old or Scottish word for "yes"
+ELSE	adv			other, or in addition
+MEGA	adj			very big
+ARE	v	be		used with "you", "we" and "they" to say what someone or something is like
+YOU	pron			the person or people being spoken to
+THAT	pron			the one over there, or the one already mentioned
+WHAT	pron			which thing or things
+THIS	pron			the one here, or the one just mentioned
+FOR	prep			meant to help, or to be given to
+WITH	prep			together; using
+HIM	pron	he		the man or boy already mentioned
+HOW	adv			in what way
+FROM	prep			starting at; given or sent by
+THEM	pron	they		the people or things already mentioned
+HEY	int			said to get attention or to greet someone
+COULD	v	can		was able to
+INTO	prep			to the inside of
+THEIR	pron	they		belonging to them
+THEIRS	pron	they		the one or ones belonging to them
+THAN	conj			used to compare two things
+SINCE	prep			from a time in the past until now
+YEP	int			yes (informal)
+OUGHT	v			used to say what is right or sensible to do
+UGH	int			a sound of disgust
+NOPE	int			no (informal)
+GOSH	int			said when surprised
+PER	prep			for each
+MEDIA	n			newspapers, television, radio and the internet
+THY	pron			your (old-fashioned)
+THINE	pron			yours (old-fashioned)
+HECK	int			said to show mild annoyance or surprise
+OOPS	int			said after a small mistake
+VIA	prep			by way of
+UNTO	prep			to (old-fashioned)
+DANG	int			said when annoyed (mild)
+WHILST	conj			while
+TONG	v			to hold or lift with tongs
+LEGIT	adj			legal or genuine (informal)
+LIRE	n	lira		money once used in Italy
+CUTIE	n			a cute or attractive person
+BAH	int			said to show contempt
+BING	int			the sound of a small bell
+ERE	prep			before (old-fashioned)
+HOLT	n			the den of an otter
+POOH	int			said to show scorn or at a bad smell
+LEST	conj			to avoid the risk that
+BIO	n			a short account of someone's life
+LOBO	n			a grey wolf
+NOIR	n			a dark, gloomy style of crime film or story
+FEST	n			a festival or large gathering
+RAH	int			a cheer
+BAE	n			a boyfriend or girlfriend (informal)
+BUB	n			a friendly name for a boy or man (informal)
+FAM	n			family or close friends (informal)
+AMID	prep			in the middle of
+PHASER	n			a device that adds a sweeping effect to sound
+SPILT	v	spill		let liquid run out by accident
+NITRO	n			nitroglycerin, or a fuel for racing cars
+DEVA	n			a god in Hinduism and Buddhism
+DEVAS	n	deva		gods in Hinduism and Buddhism
+FRO	adv			back, as in "to and fro"
+GRR	int			a growl of anger
+SPED	v	speed		moved very fast
+LEAPT	v	leap		jumped high or far
+LEANT	v	lean		rested at an angle
+KOI	n			a colourful ornamental carp
+SANS	prep			without
+HOLM	n			a small island, usually in a river
+FIE	int			said to show disapproval (old-fashioned)
+DRAT	int			said when annoyed (mild)
+TWAS	v			it was (short form, in poems)
+POLY	n			polyester, or a polytechnic (informal)
+RANCHO	n			a ranch in Spanish America
+PROMO	n			a short advertisement
+CIRCA	prep			about, used with dates
+PLED	v	plead		begged, or answered a charge in court
+ORC	n			a goblin-like monster in fantasy stories
+ORCS	n	orc		goblin-like monsters in fantasy stories
+MAGE	n			a wizard
+BALLER	n			a basketball player (informal)
+CIG	n			a cigarette (informal)
+HORA	n			a circle dance of Israel and Romania
+DOSA	n			a thin, crisp Indian pancake
+COED	adj			for both men and women
+COEDS	n	coed		female students at a mixed college
+ECO	adj			good for the environment
+INBOX	n			where new messages arrive
+OHO	int			said in surprise or triumph
+TELE	n			television (informal)
+CARER	n			someone who looks after an ill or old person
+NORI	n			dried seaweed used to wrap sushi
+LUNE	n			a crescent shape
+REGS	n			regulations (informal)
+EGAD	int			said in surprise (old-fashioned)
+SAYER	n			someone who says something
+DUPER	adj			very good, as in "super-duper"
+FLAM	n			a drumbeat of two quick strokes
+REDID	v	redo		did again
+STRODE	v	stride		walked with long steps
+CACTI	n	cactus		spiny desert plants
+SYNE	adv			since, as in "auld lang syne" (Scottish)
+FORA	n	forum		places for public discussion
+NEATH	prep			beneath (in poems)
+SHEA	n			an African tree whose nuts give a rich butter
+TORO	n			fatty tuna belly, used in sushi
+WITTER	v			to chatter about unimportant things
+ALIT	v	alight		landed or got down
+AIDER	n			someone who helps
+ANKH	n			an Egyptian cross with a loop at the top
+ANKHS	n	ankh		Egyptian crosses with a loop at the top
+ARCHON	n			a ruler in ancient Athens
+ARTEL	n			a workers' cooperative in old Russia
+ATRIA	n	atrium		open central halls; upper chambers of the heart
+AYES	n	aye		votes in favour
+BAILER	n			a scoop for emptying water from a boat
+BALER	n			a machine that packs hay into bales
+BEAKY	adj			having a large nose or beak
+BELY	v			to give a false idea of
+BLUET	n			a small plant with blue flowers
+BOHO	adj			bohemian in style (informal)
+BRUME	n			mist or fog
+CEP	n			an edible brown mushroom
+CEPS	n	cep		edible brown mushrooms
+CITER	n			someone who quotes a source
+COHEIR	n			someone who inherits jointly with others
+COSTER	n			a street seller of fruit and vegetables
+DAP	n			a friendly greeting with the fists or hands
+DARER	n			someone who dares
+DEVS	n			software developers (informal)
+DICTA	n	dictum		formal statements or sayings
+DONATOR	n			someone who gives to a cause
+EASTING	n			a distance measured towards the east
+EAVE	n			the edge of a roof that sticks out
+ENGRAIN	v			to fix a habit or belief firmly
+ESTOP	v			to prevent by a rule of law
+FADER	n			a sliding control for sound or light
+FID	n			a pointed pin for opening strands of rope
+FIRMAN	n			an order from an Eastern ruler
+GENERA	n	genus		groups of related species
+GOBO	n			a screen that shapes light from a lamp
+IBID	adv			in the same book or place as before
+IMAGER	n			a device that records images
+INGLE	n			a fire burning in a hearth
+JAPER	n			someone who jokes
+KARST	n			limestone land with caves and sinkholes
+KERF	n			the slit made by a saw
+LEET	n			a spelling style that swaps letters for numbers
+LOCI	n	locus		particular places or positions
+LORIS	n			a small, slow, big-eyed primate of Asia
+LORN	adj			lonely and abandoned
+LYSE	v			to break open a cell
+MOPER	n			someone who mopes
+MOTTE	n			the mound a castle was built on
+NARES	n			the nostrils
+NONET	n			a group of nine musicians
+NOTER	n			someone who takes notes
+OBOL	n			a coin of ancient Greece
+OBOLS	n	obol		coins of ancient Greece
+ODORANT	n			a substance that has a smell
+OLIO	n			a mixture or medley
+OVA	n	ovum		egg cells
+PAREN	n			a round bracket
+PATEN	n			the plate for bread in a church service
+PEND	v			to wait to be decided
+POLIS	n			a city-state of ancient Greece
+PROEM	n			an introduction to a book or speech
+PULI	n			a Hungarian sheepdog with a corded coat
+RATER	n			someone who gives ratings
+REBID	v			to bid again
+REBIDS	v	rebid		bids again
+RECK	v			to care or pay heed (old-fashioned)
+RECOOK	v			to cook again
+RECUT	v			to cut again
+REDAN	n			a V-shaped part of a fort
+RELET	v			to rent out again
+REPOST	v			to post again
+REROOT	v			to take root again
+RETAG	v			to put a new tag on
+RIVEN	adj			split or torn apart
+SEPTA	n	septum		walls dividing two spaces in the body
+SILKIE	n			a chicken with soft, fluffy feathers
+SIMP	n			someone who fawns over another person (informal)
+SMOTE	v	smite		struck hard
+STENO	n			a shorthand typist (informal)
+STERE	n			a cubic metre, used for firewood
+STOA	n			a covered walk in ancient Greece
+STOPE	n			a step-like digging in a mine
+STORER	n			someone or something that stores
+TABLA	n			a pair of small Indian hand drums
+TABLAS	n	tabla		pairs of small Indian hand drums
+TAHR	n			a goat-like animal of Asian mountains
+TAHRS	n	tahr		goat-like animals of Asian mountains
+TARSI	n	tarsus		groups of small bones in the ankle
+THEGN	n			a nobleman in Anglo-Saxon England
+THEREAT	adv			because of that (old-fashioned)
+TILDE	n			the wavy sign written over ñ
+TILDES	n	tilde		the wavy signs written over ñ
+TORC	n			a twisted metal neck ring
+TORCS	n	torc		twisted metal neck rings
+TROMP	v			to walk heavily
+TROW	v			to believe (old-fashioned)
+TULE	n			a tall American marsh reed
+TUMP	n			a small mound
+VANG	n			a rope that steadies a sail
+WETA	n			a large wingless insect of New Zealand
+WETAS	n	weta		large wingless insects of New Zealand
+ALBA	n			a love song about parting at dawn
+MORT	n			the horn call that ends a deer hunt
+MESSER	n			someone who makes a mess
+CONTE	n			a short adventure tale
+BUTS	n	but		objections, as in "no ifs or buts"
+NOWT	pron			nothing (northern English)

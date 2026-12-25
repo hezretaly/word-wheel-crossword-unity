@@ -59,7 +59,7 @@ public partial class SceneFader : MonoBehaviour
     {
         busy = true;
         group.blocksRaycasts = true; // no taps on a scene that's about to go away
-        ThemeApplier theme = FindFirstObjectByType<ThemeApplier>();
+        ThemeApplier theme = FindAnyObjectByType<ThemeApplier>();
         cover.color = theme != null && theme.Current != null ? theme.Current.background : CoverColor;
         yield return Fade(0f, 1f);
         yield return SceneManager.LoadSceneAsync(scene);

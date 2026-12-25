@@ -1,0 +1,2345 @@
+ABA	n			(şiwe) Ata, kaka
+ABANYŞMAK	v			Biriniň ýa-da bir zadyň üstüne eglişip durmak, biriniň ýa-da bir zadyň üstüne gezelişip durmak
+ABAT	adj			Abadan
+ABAÝ	n			Biriniň üstüne gaharly gygyryş, haýbat, hemle
+ABDAL	n			türkmen taýpalarynyň biriniň ady
+ABORT	n			(med.) Emeli ýol bilen wagtyndan öň çaga düşüriş
+ABRAÝ	n			Hemmeler tarapyndan ykrar edilen ynam, hormat, sylag
+ABŞARTMAK	v			Aýaklaryň arasyny giň açyp goýmak
+ADA	n			Daş-töweregini suw gurşap alan gury ýer bölegi
+ADAG	n			Oglan bilen gyzy biri-birine sataşdyrmak maksady bilen ýaşlygyndan bellemeklik däbi
+ADAGLY	n			Maşgala durmuşyny gurdurmak maksady bilen çagalykda biri-birine bellenen gyz we oglan
+ADALY	n			Adasy bar bolan
+ADALYK	n			Köp ada ýerleşýän ýer
+ADAM	n			geplemeklige we pikir alyşmaklyga, jemgyýetçilik zähmet prosesinde durmuş üçin serişde döretmeklige we ondan peýdalanmaklyga ukyby bolan ynsan
+ADAMAK	v			Bir zady birine niýetläp goýmak, niýet edip saklamak
+ADAMLY	adj			Birnäçe adamy bar bolan
+ADAMLYK	n			Adamkärlik, oňat boluşlyk, gowy gylyk-häsiýetlilik
+ADAT	n			Bir milletiň durmuşyna ornaşan gadymdan gelýän däp-dessur
+ADYL	adj			Rehimli, adalatly, parasatly, paýhasly
+AGA	n			Özüňden uly erkek dogan ýa-da ata tarapyndan bolan erkek garyndaş
+AGALYK	n			Hökümdarlyk, häkimlik
+AGARMAK	v			ak reňke öwrülmek
+AGAT	n			Gaty gatlakly mineral, kwarsyň bir görnüşi
+AGAÇ	n			Esasy düýbünden şaha aýrylyp ösýän köpýyllyk uly ösümlik
+AGAÇLYK	n			Agajyň köp biten ýeri, baglyk
+AGDYK	n			San taýdan artyk, mukdar taýdan köp, artyk
+AGDYRMAK	v			Bir zady ölçeginden artyk dolduryp, erňeginden dökmek
+AGLA	v	aglamak		gözýaş dökmek
+AGLAK	adj			(a:glak) Hemişe aglap ýören, köp aglaýan
+AGLAMAK	v			Güýçli jibrinmek, zorluk görüp, nala çekip, gaty gynanyp zeýrenmek
+AGLAŞMAK	v			birnäçe adam bolup aglamak
+AGRAM	n			Bir zadyň agyrlygy
+AGRAMLY	adj			Agramy köp bolan; saldamly
+AGRAS	n			Sähelçe agyr gelýän, agyrrak bolan, agyrrak çykan
+AGSAK	adj			Nähili-de bolsa, şikes ýetmek zerarly bir aýagy maýyp, aýagy şikesli, keýtik
+AGSYL	n			Ýokanç gara mal keseli
+AGTA	adj			Erkeklik agzasynyň mäzleri aýrylan, biçilen
+AGTARMAK	v			ýitirilen ýa-da gerekli zady gözlemek
+AGTYK	n			Ogluňdan ýa-da gyzyňdan bolan çaga
+AGY	n			Bir zada gaty gynanylanda ýa-da gaty agyry zerarly edilýän gözýaş
+AGYL	n			Mallary saklamak, uklatmak üçin diwar, agaç aýlanan ýer
+AGYLÇA	n			Goýun-geçi ýaly mallar saklanýan uly bolmadyk agyl
+AGYM	n			Süri bir ugra ýönelende göni gitmän, kä tegelenip, kä öwrülip, ýuwaş-ýuwaşdan otlap edýän hereketi
+AGYN	n			Bütinleý, durşuna, tükel
+AGYNYK	n			Düýänyň agynap ýatýan hem çöküp oturýan gumak ýeri
+AGYR	adj			Agramy köp bolan, ýeňil bolmadyk
+AGYRAK	n			Awuşap duran, syzlaşyp duran, ynjalyk bermeýän
+AGYRMAK	v			Agyry duýmak, agyry syzmak
+AGYRY	n			Näsaglyk ýa-da şikes ýetmek zerarly bir ýeriň awamagy, yza
+AGYZ	n			Aşaky we ýokary äň aralygyndaky dil, diş ýerleşýän boşluk
+AGZA	n			Bir guramanyň düzümine girýän adam
+AGZALA	adj			Agzybir däl, ylalaşyksyz, oňşuksyz
+AGZALMAK	v			Bir zat barada gürrüň edilmek, aýdylmak, ýatlanmak
+AGZAMAK	v			Bir zat barada gürrüň etmek, aýtmak, ýatlamak
+AH				Gynanmaklygy, käýinmekligi, ökünmekligi aňladýan ümlük
+AHAL	n			Türkmenistanyň welaýatlarynyň biri
+AHAW	int			(aha:w) Birine ýüz tutulanda ulanylýan ümlük
+AHLAMAK	v			Ah çekmek, nala çekmek
+AHMYR	n			(seret) arman
+AHWAL	n			Ýagday, hal, boluş, keýp
+AHYR	n			Tamam, yz, bir zadyň gutarýan ýeri, iň soňy
+AHYRKY	adj			Soňky, yzky, iň soňky
+AJAL	n			Ölüm pursaty, ölüm
+AJAMAK	v			Tagamy turşamak, ynjap ajy bolmak
+AJY	adj			Ýiti we ýakymsyz täsir edýän tagam, süýji bolmadyk, süýji däl
+AKAR	n			Dynuwsyz akyp ýatan, akýan ýap, suw, akaba
+AKDYRMAK	v			suwy ýa-da başga suwuklygy akar ýaly etmek
+AKGYN	n			Derýanyň, ýabyň we ş.m. akyş ugry, akýan ýoly, tarapy
+AKGYR	adj			Gaty akýan, çalt akýan (suw hakda)
+AKLAMAK	v			günäsiz diýip tapmak; ak reňk çalmak
+AKLAR	n			Ak gwardiýaçylar, kontrrewolýusionerler
+AKMAK	v			Bir tarapa gönükmek, dökülmek, guýulmak (suwuklyk hakda)
+AKR	n			Angliýada we Amerikada 4047 kw. metre deň bolan ýer ölçegi
+AKT	n			Bir zarbada edilýän hereket ýa-da ýüze çykýan hereket, iş
+AKULA	n			Ullakan agyzly, deňizde ýaşaýan, ýyrtyjy balyk
+AKYL	n			Adamyň pikirlenmek ukyby, aňly-düşünjeli durmuşyň esasy
+AKYM	n			Suwuň akýan ugry, gidýän ugry
+AKYN	n			(Gazagystanda, Gyrgyzystanda): Aýdymçy, halk şahyry, bagşy
+AKÝAL	adj			Saçy-sakgaly, ýaly agaran, garran
+AL				Gyzgyldrak goňur reňk, gyzylymtyl
+ALA	adj			Dürli reňklerden, zolaklardan ybarat bolan
+ALAKA	n			(zoologiýa) Syçanlar maşgalasyndan syçana görä ulurak, mele reňkli gemriji haýwan
+ALAR	v	almak		eline geçirer
+ALARMAK	v			Ala bolmak, ala bolup görünmek
+ALARYŞMAK	v			Biri-birine gaharly, gazaply seredişmek
+ALAW				(şiwe) Ot
+ALAWUZ	adj			(gepleşik dili) Alyp-ýolup barýan, aldajy
+ALAÇ	n			Çäre, tär
+ALAÝAZ	n			Şatlykly, şowhunly, gülşükli ýagdaý
+ALAŇ	n			Depe, beýigräk ýer, beýiklik
+ALAŞA	n			(zoologiýa) Tohum at bile tohum däl baýtaldan bolan ortaça at
+ALBAÝ	n			Guşa aw öwredilende ýüzi bölejik gyzyl mataly bulaýlanýan akja keçe
+ALDAMAK	v			ýalan sözläp ynandyrmak
+ALGY	n			Birine karz berlen pul ýa başga bir zat
+ALGYDAR	n			seret algyly
+ALGYR	n			(zoologiýa) Çüňki, dyrnagy ýiti, gözleri ullakan çalymtyk mele reňkli, ýyrtyjy guş
+ALKYM	n			Adamyň, haýwanyň eňeginiň aşagy
+ALKYŞ	n			Biriniň eden ýagşylygy üçin, onuň maksadyna ýetmegi üçin aýdylýan söz, edilýän arzuw
+ALLA				Hudaý, taňry
+ALMA	n			Togalak görnüşli miwe we şol miwäniň agajy
+ALMAK	v			Eliňde ýerleşdirmek, eliňde ýa-da başga bir ýeriňde saklamak
+ALMAZ	n			Berkligi bilen tapawutlanýan, ýaldyrawuk, reňksiz, gymmatbahaly daş
+ALT	n			Pes çykýan aýal ýa-da çaga sesi; şonuň ýaly ses bilen aýdym aýdýan aýdymçy
+ALTY	num			6 sifriniň ady we onuň mukdary
+ALWAN	n			(botanika) Kartoşka meňzeş, dagda bitýän miweli ösümlik
+ALY	adj			beýik, ýokary derejeli
+ALYK	n			Malyň gulagyna kesilip salynýan tagma, edilýän bellik
+ALYM	n			Ylmyň haysy hem bolsa bir pudagyndan ökde, köp bilýän, ylymdar adam
+ALYN	n			Adamyň, haýwanyň we ş. m. kelle süňküniň ýüz tarapy, öň tarapy
+ALYS	adj			Ýakyn däl, gaty uzak, daş
+ALYŞMAK	v			bir zady başga zada çalyşmak
+ALÇA	n			(botanika) Üljä meňzeş, gözek ýaly togalajyk, sary reňkli süýjümtik iýmiş we şol iýmişi getirýän agaç
+ALÇAK	adj			Göwnaçyk, mylaýym, gadyrly, şoh
+ALÇY	n			Aşygyň at münýän tarapy
+AMAL	n			Tär, çäre, ugur
+AMAN	adj			Sag-salamat, sag-aman
+AMAT	n			Oňaýly pursat, degerli wagt
+AMORF	adj			(himiýa) Dogry kristallik gurluşy, şekili bolmadyk
+AMPER	n			(fizika) Elektrik togunyň güýç ölçeg birligi
+ANA	n			çagasy bolan aýal, ene
+ANDYZ	n			(botanika) Maýdaja ýaprakly, köki uzyn, ýazgyn bolup ösýän derman ot
+ANGAR	n			(awiasiýa) Uçarlary, dirižabllary saklamak, abatlamak üçin ýörite jaý
+ANHA	int			Halha, ana, hana
+ANNA	n			Hepdäniň bäşinji gününiň ady, juma
+ANOD	n			(fizika) Položitel zarýad berlen elektrod
+ANT	n			seret kasam
+ANYK	adj			Açyk, aýdyň, düşnükli; gowy görünýän, takyk, mälim
+ANYKLAMAK	v			Anyk etmek, aýdyň etmek, düşnükli etmek; anygyna ýetmek, takyklamak, kesgitlemek
+ANYKLANMAK	v			Anyk edilmek, aýdyň, düşnükli edilmek; kesgitlenmek, takyklanmak, belli edilmek
+APARMAK	v			(köne) Alyp gitmek, äkitmek
+APAT	n			Gorky, howp, elhenç zat
+APATIK	adj			Apatiýa mahsus bolan, apatiýa berlen
+AR	n			utanç, namys
+ARA	n			Orta
+ARABA	n			At we ş.m. goşulyp, ýük daşalýan iki tigirli ýönekeý ulag
+ARABY	adj			Arap tohumyndan bolan
+ARADA	adv			Ortada
+ARAK	n			Alkogolly içgi
+ARAL	n			Orta Aziýadaky deňziň ady
+ARAM	n			Orta, aralyk, ne güýçli, ne ýuwaş
+ARAN	n			Bir zadyň ujuna dakylýan dyrnakly ilgençek
+ARAP	n			Arabystanda we Demirgazyk Afrikada ýaşaýan halk
+ARAPÇA	n			Arap dilinde, arap grafiginde ýazylan
+ARAÇY	n			Aralaýan adam
+ARAÇÄK	n			Territoriýalar arasyndaky çäk, serhet
+ARDANA	n			Köşeksiz sagdyrýan düýe ýa gölesiz sagdyrýan sygyr
+ARFA	n			Üçburç görnüşli, kakylyp çalynýan kirişli saz guraly
+ARGAMAK	v			(köne) agtarmak, gözlemek
+ARGO	n			Aýratyn sosial toparyň ýörite sözleri, şertli aňlatmalar
+ARGON	n			(himiýa) Himiki element, gögümtil yşyk berýän reňksiz, yssyz gaz
+ARGYN	adj			Ýadap halys bolan, ýadaw
+ARGYŞ	n			Söwda edip bir ýurtdan däne, galla getirmeklik
+ARGYŞLAMAK	v			Argyşa gitmek, argyşa gidip galla getirmek
+ARGYŞÇY	n			Argyşa gidip galla getirýän adam
+ARKA	n			Göwräniň eginden inçe bile çenli bolan tutuş bölegi
+ARKALAMAK	v			Arka götermek, arka almak
+ARKAN	n			Arkanlygyna, arkasyna, ýagyrnysy aşak, ýeňse
+ARKAÝYN	adj			Rahat, howatyrsyz, asuda, çekinmän, bökdençsiz, kynçylyksyz, ynjalykly
+ARLAMAK	v			ýolbars, gaplaň ýaly gaty ses çykarmak
+ARLAŞMAK	v			Köp bolup arlamak, birnäçe bolup arlap durmak
+ARLY	adj			Öji, ary bar bolan, öçli
+ARMA	int			(gepleşik dili) seret armaweri
+ARMADA	n			Harby gämileriň we uçarlaryň uly birikmesi
+ARMAK	v			Ýadamak, ýadap lejiň çykmak, ýadap halys bolmak
+ARMAN	n			Ýetilmedik maksat, durmuşa geçmedik arzuw
+ARMYT	n			(botanika) Süýnmegräk hasyl getirýän agaç hem-de onuň miwesi
+ARPA	n			(botanika) Köplenç ýazda ekilýän, dänesi gylçykly ösümlik we onuň dänesi
+ART	n			Arka, yz tarap, syrt, yz
+ARTMAK	v			Artykmaç galmak, süýşmek
+ARTYK	adj			Süýşük, artykmaç, gereginden artyp galan (zat)
+ARTYP	adj			Bir zada igenilende, käýinilende ulanylýan söz
+ARY	n			(zoologiýa) Mör-möjekler maşgalasyndan bolan çakýan, ganatly möjejik
+ARYK	n			seret ýap
+ARYP	adj			Bilimli, edepli, paýhasly, parasatly
+ARYŞ	n			Arabanyň goşulýan malyň iki tarapyndan gelýän uzyn we ýogyn agaçlary
+ARZ	n			Bir zada närazyçylyk bildirilip edilýän şikaýat
+ARZA	n			Bir zat hakda hat üsti bilen edilýän şikaýat, haýyş
+ARZAN	adj			Nyrhy pes bolan, gymmat däl, bahasy az bolan
+ARZUW	n			Bir zada bolan höwes, isleg
+ARZUWLAMAK	v			Arzuw etmek, islemek
+ARÇA	n			(botanika) Kiparisler maşgalasyndan bolan hemişe gök öwsüp duran agaç
+ARÇALMAK	v			Hapasy ardylmak, bir zadyň ýoly, öňi arassalanmak
+ARÇAMAK	v			Haşal otuny aýyrma, otamak, artmak, arassalamak
+ASAL	n			Bal; süýji zat, şirin zat
+ASAN	adj			(köne söz) Aňsat, ýeňil, şowly
+ASGYRMAK	v			burnundan we agzyndan birden güýçli dem goýbermek
+ASGYRTMAK	v			Asgyrmagyna sebäp bolmak, asgyrar ýaly etmek
+ASLA	adv			seret asyl 3
+ASMA	adj			Asylýan, asylyp goýulýan, asyp bolýan
+ASMAK	v			bir zady ýokardan sallap goýmak
+AST	n			Bir zadyň aşagy, düýbi, düýp, teý
+ASUDA	adj			Ümsüm, rahat, dynç, parahat, ýuwaş, azat, erkin
+ASY	adj			(köne söz) Günäkär, ýazykly, günäli
+ASYK	n			Aýallaryň saçyna dakynýan pilçe görnüşli kümüş şaýy, bezegi
+ASYL	n			Düyp çykyş, döreýiş, hakyky boluş, başlangyç
+ASYLLY	adj			Salykatly, agras, abraýly
+ASYNMAK	v			Özüň üçin asmak, asyp goýmak
+ASYR	n			Ýüz ýyl, ýüz ýyl arasyndaky wagt, döwür
+AT	n			münülýän iri öý haýwany; adamyň ýa-da zadyň ady
+ATA	n			Çaganyň kakasynyň kakasy, kakanyň kakasy
+ATALYK	n			Atanyň ýagdaýy, kakalyk
+ATARTMAK	v			Ojagyň üstüne goýdurmak. Nahar taýýarlatmak, bişirtmek
+ATGYR	adj			Gowy atýan, dogry atýan, mergen
+ATLANMAK	v			ata münmek; ýola düşmek
+ATLAZ	n			Ýylmanak we ýalpyldawuk ýüpek mata
+ATLY	n			At münüp barýan adam
+ATMAK	v			Oklamak, taşlamak, zyňmak
+ATOM	n			Himiki elementiň ýadrodan we elektronlardan ybarat ownujak bölegi
+ATUW	n			Ot açýan ýarag bilen belirýän ölüm jezasy
+ATYLMAK	v			zyňylmak
+ATYM	n			Bir zadyň bir ýola atar ýaly mukdary, bir zadyň bir ýola kabul edilýän mukdary
+ATYR	n			Kosmetiki serişde hökmünde ulanylýan ysly jisimleriň spirtli ergini
+ATYZ	n			Daş-töweregi çil bilen çäklendirilen kiçiräk ýer uçastogy
+ATYŞMAK	v			biri-birine ok atmak
+AW				Awuň oňandygyny ýa oňmandygyny bilmek üçin aýdylýan aňlatma
+AWAMAK	v			Ýiti agyrmak, awuşamak
+AWATMAK	v			Agyrtmak, awuşatmak
+AWLANMAK	v			Aw edilmek, aw edilip tutulmak
+AWTOBUS	n			Ýolagçy gatnadýan köp orunly awtomobil
+AWY	n			Zäherleýji, öldüriji madda, zäher
+AWÇY	n			Aw awlamak bilen meşgul bolýan adam
+AWÇYLYK	n			Meýdan haýwanlaryny, guşlary tutmak bilen meşgullanmaklyk, aw etmeklik käri bilen meşgullanmaklyk
+AZ				San, mukdar taýdan köp bolmadyk, ýeterlik bolmadyk, kem
+AZA	n			Agyry, azar; azap, jepa, horluk
+AZAL	n			Ýer sürmek üçin ulanylýan köne gural
+AZALTMAK	v			mukdaryny kemeltmek
+AZAN	n			Namaz wagtynyň öň ýanynda namaz okamaga çagyrmak üçin gaty ses bilen okalýan doga
+AZAR	n			Agyry, yza, kesel, dert
+AZAT	adj			Hiç kim tarapyndan ezilmeýän, özygtyýarly, hak-hukukly, erkin
+AZATLYK	n			Bir ýurduň, jemgyýetiň ýa-da onuň agzalarynyň jemgyýetçilik-syýasy taýdan garaşsyz bolmaklygy, özygtyýarlylyk, hak-hukuklylyk, erkinlik
+AZLYK	n			San ýa mukdar we ş.m. taýdan kemlik, köp dällik
+AZM	n			seret azm urmak, azm etmek
+AZMAN	n			(zoologiýa) Dört ýaşyna ýeten teke
+AZOT	n			(himiýa) Howanyň esasy bölegini düzýän yssyz, reňksiz himiki element, gaz
+AZY	n			Alyn dişlerden aňyrky iýmit çeýnelýän iri we ýasy dişler
+AZYK	n			Iýmit üçin gerek bolan önüm, iýmit
+AZYKLY	adj			Azyk bilen üpjün edilen, azygy bar bolan
+AZÇYLYK	n			seret azlyk
+AÇ				Açlygy duýýan, dok däl, zat iýmedik
+AÇAR	n			Gulp we ş.m. açmak, ýapmak üçin metaldan edilen gural
+AÇGYR	adj			Açagan, açmaga ökde, açmaga ukuby bar bolan
+AÇLYK	n			Hasyl bitmezlik ýa-da başga sebäpler zerarly azyk önümleriniň ýetmezligi
+AÇMAK	v			ýapyk zady açyk etmek
+AÇYK	adj			Ýapyk däl, bagly däl
+AÇYLMAK	v			açyk ýagdaýa gelmek
+AÇYNMAK	v			Üstüňi açmak
+AÇYŞ	n			Oýlap tapyş, täzelik döretmeklik
+AÝ	n			Ýeriň daşyndan aýlanýan asman jisimi; ýylyň on iki böleginiň biri
+AÝA	n			Eliň iç ýüzi, ýumruk açylanda eliň iç ýüzündäki tekiz ýer
+AÝAK	n			Janly jandarlarda ýöremek üçin hyzmat edýän ogran
+AÝAKLAMAK	v			Gutarmak, ahyryna çykmak, tamamlamak
+AÝAKLATMAK	v			Gutartmak, tamamlatmak, gutarmaklyga mejbur etmek, ahyryna çykdyrmak
+AÝAL	n			Jynsy boýunça erkege gapma-garşylykly bolan adam, şahs
+AÝALMAK	v			Goralyp saklanylmak, aýawly saklanylmak, gaýgyrylyp saklanylmak
+AÝAMAK	v			Aýawly saklamak, gaýgyryp saklamak, goramak, gaýgyrmak
+AÝAN	adj			Aýdyň, äşgär, mälim, açyk, belli
+AÝANMAK	v			Öz-özüňi aýamak, özüňi seresaplyk bilen goramaklyk
+AÝAT	n			(dini) Gurhanyň süresiniň bir bölegi (öleniň hatyrasyna okalýan doga)
+AÝATMAK	v			Aýawly saklatmak, bir zady aýap goýdurmak
+AÝAW	n			Gorama, gorap saklama, zaýa etmän saklama
+AÝAZ	n			Güyçli gury sowuk, aňzak
+AÝAZLAMAK	v			Sowuk bolup durmak, sowuk halynda durmak
+AÝAZLY	adj			Aýazy bar bolan, güýçli sowuk howaly
+AÝBAŞY	n			Aýallarda aýda bir gezek bolýan bil açylma
+AÝGYR	adj			Käbir mallaryň (gylýalyň, eşegiň) erkegi
+AÝGYT	n			Anyk, aýdyň, äşgär, belli, mälim
+AÝLAG	n			(geografiýa) Okeanyň, deňziň, kölüň gury ýere süsňäp girýän öwrümi
+AÝLAMAK	v			bir zady tegelek boýunça hereketlendirmek
+AÝLATMAK	v			Pyrlamak, tigirletmek: gezdirtmek
+AÝLAW	n			At çapyşygy geçirilýän ýörite meýdan, ýer
+AÝLYK	n			Bir aýyň dowamynda çekilen zähmete döwlet tarapyndan tölenýän hak
+AÝNA	n			Kwars çägesini eretmek ýoly bilen alynýan dury jisim
+AÝNALAMAK	v			Aýna goýmak, aýna oturtmak (penjirä, äýnege, sagada we ş.m.)
+AÝNAMAK	v			Kelpeňlik edip buýsanmak, öwünjeňlik etmek, eljiremek
+AÝNATMAK	v			Kelpeňlik etdirip buýsandyrmak, eljiremek
+AÝNAŞMAK	v			Kelpeňlik edip buýsanyşmak, eljireşmek
+AÝNY	n			(gepleşik dili) Dürli hereketler edip il gülüşdirýän, kelpeň, kelçik (adam)
+AÝRA	adj			Biri-birinden aýrylan, aýralykda bolan, üzňe
+AÝRAK	n			(zoologiýa) Dag keýigi
+AÝRAN				Gatyk ýaýylyp ýagy alnandan soň galýan suwuk çal
+AÝRY	adj			Özge, başga, üýtgeşik
+AÝRYK	n			Çat açan ýer, jaýryk, ýaryk
+AÝRYT	n			Uly ýoldan başga bir ýoluň aýrylyp gidýän ýeri, ýoluň dürli tarapa bölünýän ýeri
+AÝTDYRMAK	v			birine aýtmagy buýurmak ýa-da haýyş etmek
+AÝTMAK	v			sözläp habar bermek
+AÝY	n			(zoologiýa) Tokaýlarda we Demirgazyk buzlugynda ýaşaýan tüýlek, güýçli, ýyrtyjy haýwan, hyrs
+AÝYK	adj			seret anyk
+AÝYLMAK	v			özüne gelmek, huşuna gelmek
+AÝYP	n			Köpçülik düzgünine laýyk bolmadyk, ýigrenilýän iş, gelşiksiz, ýaramaz iş, günä, utanç
+AÝYPLAMAK	v			Edilen jenaýat iş üçin ýazgarmak, günälemek, garalamak, aýybyny ýüzüne aýtmak
+AÝYPLANMAK	v			Jenaýatkärçilikli iş üçin aýyply hasap edilmek, günälenmek, garalanmak
+AÝYRMAK	v			bir zady ýerinden alyp, daşlaşdyrmak
+AÝYRTMAK	v			birine aýyrmagy buýurmak
+AÝYŇ	n			Gowanyň ýüpleri daňylýan agaç
+AŇALMAK	v			Aňka-taňka bolmak, haýran bolup durmak, bir zady geň görüp seredip durmak, aňkarmak
+AŇALTMAK	v			Aňalyp duruzmak, aňalyp durmagyna sebäp bolmak, aňkartmak, haýran galdyrmak
+AŇK	n			seret aňk bolmak, aňk etmek
+AŇKA	n			seret aňkaň aşmak
+AŇKAMAK	v			Gaty yslanmak, porsamak, erbet ys bermek
+AŇKARMAK	v			Bir zady geň görüp haýran galmak, aňk bolup durmak, bir zada bütin ünsüňi berip, agzyňy öweldip durmak
+AŇLADYLMAK	v			manysy bildirilmek
+AŇLAMAK	v			düşünmek
+AŇLY	adj			Paýhasly, düşünjeli, düşbi
+AŇRY	n			Bir zadyň ýeňse, arka tarapy
+AŇRYK	adv			Aňyrlygyna, beýle tarapa
+AŇTALMAK	v			Gözlenmek, yzarlanmak
+AŇTAMAK	v			Birini ýa-da bir zady tutmak ýa-da ýok etmek maksady bilen gözlemek, yzarlamak
+AŞ				Iýilýän naharlaryň umumy ady
+AŞA	adj			Öte, aňry, has ýokary, köp
+AŞAK	n			Düýp, ast
+AŞAKY	adj			Aşakda ýerleşen, aşakdaky
+AŞGAR	n			Lakmus kagyzyny gök reňke öwürýän iýiji himiki birleşme
+AŞGARLY	adj			Aşgary bar bolan, aşgara goýlan
+AŞHANA	n			Köpçülik üçin nahar bişirilýän ýer, naharhana
+AŞLYK	adj			Aş etmek üçin gerekli bolan, aş bişirmek üçin ýaramly
+AŞMAK	v			bir zadyň üstünden geçmek
+AŞNA	n			Dost, gadyrdan, dost-ýar
+AŞYK	n			Art aýagyň injik süňki bilen but süňküni birleşdirýän we çagalaryň oýnaýan aýratyn bir formadaky süňki
+AŞYLMAK	v			Aňyrsyna geçilmek, ötülmek; ýol geçilmek
+AŞYR	n			seret aşyr atmak
+AŞYRY	n			Kürtäniň, köýnegiň we ş. m. egninden aşyrylýan bir in mata
+BADA	adv			Şol minutda, tizlik bilen, başda, ilki, derrew
+BADAK				Göreşde garşydaşyň aýagynyň daş ýüzünden öz aýagyňy atyp, ony ýykmak maksady bilen edilýän emel
+BADAL	v			dyzy we boýny daňylmak (çöken düýe hakda)
+BADAMAK	v			(şiwe) Çöküp oturan düýäniň dyzy bilen boýnuny turmaz ýaly daňmak
+BADYNA	n			Dessine, derrew, yzysüre
+BAG	n			Uly agaçlar, ösümlik
+BAGANA	n			Täze dogan ýaşajyk guzynyň buýraly derisi
+BAGLY	adj			Baglanyp goýlan, daňylgy
+BAGT	n			Durmuşdan razylyk, ýaşaýyşdan hoşallyk, kanagatly durmuş, şatlykly ýagdaý
+BAGTLY	adj			Bagta eýe bolan, bagty bar bolan, bagtyýar
+BAGYR	n			Adamda, haýwanlarda sag gapyrganyň aşagynda, garyn bilen kükregiň aralygynda ýerleşip, öt işläp çykarýan organizm, jiger
+BAHA	n			Bir zadyň gymmaty, nyrhy
+BAHALAMAK	v			Bir zadyň bahasyny, gymmadyny kesgitlemek, nyrh kesmek, bahasyny aýtmak
+BAHAR	n			seret ýaz
+BAK	n			Suwuk zat guýulýan uly gap
+BAKY	adj			Hemişelik, mydamalyk, müdimi
+BAKYLMAK	v			Semretmek maksady bilen iýmitlendirilmek, idedilmek
+BAKYŞ	n			Birine ýa-da bir zada siňe serediş, garaýyş
+BAL	n			Ary maşgalasynyň her hili gül şirelerinden hasyl edýän süýji maddasy, önümi, hesel
+BALA	n			Çaga, perzent
+BALAK				Göwräniň bilden aşaky bölegine geýilýän eşik, jalbar
+BALDAK				Ösümligiň şaha ýaýradýan esasy bölegi
+BALHY				Iri ýaprakly, dänesiz ak miweli tut agajy
+BALYK	n			(zoologiýa) Žabralary bilen dem alýan, suwda ýaşaýan oňurgaly haýwanlaryň umumy ady
+BANDA	n			Jenaýatçy galtamanlar topary, garakçylar topary
+BAP	n			Eserdäki esasy bölüm
+BAR	n			Köplenç dik durlup iýlip-içilýän kiçijik restoran
+BARHA				Gitdikçe, bardykça, günsaýyn, gün-günden
+BARIT	n			Tebigy mineral
+BARMAK	v			bir ýere gitmek
+BARY	pron			Ählisi, hemmesi, jemi
+BARÇA	adv			(köne söz) Hemme, ähli, bary
+BAS	n			(sazçylyk) Basyk ýogyn sesli saz guraly
+BAT	n			Bir işi ýerine ýetirmek üçin jemlenen gaýrat, güýç, gujur, kuwwat, hereket
+BATGA	n			Ygal ýa-da zeý suwy yygnamak zerarly emele gelýän kiçiräk palçykly ýer
+BATLY	adv			Möwç urýan, güýçli, çoşgunly
+BATYL	adj			(köne söz) Görmekden mahrum, sokur kör, kör, kary
+BAZ	n			(zoologiýa) (köne söz) Algyr guş, elguş
+BAZA	n			Bir zadyň esasy çeşmesi, esas
+BAZAR	n			Zat satylýan we alynýan ýer, meýdança
+BAÝ	adj			Mal-mülk eýesi, garyplary, batraklary ekspluatirleýän barly adam
+BAÝAMAK	v			Tükenmek, gutarmak
+BAÝAN	n			(sazç.) Iki tarapy klawiaturaly, epin-epin sanaçly, howa arkaly çalynýan saz guraly
+BAÝAR	n			Hökümdar, hojaýyn, ekspulatator çinownik
+BAÝATMAK	v			Iň soňuna çenli tüketdirmek, tamamlatmak, gutartmak
+BAÝNAMAK	v			Bol-elinlikde döwran sürmek, keýpi-sapada ýaşamak, hezil etmek
+BAÝRAM	n			Bir ajaýyp wakanyň şanyna, ýadygärligine bagyşlanyp, döwlet tarapyndan iş güni dal diýlip bellenen dabaraly geçirilýän gün
+BAÝYR				Dag etegindäki belentli-pesli depe, pes, ýapgyt dagjagaz
+BAŞ	n			Adamyň ýa-da haýwanyň janly-jandaryň kellesi
+BAŞARMAK	v			Oňaryp bilmek, bir işiň hötdesinden gelip bilmek, bir işi alyp baryp bilmek, oňarmak
+BAŞARTMAK	v			Iş oňartmak, eýgertmek
+BAŞKY	adj			Ilkinji, birinji, başdaky, ozalky
+BAŞLY	adj			Başy bar bolan, kellesi bar bolan
+BAŞLYK	n			Maslahatyň ýygnagyň, guramanyň, edaranyň we ş.m. ýolbaşçysy
+BAŞNÝA	n			Arhitektura desgasy, gala
+BEG	n			Feodalizm döwründe welaýat häkiminiň we ş.m. ady
+BEGLIK	n			Begiň ýagdaýy, derejesi
+BEK	adj			seret berk 1,2
+BEKEMEK	v			berkemek
+BEKETMEK	v			berkitmek
+BEKLI	adj			Ýapyk, gulply, bagly
+BEKRE	n			(zoologiýa) Eti we işbili gowy hilli, gymmatbaha uly balyk
+BELENT	adj			Beýik, ýokary
+BELET	adj			Birini, bir ýeri, zady ýa-da bir wakany, ýagdaýy gowy bilýän, tanaýan
+BELGI	n			Bir zady alamatlandyrýan nyşan, bellik, alamat
+BELKI	part			Bir zadyň boljagyny ýa-da bolmajygyny anyk bildirmän, ikuçlulygy aňladýan giriş sözi
+BELLI	adj			Mälim bolan, hemmelere äşgär, aýan bolan
+BELLIK	n			Ýörite goýulýan belgi, nyşan, alamat
+BENDI	n			Azatlykdan mahrum edilen adam, goly bagly ýesir, tussag
+BENT	n			(ebebiýat) Goşguda sazlaşykly gelýän belli bir setirleriň toplumy, strofa
+BEREKET	n			Bol önüm, köp hasyl
+BERI				Bir, weli ýaly many aňladýan ownuk söz
+BET	adj			Ýaman, erbet, pis, hyrsyz
+BETER	adj			Ýaman, erbet
+BEÝ	n			Närazylygy, gynanmagy aňnladýan ümlük
+BEÝT	n			(edebiýat) Iki setirli goşgy düzüliş formasy
+BIJE	n			Bir jedeli çözmek, bir zadyň gejegini, düzgünini, tertibini, hukugyny kesgitlemek üçin çekilýän belgili çöp hem-de bir zada hukuk berýän ýa-da bir düzgüne boýun edýän…
+BIL	n			Göwräniň arka tarapynda gapyrganyň gutaran ýeriniň töweregi, guşak ýeri, guşaklyk
+BILE	adv			seret bilen
+BILEK	n			Eliň tirsek bilen goşar aralygy
+BILIŞMEK	v			Biri-biriňden habar alyşmak, hemmesini diýen ýaly bilmek
+BIR	n			Bir sifriniň ady we onuň mukdary, ýeke
+BIRAZ	adv			Az mukdarda, azajyk
+BIRDEN	adv			Bir zarda (?), bir bada, garaşylmadyk ýerden
+BIT	n			Adamlarda, haýwanlarda bolýan, gallada, unda we ş.m. döreýän ownujak möjek, parazit
+BITAP	adj			Ýaraw däl, taby gaçan, tapsyz, kuwwatsyz, syrkaw
+BITARAP	adj			Hiçbir tarapa goşulmaýan
+BIZ	n			(bi:z) Ak reňkli irimçik nah mata
+BIZAR	adj			Halys ýadan, irgin, iren
+BIŞIRILMEK	v			Oda tutulyp ýa-da oduň üstünde gaýnadylyp nahar we ş.m. taýýarlanylmak, bişirip häzir edilmek
+BLOK				Agyr ýükleri galdyrmak üçin ýönekeý gurluş
+BOGNAMAK	v			Bogun-bogun kesip böleklemek
+BOGUN	n			Organizmiň ownuk bölekleriň birleşýän ýeri; eliň, aýagyň ownuk süňkleriniň biri-biri bilen birigişýän ýeri
+BOL	adj			Artykmajy bilen bar bolan, ýeterlik bolan, köp
+BOLAMAK	v			Bol bolmak, ýeterlik bolmak
+BOLMAK	v			bar bolmak, ýüze çykmak, amala aşmak
+BORT	n			Ýük maşynynyň, gäminiň we ş.m. ýük ýüklenýän ýeriniň töweregindäki agaçdan ýa-da demirden edilen germew
+BOSGUN	n			Köp bolup gaçýanlar, köp bolup gaçyp barýanlaryň topary, gaça-gaçlyk
+BOSMAK	v			Bosgun bolup gaçmak, topar-topar bolup ýurduňy taşlap gaçyp, göçüp gitmek
+BOW	int			Geň galmagy, begenji aňladýan ümlük
+BOZ	adj			Çalymtyl (reňk)
+BOZARMAK	v			Çalymtyl reňk almak, boz reňke öwrülmek
+BOÝ	n			Adamyň göwresine ýa-da bir zada degişli uzynlyk, beýiklik
+BU	pron			şunda, şu ýerde
+BUG	n			Suwuklyk gyzdyrylmagy netijesinde emele gelýän çygly gaz
+BUGA	n			(zoologiýa) Öküz
+BUGLAMAK	v			buga tutup bişirmek
+BULAGAÝ	adj			Başbozar, jenjelçi, galmagalçy, bozgak, arabozar
+BULAK				Çeşme suwy, akýan ýapjaga, aryk
+BULGUR	n			Hrustal
+BUT	n			(anatomiýa) Aýagyň dyzdan ýokarysynyň çatalba birleşen ýerine çenli bolan aralygy
+BUÝAN	n			(botanika) Köki derman etmek üçin taýýarlanylýan, köplenç derýa ýakalarynda ösýän köpýyllyk ösümlik
+BUÝMAK	v			Örän üşemek, sowuk almak, doňmak (ygally sowukda)
+BUÝSANÇ	n			seret buýsanjaňlyk
+BÖKE	n			(deňizçilik) Ýelkenli nawuň düşegi
+BÖREK	n			Ýaýylyp kesilen hamyryň içine et, ýumurtga ýa-da gök önümler salnyp gaýnadylyp bişirilýan nahar
+BÖWEMEK	v			Böwet bolmak, öňüne päsgel bolmak, öňüni tutmak
+BÖWREK	n			(anatomiýa) Oňurgalylarda peşew bölüp çykarýan organ
+DAG	n			ýeriň örän beýik belentligi
+DAGLY	adj			dagy köp bolan (ýer)
+DAGLYK	adj			dagy köp bolan
+DAGYL	v			dargamak, pytramak
+DAGYNYK				Dürli ýerlerde dagap, pytrap ýatan, ýaýraň, pytraň
+DAKMAK	v			bir zada ildirmek ýa-da berkitmek
+DAKYLMAK	v			ildirilmek, berkidilmek
+DAKYNMAK	v			Öz bir ýeriňe bir zady dakmak, ildirmek, asmak, berkitmek
+DALAK	n			garyn boşlugynda, çep tarapda ýerleşýän içki agza
+DAM	n			ýaşalýan jaý, öý
+DAMAR	n			bedende gan aýlanýan inçe turba
+DAMMAK	v			Damjalap gaçmak, damja-damja bolup düşmek, damjalamak
+DAN				Kesilip, gyýlyp alnan bölek (tikinçilikde)
+DANA	adj			akylly, köp bilýän
+DAR	adj			giň däl
+DARAGT				bag
+DARAK	n			saç daramak üçin dişli gural
+DARALMAK	v			Darakdan geçirilmek, darap arassa edilmek
+DARAMAK	v			saçy darak bilen tertibe salmak
+DARAÝY				Erşi gyzyl, argajy ýaşyl, gyzyl-ýaşyl öwsüp duran syk dokalan ýuka ýüpek mata
+DARGA				Ýelkenli gaýyk sürýän adam
+DARGATMAK	v			dagatmak
+DARTGY				Çekiniň halkasyna dakylýan ýasy gaýyş
+DARTMAK	v			özüne tarap çekmek
+DARTY				Dokalýan zatlarda erşiň arasyny açmak üçin ýörite gural
+DARY	n			ownuk däneli ekin
+DARYKMAK	v			Ýüregiňi, içiňi gysdyrmak, gysynmak, gaýgylanmak, gussalanmak
+DARYTMAK	v			Ýakyn aralyga at çapdyryp geçmek
+DAT				Ýardam, kömek soralyp edilýän nala, zeýrenç aňladýan ümlük
+DAÝAMAK	v			bir zady ýykylmaz ýaly başga zada söýemek
+DAÝANMAK	v			bir zada söýenmek
+DAÝY	n			ejeň erkek dogany
+DAŇ	n			gün dogmazdan öň ýagtylyp başlaýan wagt
+DAŇY	n			daňmak üçin ulanylýan ýüp, bag
+DAŇYLMAK	v			ýüp bilen berkidilmek
+DAŞ	n			tebigy gaty jisim, gaýanyň bölegi
+DAŞALMAK	v			Bir ýerden ikinji bir ýere çekilmek, äkidilmek, getirilmek, eltilmek
+DAŞAMAK	v			Bir ýerden ikinji bir ýere çekmek, tirmek, äkitmek, eltmek
+DAŞAŞMAK	v			Daşamaga kömek etmek, getirişmek, äkidişmek, çekişmek, eltişmek
+DAŞLAMAK	v			Bir zadyň daşyna daş etmek, örtük etmek, jilt etmek
+DAŞLY	adj			daşy köp bolan
+DEGMEK	v			galtaşmak
+DEGRE				degre-daş
+DEK				Ümsüm, ýuwaş
+DEL	adj			nätanyş, keseki
+DELE				Selne meňzeş gökje ot
+DELTA				Derýanyň aýagyndaky şaha-şaha bolup guýýan ýeri, derýanyň aýagy
+DEM	n			öýkene alynýan we goýberilýän howa, nepes
+DEMIR	n			Kümüş reňkli agyr metal, çoýnuň we poladyň esasy düzüm bölegi, himiki element
+DEMIRÇI	n			demirden zat ýasaýan ussa
+DEPDER	n			ýazuw ýazmak üçin tikilen kagyzlar
+DEPE	n			kiçiräk belentlik
+DEPMEK	v			aýak bilen urmak
+DEPREMEK	v			Tutanýerli, gujurly hereket etmek, ýapyşmak
+DEPREŞMEK	v			Tutanýerli, gujurly hereketde boluşmak, ýapyşmak
+DER	n			yssyda bedenden çykýan suwuklyk
+DERE				Daglyk ýerlerde iki ýany beýiklik bolup, uzalyp gidýän giňişlik ýer
+DERI	n			bedeniň daşky gatlagy
+DERIÇI				Deri önümçiliginiň işgäri, deri işläp bejerýän, deri alýan işgär
+DERLI				Der çykaran, der gelen, çygjaran
+DERS	n			mallaryň tezegi; okuw sapagy
+DERSLEMEK	v			Ýeriň mesligini ýokarlandyrmak üçin ders dökmek
+DERTI				Mesge eredilende onuň içine bugdaý ýarmasy ýa-da tüwi atylyp, saryýag durlanandan soň, gazanyň düýbünde galýan galyndy
+DERÝA	n			uly akar suw
+DEÝ				dek
+DEŇ				Ululygy, ähmiýeti, hili we ş.m. boýunça biri-birlerine barabar bolan
+DEŇLIK				Özara biri-birine deň bolan iki bölekden ybarat algebraik aňlatma (=)
+DEŞIK				Bir zadyň ýyrtylan, deşilen ýeri
+DEŞILMEK	v			Deşik edilmek, deşik geçirilmek, deşik emele gelmek, deşik açylmak
+DEŞLI				Göwresi uly, irimçik, daýaw
+DEŞMEK	v			Deşik etmek, deşik açmak
+DIALEKT				Ýerli gepleşik, umumy halk diliniň pudagy, şiwe
+DIGER				Hiç zat, nam-nyşan
+DIGIR				Tekiz zadyň ýüzünde bolýan kiçijik, ownujak düwür, düwürtik, däne, ýumry
+DIGLEMEK	v			Garaşylmadyk täsir netijesinde endamyňdan sowuk suw guýlan ýaly bolmak, endamyň tikeneklemek
+DIL	n			(anatomiýa) Agyz boşlugynda ýerleşen tagam biliş organy
+DILEG	n			arzuw, haýyş
+DILEMEK	v			birinden bir zady haýyş etmek; arzuw etmek
+DILEŞMEK	v			Soraşyp, ýüz tutuşyp durmak
+DILGIR				Göwni galan, öýkeli, närazy, kineli
+DILIK				Kesilip ýa-da ýyrtylyp dilnen, ýirik
+DILIŞMEK	v			Dilim-dilim edişmek, dilmäge kömekleşmek, ýirişmek
+DIN	n			Hudaýa ýa-da ylahy güýçlere ynanmak
+DINI	adj			dine degişli bolan
+DINÇI				Dine ynanýan, dini däp-dessury berjaý edýän (adam)
+DIREMEK	v			söýget goýmak, söýemek
+DIRETMEK	v			Bir zady saklatmak üçin söýeg goýdurmak, direg etdirmek, söýäp goýdurmak
+DIRI	adj			janly, ölmedik
+DIÝMEK	v			Birine bir zat aýtmak, habar bermek, duýdurmak
+DIŇE	adv			ýeke-täk, başga däl
+DIŞ	n			agyzda iýmiti çeýneýän gaty süňk
+DIŞELMEK	v			Ýüzi diş-diş edilmek, diş çykarylmak, dişi ýiteldilmek, orak, byçgy we ş.m. hakda
+DIŞEMEK	v			Oragyň, arynyň we ş.m. ýüzüni ýörite gural bilen diş-diş etmek, dişlerini ýiti etmek, diş çykarmak
+DIŞENMEK	v			Özüň üçin dişemek, özüň üçin oragyň we ş.m. ýüzüni diş-diş etmek, ýiteltmek, diş çykarynmak
+DOG				Heniz guzlamadyk, bir ýaş bilen iki ýaşyň aralygyndaky ýaş geçi
+DOGAN	n			bir ata-enäniň çagalarynyň biri
+DOGRY	adj			hakykata laýyk, ýalňyş däl; göni
+DOGULMAK	v			dünýä inmek
+DOK	adj			garny doýan, aç däl
+DOKALMAK	v			Çitilip ýa-da erişden argaç geçirilip taýýar edilmek, öndürilmek (haly, mata we ş.m. hakda)
+DOKAMAK	v			ýüplükden mata ýa-da haly taýýarlamak
+DOKANMAK	v			Özüň üçin dokamak, dokap özüň üçin taýýarlamak
+DOKMA				Dokamak üçin eriş, ýüplük we ş.m. çekilip ýüwürdilen desga
+DOKMAÇY				Mata, haly we ş.m. dokmaçylyk işinde işleýän adam, işçi
+DOKY				Bekre balyklar maşgalasynyň içinde iň uly gymmatly balyk
+DOLAK				Ädik, çokaý we ş.m. aýakgap geýlende aýaga dolamak üçin ýörite dokalan ýa-da matadan edilýän bölek mata
+DOLMAK	v			içinde boş ýer galmazlyk
+DOLY	adj			içi boş däl, dolup duran
+DON				Türkmenleriň uzyn we giň daşky milli geýimi
+DOR	adj			gyzylymtyl goňur (at hakda)
+DRAMA				Sahnada goýmak üçin dialog formasynda ýazylan edebi eseriň bir görnüşi
+DUL				Öýüň, jaýyň içiniň çep ýa-da sag gapdaly
+DUMAN	n			howadaky goýy bug, ümür
+DURA				(şiwe) Guş awlananda deňiz-derýa kenarynda buky üçin gazylýan çukur, ýatym
+DURLAMAK	v			Suwuklyklary hapadan arassalamak, hapadan saplamak, dury görnüşine getirmek
+DURMAK	adv			arasyny kesmän, saklanman
+DURNA	n			uzyn aýakly, uzyn boýunly göçýän guş
+DUTAR				Berk agaçdan köwlüp ýasalýan, kellesi kädi görnüşli, uzyn sapy perdeli, iki kirişli türkmen saz guraly
+DUZ	n			nahara tagam berýän ak, şor madda
+DUÝGUR				Duýmaklyk ukyby güýçli bolan, çalt aňýan, tiz duýýan, syzgyr
+DYGLAMAK	v			Endamyň, bedeniň çümşüldäp, tikenekläp gitmek
+DYGY				Alaç, çäre
+DYKALAMAK	v			Pugta basyşdyryp salmak, dykyp-dykyp gapgarmak, dykyp doldurmak
+DYKY				Agzy darajyk gaplaryň gapagy, agyzýapysy (çüýşe, küýze, çelek we ş.m.)
+DYNGY				Gepleşikde, işde we ş.m. gysgajyk arakesme, wagtlaýynça saklanma
+DYRMATMAK	v			Bir zat bilen köwdürip oýjagaz etdirmek, ýüzüni sydyrtmak, gorjalatmak
+DYRNAK	n			barmagyň ujundaky gaty gatlak
+DYRNAMAK	v			Bir zadyň ýiti ujy bilen ýüzüni sydyrmak
+DYZ	n			aýagyň bukulýan ýeri
+DÄL	adv			inkär etmegi aňladýan söz
+DÄLI	adj			akylyndan azaşan, akyly ýerinde bolmadyk
+DÄNMEK	v			Bir işi etmäge söz berip, soňra boýun towlamak, boýun gaçyrmak, beren sözüňden dönmek
+DÖKMEK	v			gapdaky suwuklygy ýa-da dänäni daşyna guýmak
+DÖLE				Gyş wagtlarynda iri şahly mallary saklamak üçin salynýan jaý
+DÜME	n			Ýagyş suwuna ekilýän, emeli suwaryş ýoly bilen suwarylman ekilýän (ekin)
+DÜMEW				Sowuklamak, organizmiňi sowuga urdurmak zerarly ýüze çykýan nähoşluk, ýoň
+DÜR				Mollýusklaryň bedeninde emele gelýän däne, hünji görnüşli gyzgylt ýa-da sarymtyl-ak reňkli gymmatbaha gaty jisim
+DÜWME				Kümüşden ýasalýan aşak tarapy ýirijek, şyňňyrdap ses edýän, içi daşlyja togalajyk
+EBT				Üst-baş, üst görnüş, daş görnüş
+EDEM				Erk, ygtyýar
+EDEP	n			gowy terbiýe, özüňi alyp baryş
+EDIL				Tüýs, dop-dogry, jikme-jik, gös-göni, hamala, göýä
+EGDIRMEK	v			Bir zady bükdürmek, aşak eňňit etdirmek, aşak ýapyrtmak
+EGEN				Çatma-küme etmek üçin başy eglip çatylýan uzyn agaçlar (çybyklar)
+EGER				Hereketiň-gymyldynyň belli bir şertde amala aşyrylýandygyny görkezmäge gatnaşýan prepoziki kömekçi
+EGIK				Eglip duran, bükük
+EGILDIRMEK	v			Bükülmeklige, egilmeklige sezewar etmek, büküldirmek
+EGILMEK	v			aşak tarap bükülmek
+EGIN	n			boýun bilen goluň aralygyndaky beden bölegi
+EGIRME				Süýüme tow, berip sapak, eriş ediş, egriş
+EGIRMEK	v			ýüňden ýa-da pagtadan ýüplük taýýarlamak
+EGISMEK	v			Az etmek, azaltmak, peseltmek, möçberini kemeltmek
+EGLEMEK	v			Bir iş ýa-da bir sebäp bilen birnäçe wagt saklamak, duruzmak, saklap durmak, gijikdirmek
+EGMEK	v			gyşartdy, bükdi
+EGRI	adj			göni däl, gyşyk
+EGRINMEK	v			Özüň üçin egirmek
+EGRIŞMEK	v			Egirmäge kömekleşmek, kömek bermek, köpçülik bolup egirmek, bilelikde egirmek
+EGŞITMEK	v			Gaşyňy çytyp gaharly görünmek, gaharly bolmak
+EHE				Biriniň gürrüňi diňlenende, gürrüňe hä-hawa berlende, içki duýgy ýüze çykarylanda, bir zat makullananda «hawa» manysynda aýdylýan ümlük
+EJE	n			çagany dogran aýal, ene
+EJIR				Fiziki ýa-da ahlaky, ruhy taýdan bolan horluk, jebir, azap, jepa, sütem
+EKDI				Eldeki edilen, adamyň erkinden çykmaýan: öwrenişdirilen, endik etdirilen
+EKEN				Bir zadyň şeýledigini, şeýle bolandygyny soň duýmaklyk ýokundysyny berýän postpozitiw kömekçi
+EKILMEK	v			Ýere tohum sepilmek, agaç oturdylmak
+EKIN	n			ýere ekilip ösdürilýän ösümlik
+EKINÇI				Ekin ekýän, ekinçilik işi bilen meşgul bolýan (adam)
+EKIZ	n			bir eneden bir wagtda doglan iki çaga
+EKLE	v	eklemek		birini iýdirip-içirip saklamak
+EKLEMEK	v			Birini iýdirip-geýdirip saklamak, biriniň durmuşyna kömek etmek, idetmek
+EKLENMEK	v			güzeran görmek
+EKLENÇ	n			ýaşaýyş üçin gerekli zatlar, güzeran
+EKLIN				Aýrybaşgalykda ýaşamak, ýeke, özbaşdak, aýry
+EKMEK	v			tohumy ýere sepmek
+EL				Adamyň iki egninden aşak sallanyp durýan organy, gol
+ELEK	n			un elemek üçin gözenekli gural
+ELEMEK	v			elekden geçirmek
+ELENMEK	v			elekden geçirilmek
+ELEŞMEK	v			Elemäge kömekleşmek, kömek bermek
+ELGUŞ				Elde eklenilip, awa salynýan ýyrtyjy guş
+ELIKMEK	v			El öwrenmek, öwrenişmek
+ELIN				Öz eliň bilen, öz gatnaşmagyň bilen öz erkiň bilen, hususy özüň, hut özüň
+ELIP	n			arap elipbiýiniň birinji harpy
+ELLI	num			50 sifriniň ady we onuň mukdary
+ELLIK				Ele geýdirmek üçin matadan, ýüplükden, gaýyşdan edilýän zat, önüm
+ELTI	n			doganlaryň aýallary biri-birine görä
+ELTIŞMEK	v			Bir zady bir ýere alyp barmaklyga kömekleşmek, arkalaşmak, äkidişmek
+ELTMEK	v			bir zady bir ýere alyp gitmek
+EM	n			derman, şypa
+EMAÝ				Ýuwaşlyk bilen seresaplyk bilen, ägälik bilen, aýawly
+EMDIRMEK	v			çagany ýa-da guzyny enesiniň süýdi bilen iýmitlendirmek
+EMENMEK	v			Bir zada ymtylmak, ünsüňi bermek, hantama bolmak, tamakin bolup, dykgat bilen seretmek, ät galmak
+EMGEMEK	v			Bir zady etmek üçin janyňy gynamak, özüňe agram salmak
+EMIR				Buýruk, höküm, bir zat etmäge resmi rugsat, erk
+EMMEK	v			Bir zady sormak, suwuk zady
+EMZIK				Çaganyň sorýan, emýän zady (rezin turba)
+ENAR				Nar
+ENDAM				Beden, organizm, onuň daşky formasy
+ENDIK				Adat bolan häsiýet, gylyk, boluş
+ENDIŞE				Alada, ynjalyksyzlyk, rahatsyzlyk, gorky, gaýgy, ätiýaçlanma, howsala
+ENE	n			çagasy bolan aýal; atanyň ýa-da ejäniň ejesi
+ENTEMEK	v			Kynçylyga, agyr ýagdaýa düşen adama kömek etmek, ony dogry ýola gönükdirmek, goldamak
+ENÇE	num			birnäçe, köp
+EPILMEK	v			bükülmek
+EPIN				Bir zadyň epik ýeri, epilen, ýygyrt atan ýeri
+EPLEMEK	v			Bir zady bükmek, gat-gat etmek
+EPLETMEK	v			Bir zady bükdürmek, gat-gat etdirmek
+EPLEŞMEK	v			Bir zady eplemäge, bükmäge, gat-gat etmäge kömek bermek, kömekleşmek, arkalaşmak
+EPMEK	v			eplemek
+ERA	n			taryhyň uly döwri; ýyl hasaby
+ERBET	adj			ýaman, gowy däl
+EREDILMEK	v			Ergin edilmek, ergin, suwuk hala getirilmek
+ERGIN	n			bir maddanyň suwuklykda eremeginden emele gelen garyndy
+ERIK				Sarymtyl-gyzyl süýji iýmişli agaç hem-de onuň miwesi
+ERIN				Dodaklaryň çowlanyp birleşýän ýeri, dodak
+ERIŞ				Ýüňden inçe egrilen ýüplük; dokalýan zadyň ýüplükden edilýän esasy
+ERJEL				Bir işi amala aşyrmakda tutanýerli, gaýduwsyz, öz diýenli, kesir
+ERJEŞMEK	v			Bir işi etmäge girişmek, bir işe baş urmak; biriniň garşysyna çykmak, biri bilen baş dalaşmak
+ERK	n			öz islegiňe görä hereket etmek güýji
+ERSMEK	v			Üýtgemek, özgermek
+ESAS	n			bir zadyň düýbi, binýady
+ESASY				Has ähmiýetli, möhüm, wajyp, baş
+ESELMEK	v			Hondan bärsi bolmak, gopbarmak
+ESEN	adj			sag-aman, sagdyn
+ESER	n			ýazyjynyň ýa-da suratkeşiň döreden işi
+ESGER	n			goşunda gulluk edýän adam
+ESGERI				Üzümiň bir sorty
+ESGI				Ownuk-uşak mata bölegi, gyýkyndy, köne-söne mata bölegi
+ESKIZ	n			suratyň ýa-da işiň ilkinji çyzgysy
+ESLI	adv			ep-esli, köp
+ESTON	n			Estoniýanyň esasy ilatyna degişli adam
+ET	n			malyň, guşuň iýilýän ýumşak ýeri
+ETAP	n			bir işiň aýratyn bölegi, döwri
+ETDIRMEK	v			Bir işi amala aşyrtmak, ýerine ýetirtmek, ýüze çykartmak
+ETIGMEK	v			Özüňi tutmak, gurplanmak, daýanmak, semremek
+ETIK				Etika degişli bolan, ahlaky
+ETLI	adj			içinde eti bolan
+ETMEK	v			bir işi ýerine ýetirmek
+ETNIK				Haýsy hem bolsa bir halka, onuň medeniýetine degişli bolan
+EZINMEK	v			Özüň üçin bir zady ezmek, suwa ýatyrmak
+EÇILMEK	v			sahylyk bilen paýlamak
+EÝE	n			bir zadyň hojaýyny
+EÝER				Üstünde oturmak üçin gylýala salynýan esbap
+EÝLE	adj			şonuň ýaly, şeýle
+EŇMEK	v			Dogry hem bolsa, nädogry hem bolsa öz diýeniňi tutup oturmak
+EŞEK	n			uzyn gulakly, ýük daşaýan öý haýwany
+EŞEN				Mal guzlan wagtynda, çaga bolanda düşýän ýuka et bardasy, çaganyň «ýoldaşy»
+EŞIK	n			geýim
+FARAON				Gadymy Müsür patyşalarynyň tituly
+FLORA				Ösümlik dünýäsi
+FORMAL				Formalizme esaslanýan, formalizm prinsiplerinde bolan
+FRANK				Fransiýa, Belgiýa ýaly käbir daşary ýurt döwletleriniň pul birligi
+GABA	adj			göwrümi uly, ýumşak we çişik
+GABADYL	v			daşy gabalyp alynmak
+GABALMAK	v			daşy gurşalmak
+GABANMAK	v			Gabanjaňlyk etmek, gabanjaň gylykda bolmak, özgelerden gysganmak
+GABAT	n			bir zadyň garşysy, dogry öňi
+GABYR				Meýit gömlen çukur, mazar, gör
+GADAR				Näçe gezek, birnäçe ýola, köp gezek, şunça
+GADYR	n			hormat, sylag, gymmat
+GADYRLY				Sylagy bar bolan, hormatly, hormat goýýan
+GAGŞAMAK	v			Gyzdyrmak, gorkmak ýa-da üşütmek zerarly sandyramak, titremek, galdyramak
+GAHAR	n			gaty närazylyk duýgusy, gazap
+GALA	n			daşy beýik diwar bilen gurşalan berkitme
+GALAK				Ýaryşda we ş.m. yza galýan, yzda barýan, astyn
+GALAM	n			ýazuw ýazylýan gural
+GALBAN				Tümmerip duran, galyp duran
+GALDYRAMAK	v			gagşamak
+GALKAN				Söweşde tyg-zarbadan goranmak üçin, tegelek, gapak görnüşli, elde göterilýän metaldan edilen gadymy gural, enjam
+GALKAŞMAK	v			Köp bolup bilelikde galgamak, ygyp durmak, pasyrdaşmak, ýelpeseleşmek, uçganaklap görünmek, ýörmek
+GALKMAK	v			ýokaryk göterilmek
+GALMAK	v			gitmän, bir ýerde saklanyp durmak
+GALP	adj			ýasama, hakyky däl
+GALYP				Zadyň keşbini, formasyny berýän enjam, ýasama şekil, ülňi
+GALYŇ	adj			ýuka däl, ýogyn
+GALŇAMAK	v			Öňküden galyň bolmak, has küti bolmak
+GAM				gaýgy
+GAMA				Iki ýüzli uzyn ýasy tyg, hanjar
+GAN	n			damarlarda aýlanýan gyzyl suwuklyk
+GANAMAK	v			Gan çykmak, teniňden, ýaradan we ş.m. gan akmak
+GANAR				Irimçik dokalan matadan edilýän ullakan halta, gap
+GANAT	n			guşuň uçmagyna kömek edýän agzasy
+GANHOR	n			gan dökýän, zalym adam
+GANMAK	v			suwsuzlygy ýa-da höwesi kanagatlanmak
+GANT	n			süýji ak bölek, şeker
+GANYM				Duşman, ýowuz, zalym
+GAP	n			içine bir zat salmak ýa-da guýmak üçin ulanylýan zat
+GAPAN	n			haýwanlary tutmak üçin gurulýan duzak
+GAPGARMAK	v			Gabyň içine salmak, zady gaba ýerleşdirmek
+GAPLAMAK	v			gaba salmak
+GAPLANMAK	v			gaba salynmak
+GAPLAŇ	n			pişikler maşgalasyndan uly ýyrtyjy haýwan
+GAPY	n			jaýa girilýän we çykylýan ýer
+GAPYK				Bagly, ýapyk
+GAPYRGA				Oňurga süňki bilen döşi birleşdirýän ýasy plastinka görnüşli uzyn süňki
+GAR	n			gyşyna ýagýan ak, sowuk ygal
+GARA	adj			kömrüň reňki, ak däl
+GARAGUŞ	n			uly ýyrtyjy guş
+GARALMAK	v			Ara alnyp maslahatlaşmak, seredilmek
+GARANMAK	v			Töweregine garamak, eýläňe-beýläňe seretmek, äňetmek
+GARATMAK	v			Seretdirmek, bakdyrmak
+GARAZ				Nähili hem bolsa, ahyrsoň, her niçik-de bolsa, mahlasy
+GARAŇKY	adj			ýagtylygy bolmadyk
+GARAŞMAK	v			birine ýa-da bir zada sabyr edip durmak
+GARAŞYLMAK	v			Biriniň gelerine ýa-da bir zadyň bolaryna garaşyp oturylmak, göz dikilmek
+GARGA	n			gara reňkli, gaty sesli guş
+GARGAŞMAK	v			Bilelikde gargamak, köp bolup gargyş etmek; biri-birine gargamak
+GARGY				Syrdam ösýän, bogun-bogun, uzyn ýogyn gamyş
+GARK	n			suwa batma
+GARMA				Eriş gyzyl ýüpekden, argajy gara ýüplükden edilip, elde dokalýan zol-zol mata
+GARMAK	v			zatlary biri-birine goşup bulamak
+GARNAMAK	v			Öldürilen malyň garnyny dilip, iç goşuny çykarmak, aýyrmak
+GARP				(köne) Gündogaryň garşysy, günbatar
+GARSA				Birden, çalt, tiz, birdenkä
+GARYLMAK	v			başga zat bilen garyşdyrylmak
+GARYN	n			iýlen iýmitiň düşýän ýeri, aşgazan
+GARYNDY				Bir zadyň içine garylýan, goşulýan zat
+GARYŞ				Eliň başam barmagy bilen külem barmagynyň arasynda deň bolan uzynlyk ölçegi
+GARYŞLAMAK	v			Garyş bilen ölçemek
+GARŞA				Köne adat boýunça gelinlik gyz alyp, ýerine gyz bermeklik däbi
+GARŞYLAMAK	v			Öňünden çykmak, garşy almak
+GAT	n			üst-üstüne goýlan zadyň bir gatlagy
+GATAMAK	v			Çygy gidip berkemek, gurap gaty hala öwrülmek, gaty bolmak
+GATMAK	v			Goşmak, garmak, birikdirmek
+GATNAMAK	v			Belli bir punktlar arasynda ýöremek, hereket etmek (ulag hakda)
+GATY	adj			berk, ýumşak däl
+GATYK	n			uýadylan süýt
+GATYLMAK	v			Goşulmak, garylmak
+GATYR				Erkek eşek bilen baýtalyň çakyşmagynda emele gelen haýwan
+GATYŞMAK	v			garyşmak
+GAZ				Suwda ýüzüji, ýabany ýa-da eldeki, uzun boýunly guş
+GAZALAMAK	v			Gaz bermek, gaz goýbermek
+GAZAN	n			nahar bişirilýän uly metal gap
+GAZANÇ				Alynýan girdeji, hak, düşewünt
+GAZMAK	v			Gazylýan gural arkaly ýeri köwmek, ýeri oýmak, gazy işlerini geçirmek
+GAZNA	n			döwletiň pul we gymmatly zatlarynyň saklanýan ýeri
+GAZY				Suwaryş kanallaryny, ýaplary gazmak işi, haşar işi
+GAZYLMAK	v			Ýeriň we ş.m. içiniň oýulyp alynmagy, gazy işi geçirilmek, gazyp goýulmak
+GAÇAK	n			bir ýerden gaçyp giden adam
+GAÇMAK	v			howpdan ýa-da birinden çalt uzaklaşmak
+GAÇYL	v			bir ýerden ýa-da howpdan gaçyp gidilmek
+GAÝ	n			güýçli ýel, tupan
+GAÝA	n			dagyň dik daşly ýeri
+GAÝALMAK	v			Gaýma bilen nagyş edilmek
+GAÝAMAK	v			Gaýma bilen nagyş etmek
+GAÝATMAK	v			Gaýma bilen nagyş etdirmek, gaýmalatmak, gaýma gaýatmak
+GAÝRY	prep			başga, özge
+GAÝTMAK	v			yzyna dolanmak
+GAÝYN				Gelniň ýa-da onuň adamsynyň ata-eneleriniň we özlerinden uly dogan-garyndaşlarynyň garyndaşlyk aragatnaşygyny aňladýan söz
+GAÝYP	adj			göze görünmeýän, ýiten
+GAÝYŞ				(şiwe) Belke ýaly ýaýylyp bişirilýän naharyň bir görnüşi
+GAÝZA				Ýüzi galyň, utançsyz, haýasyz
+GAÝÇY				Mata we ş.m. zatlar kesilýän, gyrkylýan goşa tygly gural
+GAŇRAK				Owlak-guzy tutar ýaly ujy gaňyrçakly taýak
+GAŇYRMAK	v			Bir ýan ýüzüne egmek, bir tarapa egreltmek; tersine egmek, tersine towlamak
+GAŞ	n			gözüň ýokarsyndaky gyl hatary
+GAŞAMAK	v			Gijeýän ýeriňi dyrnagyň bilen gazamak
+GAŞLAK				Gaşlaryny arasy atyşyp duran gür gaşly, uly gaşly
+GELIN	n			täze durmuşa çykan aýal; ogluň aýaly
+GELMEK	v			bu ýere ýakynlaşmak ýa-da ýetmek
+GENDE	adj			porsy ysly, hapa
+GEP	n			söz, gürrüň
+GEREK	adj			zerur, derkar
+GERIM				Işiň ýaýbaňlanyşynyň, baryş, gidiş depgininiň möçberi
+GERINMEK	v			Ýadawlyk we ş.m. zerarly göwre we gol damarlaryňy ýazyşdyrmak, elleriňi ýazgyn uzadyp, aşak-ýokaryk hereket etdirmek
+GERIŞ	n			dagyň ýokarky uzyn bölegi
+GERMEMEK	v			Her ujuny bir ýere ildirip, kese goýmak, çekmek
+GERS				Yrgyldy tizliginiň ölçeg birligi
+GERT				Un üwelen wagtynda tozap düşýän un kirşeni, çaň tozan
+GEZILMEK	v			Gezelenç edilmek, aýlaň-çaýlaň edilmek
+GEÇI	n			şahly, süýt berýän ownuk mal
+GEÇIRIM				Dözmezçilik, rehim, ötürim
+GEÇMEK	v			bir ýerden aňryk gitmek
+GEÝDIRMEK	v			Eşigini egnine sokmak, eşigini ýeňlendirmek, geýindirmek
+GEŇ	adj			haýran galdyryjy, täsin
+GEŇEŞ				Bir mesele baranda edilýän maslahat
+GEŇEŞÇI				geňeşdar
+GIDILMEK	v			Bir ýere barylmak, baryp gelinmek
+GILE				Öýke-kine, närazylyk
+GIRELGE				Jaýyň we ş.m. içine girilýän ýer, gapy
+GIRI				Eliň içi, penje aýa
+GIRMEK	v			daşyndan içine geçmek
+GITMEK	v			bir ýerden başga ýere ugramak
+GIZLEMEK	v			Birinden ýaşyrmak, ýygşyrmak
+GIZLENMEK	v			Bukulmak, birinden ýygşyrylmak, ýaşyrylmak
+GIÇ	adv			wagtyndan soň, ir däl
+GIŇ	adj			dar däl, ini uly
+GOBSUNMAK	v			Ýeriňden turjak bolup synanyşmak, hereket etmek
+GOH				Şowhunly çykýan gykylyk, galmagal, gopgun
+GOJA	n			ýaşy uly, garry erkek adam
+GOL	n			adamyň egninden barmaklaryna çenli bölegi
+GOLAK				Goly bolmadyk, eli kesik, golsuz
+GOLAN				Öýüň gamşynyň daşyndan aýlanýan ýüp
+GOLDAMAK	v			Arka çykmak, kömek bermek, garaşyk etmek
+GOLLANMAK	v			Bir zady öz işiňde peýdalanmak, ulanmak
+GOLÇA				Ýag, bal we ş.m. zatlar salar ýaly agzy giň içi syrçaly kiçijik küýze
+GOM				Güýçli ýel zerarly deňizde emele gelýän uly tolkun, güýçli tolkun
+GONMAK	v			uçup gelip, bir zadyň üstüne düşmek
+GOR	n			geljek üçin toplanan zat, ätiýaçlyk
+GORAGÇY	n			bir zady ýa-da birini goraýan adam
+GORALMAK	v			Esewanlyk edilip saklanmak, gorap saklamak üçin gözegçilik edilmek, garawulçylyk edilmek
+GORAMAK	v			howpdan, zyýandan saklamak
+GORANMAK	v			özüni howpdan saklamak
+GORATMAK	v			Gözegçilik etdirmek, gorap saklamak, garawulçylyk etdirmek, seretdirmek
+GORAÝJY				goragçy
+GORHANA				Ok-däri we ş.m. partlaýjy maddalar saklanylýan jaý, sklad
+GORSALMAK	v			Biri tarapyndan otda köselmek
+GORULMAK	v			Aşaklyga süýşüp dökülmek, guýulmak
+GORUM				Gäminiň düýbi
+GORÇY				Gor tutýan
+GOTAN				Alkymy holtumly, uzyn çüňkli, suwly ýerlerde ýaşaýan uly ak guş
+GOW				Ýylanyň hamynyň daşyndan sypyrylyp aýrylýan ýukajyk ýargak
+GOWA				Guýudan suw çekmek üçin ulanylýan, gönder we ş.m. berk zatdan edilen gap
+GOWAK				Dagyň depäniň we ş.m. ýüzündäki, düýbündäki, içindäki ullakan çukur, uly köwek ýer
+GOWAÇA				Pagta hasylyny berýän ösümlik
+GOWKA				Nahara atmak üçin ýüňi ýörite aýrylan we otda çawlanan dowar derisi
+GOWRUŞMAK	v			Gowurmaga kömek etmek, bile gowurmak
+GOWUR				Galmagal, zenzele
+GOÇ	n			erkek goýun
+GOÇAK				Goçuň şahyna meňzetmek bilen, hala, aýal geýimlerine salynýan nagyş
+GOÇGAR				Kiçi goç, goçuň balasy
+GOÝALMAK	v			Suwy azalyp goýy bolmak, suwuklygy aýrylmak
+GOÝMAK	v			bir zady bir ýerde ýerleşdirmek
+GOÝY	adj			suwuk däl, gatyrak
+GOŞA				Iki jübüt
+GRANIT	n			gurluşykda ulanylýan gaty dag jynsy
+GUBA				Gyzgylt-goňur reňk (düýäniň, gazyň reňki hakda)
+GUBUR	n			ölen adam jaýlanýan ýer, gabyr
+GUDA				Gyz çykaran maşgala bilen şol gyzy gelin edinen maşgala arasyndaky ýakynlyk aragatnaşygyny aňladýan söz
+GUDRAT	n			adatdan daşary güýç
+GUGARMAK	v			Boşap galmak, taňkyrap galmak, hiç zatsyz galmak
+GUL	n			erki başganyň elinde bolan adam
+GULAK	n			eşidiş agzasy
+GULAN				Gylýallar maşgalasyndan bolan ýabany haýwan
+GUM	n			ownuk däneli çäge; çöl
+GURAK	adj			ygaly az, çygsyz
+GURAL				Zat ýasamak, bejermek, işlemek üçin ulanylýan enjam, şaý, ýaragy, serişde
+GURAMAK	v			bir işi ýa-da çäräni taýýarlap geçirmek
+GURAŞMAK	v			Gurap başlamak, yzgary çekilişmek, sarygyşmak
+GURDAMAK	v			Malyň ýarasyna düşen gurdy aýyrmak
+GURDATMAK	v			Malyň ýarasyna düşen gurdy birine aýyrdyrmak
+GURMAK	v			jaý ýa-da başga zat salmak
+GURT	n			möjek, ýyrtyjy haýwan; gurçuk
+GURY	adj			suwy, çygy bolmadyk
+GURÇUK	n			aýaksyz, süýrenip ýören ownuk jandar
+GURŞALMAK	v			Daş-töweregi gabalmak, daşy alynmak
+GURŞAMAK	v			daşyny almak, gabamak
+GUSMAK	v			Iýeniň agzyňdan gelmek, iýeniňi gaýtarmak, gaýtarmak
+GUTY	n			zat salynýan gapakly gap
+GUW	n			uzyn boýunly, owadan ak suw guşy
+GUÇMAK	v			Bagryňa basmak, gujagyňa gysmak, gujaklamak
+GUÝRUK	n			haýwanyň yz tarapyndaky sallanyp duran agzasy
+GUŞ	n			(zool.) Bütin bedeni ýelek bilen örtülen, goşaganatly, oňurgaly uçýan haýwan
+GUŞA	n	guş		ganatly we ýelekli jandar
+GUŞAK	n			bile daňylýan mata
+GUŞAKLAMAK	v			biline guşak guşamak
+GUŞAMAK	v			Biline guşak daňmak, oramak, baglamak
+GUŞATMAK	v			Birine biliňe guşak daňdyrmak, guşak oratmak
+GYBAT	n			biriniň yzyndan aýdylýan ýaman gürrüň
+GYK				Düýe, goýun, geçi ýaly haýwanlaryň öň iýen zadyndan gäwüşemek üçin ýaňadandan agyz boşlugyna getirýän bölegi
+GYL				Adamynyň we süýtemdirijileriň bedeninde bolýan inçejik tüý
+GYMYRSY				Köpçülikleýin (ýörelende)
+GYN	n			pyçagyň ýa-da gylyjyň gaby
+GYNANMAK	v			Ýüregiň awamak, nebsiň agyrmak, gussa çekmek, ökünmek
+GYNATMAK	v			Güzap görkezmek, sütem etdirmek, horlatmak
+GYRA	n			bir zadyň çeti
+GYRAN				gyrgyn
+GYRAT				Deň, barabar, laýyk
+GYRAŇ				Käbir zatlaryň erňegindäki burç, çüňk
+GYRDAMAK	v			Büdür-südür ýerini gyryp düzlemek, ýonup ýylmamak, rendelemek, tekizlemek
+GYRDY				Jikge we towha taraplary ýylmanan aşyk
+GYRGY				Meleräk reňkli, aw awlaýan kiçiräjik ýyrtyjy guş
+GYRKMAK	v			Malyň ýüňüni gyrkylyk bilen almak
+GYRMAK	v			köp mukdarda ýok etmek
+GYRPA				Sähel zada tisginýän, gypjynýan, gypjyk
+GYRPAK				Suwuň ýüzündäki doňan ýukajyk buzly gatlak, gaýmak
+GYRPMAK	v			Gözüňi çalt ýumup açmak
+GYRYM				Iki öýdümden soň, iki setir çitilenden soň, çitilen ýüpleri endigan gyrmaklyk prosesi
+GYRYMSY				Her tüýsli kelte boýly (agaç we ş.m.)
+GYRYNMAK	v			Özüň üçin gyrmak, gyryp almak
+GYSGA	adj			uzyn däl, kelte
+GYSMAK	v			iki tarapdan basmak
+GYSY				Iki dagyň biri-birine golaýlaşýan aralygy, ýoly daralýan ýeri
+GYSYM				Eliňi ýumanyňda, eliň içinde emele gelýän boşluk
+GYSYR				Bogaz däl, gaýmadyk (mal hakda)
+GYT				Bol däl, selçeň tapylýan, selçeň bolýan, az
+GYTAK				Göni däl, dogry däl, gyşyk
+GYTALMAK	v			Gyt bolmak, selçeň tapylmak, azalmak
+GYZ	n			zenan çaga; durmuşa çykmadyk zenan
+GYÝA				Kese, ýanyn, gyşyk
+GYÝY				Içmek, ädik, çokaý we ş.m. tikilende, berklik üçin iki deriniň, gaýşyň sepleşýän ýeriniň arasynda goýulýan zolak gaýyş, deri
+GYÝYLMAK	v			Ýiti zat bilen kesilmek, dilinmek
+GYÝYNMAK	v			Özüň üçin zat kesmek, dilip, kesip almak
+GYÝYŞMAK	v			Gyýmaga, kesmäge kömek etmek, kömekleşmek
+GYŇAK				Çöregiň gyrasyndaky kitirdewük
+GYŇYR				Ýüzi agyr, gagal, hyrsyz
+GYŞ	n			ýylyň iň sowuk pasly
+GYŞLAMAK	v			gyşy bir ýerde geçirmek
+GYŞYK				Duruş ýagdaýy göni däl, dim-dik däl, egri, kese
+GÄLE				Ýala gelen urkaçy möjek
+GÄN				Malyň etiniň, ýagynyň içinde bolýan ownujak mäz, düwün
+GÄNE				(şiwe) mütrük
+GÄR				Galapyn aýaklary, gulagy we ýaňagy gyzgylt goňur (geçi we ş.m. haýwan hakynda)
+GÖK	adj			asmanyň reňki; asman
+GÖL				Halynyň we palasyň ýüzüne salynýan uly esasy nagyş
+GÖLE				Sygryň, sugunyň heniz ýaşyna ýetmedik çagasy, tana
+GÖLERMEK	v			Aýaklaryny uzyn salyp-çäşerip çişip ýatmak (haýwan barada)
+GÖN				Aýakgap we ş.m. tikmek üçin işlenen ham, deri
+GÖR				Ölen adam jaýlandan çukur, gabyr, mazar
+GÖRELDE				Tejribe sapak almak mümkin bolan nusga tälim alar ýaly hereket, gylyk-häsiýet
+GÖWÜN				Içki dünýä, ýürek, isleg
+GÖZ	n			görüş agzasy
+GÖZEMEK	v			Çuwalyň horjuny we ş.m. gabyň içinden zat dökülmez ýaly köjüglerinden eýläk-beýläk atanaklaýyn ýüp geçirip daňmak
+GÜL	n			ösümligiň owadan açylýan bölegi
+GÜLE				Argaç geçirer ýaly, erişleriň arasyny açmaga hyzmat edýän, keseligine duran goşa gargynyň daşyna saralan eriş-dokma tara guraly
+GÜLMEK	v			Gülki döretmek, yzly yzyna gülküli ses çykarmak
+GÜLÜŞMEK	v			Bilelikde gülmek, köpçülik bolup gülmek
+GÜLŞEN				gülzar
+GÜN	n			Ýere ýagtylyk we ýylylyk berýän ýyldyz; 24 sagatlyk wagt
+GÜNEŞLI	adj			güneş düşýän, açyk (howa)
+GÜNI	n			bir adamyň aýallary biri-birine görä
+GÜNORTA	n			günüň ortasy; demirgazygyň garşysyndaky tarap
+GÜR	adj			örän ýygy (saç, tokaý)
+GÜRLEMEK	v			sözlemek, gepleşmek
+GÜRLEŞMEK	v			Pikir alyşmak maksady bilen gepleşmek, gürrüň edişmek, sözleşmek
+HABAR	n			bolan waka barada maglumat
+HAK	n			hakykat, adalat; edilen iş üçin tölenýän pul
+HAKYNA				Hakyna tutulan, bir işde hak berlip işledilýän, hyzmat etdirilýän, bir işi hak alyp ýerine ýetirýän
+HAL	n			Durmuş, ýagdaý, ahwal, gujur, tap
+HALAMAK	v			Ýürekden söýmek, mähriň almak, gowy görmek, göwne ýakmak, ýaramak
+HALANMAK	v			Öz göwnüňe, ýüregiňe ýaraýşyna görä hereket etmek isläniňi etmek
+HALAT	n			uzyn, öňi açyk ýeňil geýim
+HALAŞMAK	v			Biri-birini söýmek, biri-biriňi halamak, gowy görüşmek, göwneşmek
+HALTA				Külke we ownuk predmetleri salmak, guýmak üçin matadan tikilen gap
+HALWA	n			un, ýag we şekerden taýýarlanýan süýji
+HALY				Dürli reňkdäki ýüplerden çitilip dokalýan gymmat bahaly düşek
+HALYLY				Ir bişýän üzümiň bir sorty
+HALYS	adv			örän, düýbünden
+HAM	n			haýwanyň derisi
+HAMYR	n			suw bilen garylyp ýugrulan un
+HAN	n			öňki döwürlerde ýurduň ýa-da iliň hökümdary
+HANY	adv			«nirede?» diýen manydaky sorag sözi
+HANYM	n			zenana hormat bilen ýüzlenme
+HAP				Ary çakjak bolanda, özüňi goramaklyk maksady bilen aryny kowmak üçin aýdylýan söz
+HAPA	adj			arassa däl, kirli
+HAR	adj			gadyry bilinmeýän, äsgerilmeýän
+HARABA				Ýykylyp, ýumrulyp galan jaý
+HARAP	adj			bozulan, zaýalanan
+HARBY	adj			goşuna, urşa degişli
+HARLAMAK	v			Harryldyly ses çykmak, harryldyly seslenmek
+HARP	n			elipbiýdäki belgi
+HARYT				Satmak, satyn almak, çalyşmak ýoly bilen köpçülige ýaýradylýan bahaly zähmet önümi
+HARÇ				Eklenç, ýaşaýyş üçin sarp edilýän serişde, harajat, pul, sowalga
+HARÇLAMAK	v			Harç etmek, sarp etmek, sowmak, ýoklamak
+HASA	n			ýöremäge kömek edýän taýak
+HASAP	n			sanamak, sanyny kesgitlemek
+HASY				Ýalta, iş oňarmaýan, hapysa
+HASYL	n			ekinden ýygnalan önüm
+HAT	n			birine ýazylyp iberilýän ýazgy
+HATA	n			ýalňyşlyk
+HATAP				Howudyň öň tarapynyň üstünden goýlup berkidilýän, toýnuk şekilli dört bölek agaç
+HATAR	n			howp; yzly-yzyna duran zatlar
+HATYRA	n			hormat, sylag; ýatlama
+HAW				It üýrende ýa-da it üýren ýaly edilip biri gorkuzyljak bolnanda çykýan ses
+HAWA	part			razylygy aňladýan söz
+HAWLAMAK	v			Hawwuldyly ses etmek, hawwuldyly ses çykarmak
+HAÇ				Hristian dininiň atanak görnüşli simwoly
+HAÝ				Güýç, kuwwat, gujur
+HAÝA				Utanç, şerim
+HAÝAT	n			howlynyň daşyna aýlanan diwar
+HAÝBAT				Birine ýa-da bir zada edilýän abaý-syýasat
+HAÝSY	pron			birnäçe zadyň birini soramak üçin ulanylýan söz
+HAÝYR	n			peýda; ýagşylyk
+HAŞAL				Mal-gara iýer ýaly dürli görnüşdäki gyrymsy ot-çöp, ýabany ösümlik
+HAŞLAMAK	v			Haşçyldyly ses çykmak, haş-haş etmek, haşçyldyly seslenmek
+HEK	n			diwar agartmak üçin ulanylýan ak madda
+HEKAÝA	n			gysga çeper eser
+HEKAÝAT				Bolup geçen ýa-da bolup duran waka, hadysa, ýagdaý
+HEKLEMEK	v			Hek çalmak, hek bilen agartmak
+HELEMEK	v			Sygra we ş.m. mala bermek üçin suwuk hamyr görnüşinde edilýän hörek, iýmit, bulamak
+HELEÝ	n			aýal, zenan (gepleşikde)
+HEMAÝAT	n			kömek, goldaw
+HEMLE				Gaharly edilýän abaý-syýasat, urulýan azm, gahar
+HEMME	pron			ähli, bary
+HENIZ	adv			şu wagta çenli, entek
+HET	n			çäk, serhet
+HEZIL	adj			göwnüňi açýan, lezzetli
+HEÝ				Hiý, hiý-de, asyl, eýsem, düýbünden
+HEÝKEL	n			daşdan ýa-da metaldan ýasalan adam şekili
+HEÝLE				şeýle
+HIL	n			bir zadyň gowulyk derejesi, görnüşi
+HILE				Durmuş bilen baglanyşykly guralýan ýeserlik, emel, mekirlik, bahana
+HIN				Mör-möjekleriň, süýrenijileriň we ş.m. ýatýan, ýaşaýan deşigi, öýi
+HOL				«Ol, holha, honha, hona, ho, şol» ýaly many aňladýan görkezme çalyşmasy
+HONA				honha
+HOR	adj			arryk, eti az
+HORA				Suwy süýjemedik, bişmedik, gök, turşy (Esasan üzüm hakda)
+HORAN				Her bir zady işdämen iýýän, iýermen, işdäli, işdämen
+HORLAMAK	v			Horruldyly seslenmek, uklap hor çekmek
+HORTUM				Piliň turba görnüşli uzyn burny
+HOSSA				Kynçylyk, bökdenç, päsgelçilik, dert
+HOSSAR				Biri bilen garyndaşlyk gatnaşygy bolan, hal-ahwalyny sorap durýan adam, dogan-garyndaş
+HOW				Birine ýüzlenmegi aňladýan ümlük
+HOWA	n			Ýeri gurşap alan, dem alynýan gaz
+HOWALA				Bat, hyýal, meýil
+HOWALANMAK	v			asmana göterilmek
+HOWLY	n			jaýyň daşyndaky aýlanan meýdança
+HOWUZ				Içinde suw saklamak üçin ýörite gazylyp bejerilen uly we çuň çukur
+HOZ	n			gaty gabykly, içi maňyzly miwe
+HOZA				Hoz görnüşli kümüşden ýasalýan togalak bezeg şaýy
+HUM				Daşy syrçaly ýa-da syrçasyz ullakan küýze, gap
+HUT				«Dogrudan-dogry, hakykatdan, tüýs, edil» diýen many aňladýan söz
+HYNA				Saç, dyrnak reňklenýän, gyzyl-sary reňk alynýan ösümlik we şol reňk, boýag
+HYR				Ýörite kesilip edilýän spiral görnüşli nurbat aýlawy; tüpeňiň niliniň, maşynyň turbajyk -- naýça pisint şaýlarynyň içindäki çyzyk-çyzyk ýol
+HYRAÇ				Orta asyrlarda Gündogar ýurtlarda daýhanlara salnan salgyt
+HYRLY				(köne) Niliniň içine hyr edilen, agzyndan doldurylyp, ýeke gülle atýan mäşeli tüpeň
+HYSLAMAK	v			hyssyldamak
+HYÝAL	n			göz öňüne getirilýän zat, arzuw
+HYÝALY				Hakyky bolmadyk, boş arzuw, toslama, fantastik
+HYÝAR	n			uzynja, ýaşyl gök önüm
+HÜÝR				(köne) Owadan, görmegeý, şekilli, näzenin
+HÜÝT				Örän gara, gap-gara, gurumly
+IBERMEK	v			Birini ýa-da bir zady bir ýere ugratmak, ýollamak, göndermek
+IDEG	n			seretmek, alada etmek
+IDEMEK	v			Işde, gepde-gürrüňde göwnüňe çiglik giden zady täzeden anygyna ýetmek üçin derňemek, barlamak
+IDEŞMEK	v			Gözleg edişmek, agtaryşmak, gözleşmek
+IDILMEK	v			Yzyň bilen çekilip ýöredilmek, yzyň bilen idip äkidilmek
+IDIN				Rugsat, ygtyýar, jogap
+IGDE				Ownujak ýaprakly, daşy ýukajyk gabykly miwe getirýän ullakan agaç we onuň miwesi
+IGE				Metal gurallary ýiteltmek, büdür-südür ýerlerini ýonmak, olara diş kesmek üçin ulanylýan ýüzi ownuk hem iri dişli polat esbap
+IGELEMEK	v			Ige bilen ýiteldilmek, ige bilen ýonmak, ýylmamak
+IGENMEK	v			Birinden ýa-da bir zatdan nägile bolup, igençli söz aýtmak, iňirdäp käýinmek, iňirdemek
+IKI	num			2 sifriniň ady we onuň mukdary
+IKILENÇ	adj			esasy däl, ikinji orundaky
+IL	n			halk, ilat; ýurt
+ILAT				Bir ýurtda, şäherde we ş.m. ýaşaýan halk, il
+ILDEŞ				Bir ilden, ýurtdan bolan, ili bir bolan, watandaş
+ILDIRMEK	v			Bir zady ildirgiçden asmak, asyp, ötürip goýmak
+ILIK				Geýime ýa-da başga zatlara ildirmek üçin dakylýan düwme, sadap
+ILIŞMEK	v			bir zada dolaşyp ýa-da ýelmeşip galmak
+ILKI				Ozaly bilen, öňürti, başda, deslap
+ILTEŞMEK	v			Çala ilişip durmak, çala daňylmak, çatylmak, baglanmak
+ILÇI				Ýokary derejeli diplomatik wekil
+IMAN				Musulman dinine bolan ynanç, uýmaklyk, musulman dinini açyk ykrar etmeklik
+IMPORT				Bir ýurda daşary ýurtdan haryt getiriş
+IN				Ten, beden, endam
+INDEMEK	v			aladalanmak, ynjalyksyzlanmak; (köne) çagyrmak
+INDERMEK	v			aşak düşürmek
+INDI	adv			häzir, şu wagtdan soň
+INE	part			bir zat görkezilende ulanylýan söz
+INELGE				Aşak düşülýän, aşak inilýän ýer, aşak düşer ýaly ýapgyt ýer
+INEN				Enelik jynsy bar bolan, urkaçy (düýe barada)
+INER	n			güýçli erkek düýe
+INI	n			özüňden kiçi erkek dogan
+INIL	v			aşak düşülmek
+INIŞ				Aşak tarapa bolan ýapgyt, eňňit, inelge
+INLI	adj			eni uly, giň
+INÇE	adj			ýogyn däl, näzik
+INÇELIK	n			inçe bolmaklyk; näziklik
+INÇELMEK	v			inçe bolmak
+IRDEN	adv			günüň başlanýan wagty, säher
+IRIKMEK	v			Bir zatdan irmek, halys bolmak, ýadamak, berçikmek
+IRINMEK	v			Bir işi göwünli-göwünsiz etmek, irinjeňlik bilen ýerine getirmek
+IRIZMEK	v			Bizar etmek, ýürege düşmek, bizar peteňe getirmek, ýadatmak
+IRLEMEK	v			Wagtyndan öň gelmek, ir bilen gelmek
+IRMEK	v			Bizar bolmak, halys bolmak, lütüň çykmak, ýadamak
+ISLEMEK	v			Biriniň ýa-da bir zadyň islegini etmek, bir zady höwes etmek, bir zada meýil, arzuw etmek
+IT	n			öýi we süri goraýan, üýrýän öý haýwany
+ITDIRMEK	v			Biriniň ýa-da bir zady çekdirip, öz yzy bilen äkitdirmek, idip ýöretdirmek
+ITINMEK	v			Gün-güzeranyňy ýagşy-ýaman dolandyryp ýörmek
+ITIŞMEK	v			itekleşmek
+ITMEK	v			iteklemek
+IÇ	n			bir zadyň içki tarapy
+IÇEGE				Adamyň we haýwanyň iýmit siňdiriji organyndaky ýumşajyk turba
+IÇERI	n			bir zadyň içki tarapy
+IÇGI				(gepleşik) Içilýän spirtli zatlar
+IÇIKMEK	v			Urulmak zerarly demiň içiňe dolmak, gaty urulmak
+IÇILMEK	v			Içilip gutarylmak, tükedilmek
+IÇIM	n			bir gezekde içilýän mukdar
+IÇIRGI				Eýeriň, gaňňanyň aşagyndan malyň arkasyna salynýan keçe
+IÇIRMEK	v			birine suw ýa-da başga suwuklyk bermek
+IÇLEMEK	v			Bir neme ýag ýygnap semräp ugramak (mal barada)
+IÇLIK				Kostýumyň, paltonyň we ş.m. iç tarapyna tutulýan mata
+IÇMEK	v			suwuk zady ýuwutmak
+IÝIŞMEK	v			Bilelikde çaý-çörek iýmek, nahar edinmek
+IÝMEK	v			nahary çeýnäp ýuwutmak
+IŇ				Öz soňundaky gelýän sözüň manysyny güýçlendirýän ownuk bölek
+IŇLEMEK	v			Iňňildili ses çykarmak, iňňildili ses etmek, iňremek, iňrenmek
+IŞ				Fiziki güýç goýlup edilýän iş
+IŞAN	n			musulman ruhanysy, din ýolbaşçysy
+IŞBIL				Balyk ýumurtgalarynyň tohumynyň massasy, ikra
+IŞIK	n			gapy
+IŞIL	v			towlanyp, ýüp görnüşine getirilmek
+IŞLEMEK	v			zähmet çekmek, iş etmek
+IŞLENMEK	v			taýýarlanmak, bejerilmek
+IŞLIK	n			(gram.) Gymyldy, hereket we gymyldamazlyk ýagdaýy bildirýän söz topary
+IŞMEK	v			Ýüp, ýüplük we ş.m. zatlaryň dinini, taryny birikdirip berkitmek, sapaga, tanapa öwürmek, bükdürmek, towlap ýüp, sapak etmek
+IŞÇEK				Iki ýaşyň içindäki goýun
+JALA	n			Güýçli ýagyş, çabga
+JAN	n			Adamyň psihiki içki dünýäsi, onuň aňy, duýgy-düşünjesi we ş.m
+JANAN	adj			Söýgüli, dildar, mähriban, magşuk
+JANLY	adj			jany bar bolan, diri
+JAR	n			Sil suwunyň akýan ugry
+JAÝ	n			Ýaşamak, işlemek we ş.m. üçin gurlan bina, öý, ymarat
+JEBIR	n			Azap, jepa, görgi, zulum, sütem, horluk
+JEM	n			Goşulanda hasyl bolýan umumy mukdar, san, hemme
+JEREN	n			(zoologiýa) Gum we dag keýiginiň geçisi, keýik
+JIR				Ýuka nah mata
+JORA	n			gyzyň ýa-da aýalyň zenan dosty
+JOÝA				Hatar ekilen ekinlerde hatarlaryň arasyna çekilen darajyk zolak, kiçijik ýapjagaz
+JYGA	n			Gylguýrugyň owadan guýruk ýelegi
+JYRMAK	v			Mata bölegini ýyrtmak
+KADALY				Düzgünli, tertipli, kanunly
+KALINA				Ak gülli ajymtyk gyzyl miwe getirýän gyrymsy agaç
+KALP				(köne) Ýürek, göwün
+KAMAT				(köne) Boý, syrat, kat
+KARAM				Oýnuň we ş.m. düzgünini bozmaklyk, aldaw
+KARAR	n			gelnen netije, çözgüt
+KARARLY				Sabyrly, çydamly, takatly
+KART	n			oýun ýa-da töleg üçin ulanylýan kiçi galyň kagyz
+KARTA	n			ýer ýüzüniň kagyzdaky şekili
+KARY	n			Gurhany ýatdan okaýan adam
+KAST				Betpällik bilen edilýän hereket, öňünden oýlanylan bet niýet, hyýanat
+KATRA				Ownuk damja
+KAZA	n			garaşylmadyk betbagtçylyk
+KAZY	n			şerigat boýunça höküm çykarýan adam
+KAÝYL				Razy, makul
+KEBER				Ýaşy deresoganyň ýapragyna meňzeş, nahar bilen iýilýän ot
+KELEK				Şahy bolmadyk, şahy ýok, şahsyz
+KELEM				Uly ýasy ýaprakly we ýaprak-ýaprak togalak hasyl getirýän bakja ekini hem-de şonuň hasyly
+KELLE	n			bedeniň boýundan ýokarky bölegi, baş
+KEM	adj			az, ýetmeýän
+KEMAN				(köne) ýaý
+KEMEMEK	v			kemelmek
+KEMIS				Doly wagtynda bolmadyk, öz wagtyndan öň bolan, kem
+KEMMEK	v			Nyrhyny azaltmak, bahasyndan aýyrmak, aýyrmak, azaltmak
+KEMPAÝ				(gepleşik) Arka tarap, arka, ýeňse
+KEMSITMEK	v			Kemlik duýdurmak, nägile etmek, çökgün göwünli etmek, bir zatdan göwnüni galdyrmak
+KEMSIZ	adj			kemçiligi ýok, doly
+KENT				(köne) oba
+KER				Eşidiş organlaryndan mahrum bolan, gulagy agyr, eşitmeýän
+KERAMAT	n			adatdan daşary güýç, mugjyza
+KERIM				(köne) Keremli, rehimdar
+KERT				Dagyň ýa-da kenaryň eňňit gyrasy, erňegi
+KERÇ				Käselenen gawunyň ýa-da garpyzyň bir bölejigi
+KES				Her bir adam
+KESEK				Tokgalanyp gatan toprak, tokga tutup gatan toprak bölegi
+KESEL	n			saglygyň bozulmagy, syrkawlyk
+KESELLEMEK	v			Syrkawlamak, nähoşlamak, näsaglamak, hassalamak
+KESGIT				Belli bir netije, karar
+KESIM	n			bir zadyň kesilip alnan bölegi
+KESMEK	v			pyçak ýaly ýiti zat bilen bölmek
+KEÇE	n			ýüňden basylyp taýýarlanýan düşek
+KEÝP	n			adamyň göwün ýagdaýy
+KEŞ				Gowaça ýa-da başga ekinlerde hatar arasyndaky suw akýan ýapjagaz, joýa
+KILEŇ				Başdan-aýak, bary, bütinleý, hemme, ähli
+KILISE				(köne) Buthana, ybadathana
+KILT				Gapa we ş.m. edilýän zülp, gapyny gulplamak üçin ildirgiç
+KIM	pron			adam barada soralýan sorag sözi
+KIMSE	pron			haýsydyr bir adam
+KINE	n			içde saklanýan öýke, gahar
+KIR	n			hapa
+KIRIŞ	n			ýaýyň iki ujuny birleşdirýän ýüp
+KIRLI				Hapa bolan, kirlän, kir ýokuşan, hapalanan
+KIRSIZ				Kiri ýok bolan, kir, hapa ýokuşmadyk, kirlenmedik, kireňsiz, arassa
+KITAP	n			okalýan, sahypaly neşir
+KIÇELMEK	v			göwrümi azalmak
+KIÇELTMEK	v			göwrümini azaltmak
+KIÇI	adj			uly däl, ownuk
+KLAS	n			mekdepde bile okaýan okuwçylar topary
+KLIŞE				Metbugatda çap etmek üçin metaldan ýa-da agaçdan ýonulyp taýýarlanylýan surat şekili
+KOD	n			maglumaty şertli belgiler bilen ýazmak usuly
+KOWGY				Kowup gelýän adam ýa-da adamlar topary
+KULAK				Garyp-batraklary ekspluatirleýän baý
+KYBLA	n			namaz okalanda ýüzlenilýän tarap
+KYLMAK	v			etmek, ýerine ýetirmek (meselem, namaz)
+KYN	adj			aňsat däl
+KYNALMAK	v			Kyn bolmak, müşgil bolmak, çetinleşmek, agyrlaşmak
+KYSSA	n			çeper eser, powest
+KYSYM	n			görnüş, hil
+KÄDI	n			uly, togalak, sary gök önüm
+KÄL				Tebigy oý ýer, uly bolmadyk uzyn çaý, jar
+KÄR	n			adamyň edýän işi, hünäri
+KÄŞIR	n			ýerde bitýän, gyzylymtyl kökli gök önüm
+KÖK	n			ösümligiň ýer astyndaky bölegi
+KÖKE	n			undan bişirilýän süýji önüm
+KÖL	n			akmaýan uly suw howdany
+KÖLEGE	n			ýagtylygyň öňi ýapylanda düşýän garaňky şekil
+KÖMEK				Berilýän hemaýat, ýardam, goldaw
+KÖMELEK	n			tokaýda, çygly ýerde ösýän, galpakly ösümlik
+KÖMÜR	n			ýangyç hökmünde ýakylýan gara jisim
+KÖP	adj			sany, mukdary uly, az däl
+KÖPÜK	n			suwuklygyň ýüzündäki ownuk howa düwmejikleri; ownuk pul
+KÖR	adj			gözi görmeýän
+KÖREMEK	v			Tutaşyp ýanyp başlamak
+KÖW				Suw giden giň oý ýer; çuň oý ýer, oýtak ýer, köwlen ýer
+KÖWMEK	v			Gazyp çukur etmek, oýmak, gazmak (köplenç bir zadyň düýbüni)
+KÖZ				Ýanan agaçdan ýa-da kömürden galan ot, çog
+KÖÇE	n			jaýlaryň arasyndaky ýol
+KÜL				Ýanan zatdan galan çal ýa-da gara reňkli, un ýaly galyndy
+KÜNÇ				künjek
+KÜR				Eşegi, kürräni ýöretmek, kowmak üçin aýdylýan söz
+KÜRE	n			kerpiç bişirilýän uly peç
+LAGAR				Garrap sandan galan, ysgyn-mydardan düşen, hor düşen
+LAGŞAMAK	v			gowşamak, berkligini ýitirmek
+LAGŞARMAK	v			lagşamak
+LAK	n			agajy ýa-da dyrnagy ýalpyldadýan örtük
+LAKAM	n			adama dakylýan goşmaça at
+LAKGA				Süýji suwda ýaşaýan ýasy kelleli uly balyk
+LAKGY				Bolgusyz gürläp ýören, sözüniň, gürrüňiniň ugry-utgasy ýok bolan, ýaňra
+LAL				Gepläp bilmeýän, geplemek ukyby bolmadyk
+LAP	n			öwünjeň, ulumsy gep
+LAWA	n			wulkandan akyp çykýan gyzgyn ergin
+LAWR				Günorta ýurtlarda bitýän, ýapragy oňat ysly, hemişe gök agaç
+LAZYM				Gerek, derkar, zerur
+LAÇYN	n			çalt uçýan ýyrtyjy guş
+LAÝ	n			suwuň düýbüne çökýän palçyk
+LAÝYK	adj			gabat gelýän, mynasyp
+LAÝÇY				Laý işi bilen meşgul bolýan işçi
+LEB				dodak
+LENTA	n			inçe uzyn mata zolagy
+LENÇ	adj			halys ýadan, lütüň çykan
+LET				(köne) Teýene, igenç, iňirdi
+LEÇEK				(köne) gyňaç
+LIPA				Ýaprak ýürege meňzäp duran, güli ysly tokaý agajy
+LIRIK	adj			duýgulary beýan edýän (goşgy, aýdym)
+LODYR				Iş ýakmaýan, ýalta
+LOGIKA				Pikirlenmek kanuny we onuň formasy hakyndaky ylym
+LOGIKI				Logika degişli bolan, logika has bolan
+LOKGA				Bir tutuş bölek, tokga, togalak, topbak
+LOM				Ýer işinde bir zady owratmak, ýer gazmak, goparmak üçin ulanylýan ujy çiş, togalak, uzyn demir
+LORS				Suwda ýaşaýan zähersiz ýogyn ýylan
+LOS				Sugunlar maşgalasyndan bolan şaha-şaha buýnuzly uly haýwan
+LÄŞ				Jansyz göwre, maslyk
+LÖDERE	n			Suwuklyklaryň düýbüne çökýän çökündi
+LÜŞI				Agajy ülje agajyna we miwesi itüzüme meňzeş ösümlik
+MAHABAT				(köne) Ýalandan öwgi, biderek, boş taryp öwüp arşa çykaryş, öwgi, taryp
+MAKUL	adj			dogry hasaplanýan, oňlanýan
+MAL	n			öýde saklanýan haýwan; emläk
+MAMA	n			ejeň ejesi
+MANAT	n			Türkmenistanyň pul birligi
+MANDY				Sürülmän galan bölejik ýer
+MANTY				Bugda bişirilýän, börekden ulurak taýýarlanýan naharyň bir görnüşi
+MANY	n			sözüň ýa-da işiň aňladýan zady
+MANYLY	adj			manysy bar bolan
+MARAL	n			uly şahly keýik
+MART	n			Gregorian senenamasynda ýylyň üçünji aýy
+MATA	n			geýim tikilýän dokma
+MAW				Pişik gygyranda çykýan ses, pişigiň sesi
+MAWY				Açyk ýiti gök reňk
+MAZA				Bir zatdan alynýan lezzet, hezillik, rähnet, şypa, eşret
+MAÇY				Kürreleýän ene eşek
+MAÝ	n			Gregorian senenamasynda ýylyň bäşinji aýy
+MAÝA	n			urkaçy düýe; işe goýlan pul
+MAÝADAR	n			işe köp pul goýýan adam
+MAÝDA	adj			ownuk, kiçi
+MAÝLAMAK	v			Maýyl bolmak, ýylap başlamak, ýylamak (howa hakynda)
+MAÝMYN	n			agaçda ýaşaýan, adama meňzeş haýwan
+MAÝYL				Sowuk däl, ýyly (howa hakynda)
+MAŇ				Dört ýaşyndaky goýun
+MAŇLAÝ	n			ýüzüň gözden ýokarky bölegi
+MAŞYN	n			motorly ulag; iş ýerine ýetirýän enjam
+MEDET				(köne) Kömek, goldaw, kuwwat
+MEGER				Belki, ähtimal
+MEKIR				hilegär
+MELE				Sargylt açyk reňk, öçügsi sary reňk
+MELEK				perişde
+MELHEM				(köne) Ýara ýa-da beden agyrysyna ýapmak üçin dürli zatlar garylyp, elde taýýarlanylan ýapy derman
+MEN	pron			gürleýän adamyň özi
+MERGI				Ýokanç epidemik kesel, gyrgyn, merk
+MERT	adj			batyr, sözünde durýan
+MES	adj			bolçulykdan ýaňa ulumsylyk edýän
+MESI	n			ýumşak deriden tikilen ýeňil aýakgap
+METGI				Biabraý, masgara
+METR	n			uzynlyk ölçegi, ýüz santimetr
+METRIK				Ölçeg birligi hökmünde metr kabul edilen uzynlyk we agyrlyk ölçegleriniň onluk sistemasyna degişli bolan
+METRIKA				Çaganyň doglanlygy hakynda şahadatnama
+MEÝ				(köne) Şerap, çakyr
+MEÝDAN	n			giň, açyk ýer
+MEŞGUL	adj			işi bar, boş däl
+MILT				Gaýrat, meýil
+MINARA				Beýik arhitektura desgasy, diň
+MIRI				(köne) Bir şaýa barabar ownuk puluň ady
+MIS	n			gyzylymtyl reňkli metal
+MIZE	v			üýtgemek, zaýalanmak, şikes ýetmek
+MOLAMAK	v			«Mo-o» edip seslenmek, gygyrmak (sygyr, öküz hakda)
+MOR				Gyzylymtyl-goňur reňk
+MORAL	n			ahlak
+MUGTHOR	n			başganyň hasabyna ýaşaýan adam
+MURT	n			ýokarky dodagyň üstünde ösýän tüý
+MYDAM				Hemme wagt, hemişe, elmydama, mydama
+MYDAMA				mydam
+MYH				çüý
+MYHMAN	n			biriniň öýüne gelen adam
+MYRAT				Ýürekde beslenen arzuw, isleg, niýet, maksat
+MYSAL	n			düşündirmek üçin getirilýän zat ýa-da waka
+MYŞLAMAK	v			Sesli dem almak
+MÖLE				Mölerilip duran, uly, ala (göz hakda)
+MÜRT				(köne) maslyk
+NABAT				Gazanda gaýnadylýan, içine sapak oklanyp taýýarlanylýan şaha-şaha ýa kesmekli tokga tutan süýji
+NADARA				Haýýar, şermende, gykylykçy
+NAGT	adj			elden berilýän (pul)
+NAGYM				Buky üçin ýasalan garym
+NAH				Pagtadan egrilen ýüplük we şu ýüplükden dokalan mata
+NAHAL	n			ekmek üçin ýetişdirilen ýaş agaç
+NAHAR	n			bişirilip iýilýän tagam
+NAHLY				Nah garyndysy bolan, nah gatyşykly
+NAKYL	n			öwüt berýän gysga halk sözi
+NAL	n			atyň toýnagyna kakylýan demir
+NALA	n			zaryn ses, perýat
+NALAMAK	v			Biriniň elinden dat etmek, biri ýa-da bir zat barada gaty närazylyk bildirmek, güýçli zeýrenmek
+NALATMAK	v			Bir zat barada biriniň göwnüne gaty degmek, birini zeýrendirmek, bagyrtmak
+NALAÇ				Çykgynsyz ýagdaýda bolan, alaç tapmaýan, çäresiz
+NALAŞMAK	v			Köp bolup nalamak, bilelikde zeýrenmek, dat edişmek
+NALYŞ				Zaryn zeýrenç, zaryn ses, çekilýän ahy-nala
+NALÇY				Nal ýasaýan ussa
+NAMA				(köne) Hat, ýazgy, kitap; köplenç «borç, şert, äht» ýaly sözler bilen goşulyp, «borçnama, şertnama, ähtnama» kimin formada ulanylýan bölek
+NAMART				Bigaýrat, gorkak, bolgusyz
+NAMAZ				Musulmanlaryň aýat, doga okap, Hudaýa ýüzlenmeklik däbi
+NAN				çörek
+NAR				Köplenç yssy ýurtlarynda ösýän, miwesiniň içi digir-digir, turşumtyk süýji däneler, daşy galyň gabyk bilen örtülen agaç we onuň miwesi
+NAS				Kül, hek, ýag we ş.m. garylyp, neşe üçin diliň aşagyna atylýan kül pisint gök madda
+NASÇY				Nas satyjy adam
+NAW				Kesilip goýlan ýogyn göni agaç, pürs
+NAZAR				Birine ýa-da bir zada bakyş, garaýyş
+NAÝ				Gargy gamyşdan ýasalan saz guraly
+NAÝBAŞY				Iň gowy, owadan, syratly, saýlama
+NAÝZA	n			uzyn saply, uçly ýarag
+NAÝZALAMAK	v			Naýza sançmak, naýza sanjyp ýaralamak, naýza bilen dürtüşmek
+NAÝÇA				Daşyna ýüplük, sapak saralan, mäkiniň içinde durýan dokma-daşy, tara enjamy
+NEBIR				Nähili ajaýyp, nähili oňat ne gözel
+NEDIR				(köne) Seýrek duş gelýän
+NEM	n			çyg, yzgar
+NEME				Nämälim zady, adamyny we ş.m. görkezýän nämälim çalyşmasy
+NEP				(köne) Peýda
+NEPIS				Inçeden edilen, çeper, näzik, owadan kaşaň
+NER	adj			erkek jynsly
+NERME				Döwek döwlende harmanyň daşyna halkalanyp aýlanan däne gatyşykly saman üýşmegi
+NERT				Dos-dogry, dik ösen tut çybygy
+NESIHAT	n			öwüt, maslahat
+NESIP				nesibe
+NEŞE	n			adamy serhoş edýän zyýanly madda
+NIKA				Kanun boýunça resmileşdirilen är-aýallyk gatnaşygy
+NIKALAMAK	v			Nika gyýmak, nikaly etmek, nikada duruzmak
+NIKALAŞMAK	v			Resmi ýagdaýda biri-biriň bilen nika girmek, biri bilen nikaly bolmak, ýazylyşmak
+NIKEL	n			kümüş reňkli metal
+NIL				Ýüplük, mata boýamak üçin gök reňk
+NIRE	pron			haýsy ýer
+NIÇIK	pron			nähili
+NOGUL				(köne) Gündogar ýurtlarda taýýarlanylýan süýji
+NOKAT	n			sözlemiň soňunda goýulýan belgi
+NORMA	n			kabul edilen ölçeg, kada
+NORMAL	adj			kada laýyk, adaty
+NUR				Ýagty, şöhle, ýalkym
+NYGTAMAK	v			Bir zady aýratyn bellemek, aýratyn belläp geçmek
+NYSAK				(köne) Däp-dessur, düzgün, ýörelge
+NÄDOGRY	adj			ýalňyş, hakykata laýyk däl
+NÄGILE				Göwni galan, närazy bolan kineli
+OBA	n			şäherden kiçi, ekerançylyk edilýän ilatly ýer
+ODA				Bir taryhy waka ýa-da şahs hakda ýazylan dabaraly şygyr, wasp ediş eseri
+ODANMAK	v			Bir zada gaty gynanmak, ýanmak, bişmek, heläk bolmak
+OGLAN	n			erkek çaga
+OGRY				Ogurlyk edýän, ogurlyk etmek bilen meşgul bolýan adam, jümri
+OGRYN				Hiç kime duýdurman, ýaşyryn, gizlin
+OGUL	n			ata-enäniň erkek çagasy
+OGURLAMAK	v			Ogurlyk etmek, iliň zadyny duýdurman, gizlinlik bilen almak
+OGŞAMAK	v			Dodaklary birine ýa-da bir zada degrip öpmek, posa almak
+OGŞATMAK	v			Posa aldyrmak, öpdürmek
+OHRA				Gyzyl ýa-da sary reňkli tebigy mineral boýag, reňk
+OJAK				Içinde ot ýakyp üstünde nahar bişirmek, çaý gaýnatmak üçin gurlan hojalyk enjamy
+OJAR				Gum, çöl ýerlerde ösýän, odun hökmünde ulanylýan ownuk pürli, sazaga meňzeş agaç
+OKAMAK	v			ýazylan zady gözden geçirip düşünmek
+OKARA				Nahar iýilýän kiçiräk agaç gap
+OKATMAK	v			bilim bermek, öwretmek
+OKIS				Maddanyň orta derejede okislenmegi, okisel emele getiriji elementiň kislorod bilen birleşmesi
+OKLAMAK	v			Bir zady bir ýer zyňmak, taşlamak
+OKLATMAK	v			Zyňdyrmak, taşlatmak
+OKLAW				Hamyr ýaýmak için ulanylýan uzyn, ujy inçemik togalak agaç
+OLAM	pron			«ol hem» diýen sözleriň gysgaldylan görnüşi
+OLUM				Suwly ýabyň geçmek için ýalpak we mal suwa ýakylýan ýeri, güzer geçelge
+OMRULMAK	v			Döwlüp aýrylmak, döwülmek, jomrulmak
+OMUL				Derýalarda işbil taşlaýan losos balyklar maşgalasyndan bolan deňiz balygy
+OMURMAK	v			Döwüp aýyrmak, güýç bilen iki bölmek döwmek
+OMURTMAK	v			Güýç bilen iki böldürmek, döwdürmek
+OMZAMAK	v			Güýç bilen öňe hereket etmek, öňe süýşmek, öňe dyzamak
+OMZATMAK	v			Güýç bilen ileri hereket etdirmek, öňe dyzatmak
+OMÇA				Sazagyň, ojagyň, ýogyn ýeri, düýbi
+ON				10 sifriniň ady we onuň mukdary
+ORAL				Ýaşy geçişen, ýaşy bir çene baran, gartaşan
+ORAMAK	v			Bir zadyň daşyna saramak, daşyna dolamak, aýlamak
+ORANMAK	v			özüňi bir zada dolamak
+ORATMAK	v			Bir zadyň daşyna saratmak, daşyna dolatmak aýlatmak
+ORAŞMAK	v			Oramaga, saramaga, dolamaga kömekleşmek
+ORBITA				Asman jisimleriniň hereket ediş ugry ýoly
+ORGAN	n			bedeniň aýratyn işi ýerine ýetirýän bölegi
+ORLAŞMAK	v			Sesli aglaşmak, gygyryşyp zenzeleli aglaşmak
+ORMAK	v			Galla ýada başga ekinleri orak bilen kesip ýygnamak, hasylyny almak
+ORNAMAK	v			berk ýerleşmek
+ORNATMAK	v			Bir ýerde berkitmek, orun tutdurmak, kök urdurmak, ýerleşdirmek
+ORTA	n			iki gyranyň deň aralygy
+ORTAK				Hemmelere degişli bolan ortalyk
+ORTAKY				Bir topar zadyň arasyndaky, ortada ýerleşen, aralykdaky
+ORULMAK	v			Orak bilen kesilip ýygnalmak, toplanmak
+ORUM				ýygym
+ORUŞMAK	v			Ormaga kömekleşmek, bilelikde ormak
+OSAL				ahmal
+OSLAMAK	v			Bir zady güman etmek, çak etmek, garaşmak
+OSLANMAK	v			Güman edilmek, çak edilmek, garaşylmak
+OT				Näzijek gök baldakly ösümlikler
+OTAG	n			jaýyň diwar bilen bölünen bölegi
+OTALMAK	v			Otag işi geçirilmek, haşal otlardan arassalanmak
+OTAMAK	v			Otag işini alyp barmak, otag işini geçirmek
+OTAR				Mal bakylýan otluk ýer, özi meýdany
+OTAŞMAK	v			Otamaga kömekleşmek
+OTLAMAK	v			Örä çykmak, ot iýmek
+OTLY	n			demir ýolda ýöreýän ulag
+OTUR				Belli bir kada boýunça sözlemdäki sözleriň ortasynda goýulýan dyngy belgi
+OTURMAK	v			oturgyçda ýa-da ýerde ýerleşmek
+OTUZ	num			30 sifriniň ady we onuň mukdary
+OWAL				ozal
+OWLAK	n			(zoologiýa) Geçiniň, keýigiň alty aýlyga çenli çagasy
+OWNAMAK	v			ownuk böleklere bölünmek
+OWUZ				Täze guzlan malyň ilkinji süýdünden bişirilen önüm
+OWUŞMAK	v			Owmaga kömekleşmek
+OZAK				Çapyşykda, ylgaşykda öň gelýän, hemişe ozýan
+OZAN				(köne) Aýdymçy bagşy
+OÝ				Biri ýa-da bir zat barada edilýän pikir, akyl ýetiriş
+OÝA				Uka gitmedik, uklaman ýatan, uklamadyk
+OÝANMAK	v			ukudan açylmak
+OÝATMAK	v			oýarmak
+OÝKALAMAK	v			Bir ýere süýkelmek, sürtgülenmek
+OÝKATMAK	v			Çaldyrmak, sürtdürmek, süýketmek
+OÝLAMAK	v			Döredijilikli işläp, täze bir zat döretmek, täze bir oýlap çykarmak
+OÝLANMAK	v			pikir etmek
+OÝNAK				Oýnalyp ýören, kelçik, suwumsyz
+OÝNALMAK	v			(oýun) geçirilmek
+OÝNAMAK	v			oýun bilen wagt geçirmek
+OÝTAK				Birneme pesräk, oýrak, çöketlik (ýer)
+OÝTARMAK	v			Töweregiňe diň salyp, ýaltak-ýultak etmek, garanjaklamak, üşerilmek, oýturaklaşmak
+OŇALMAK	v			Tertip-düzgüne girmek, gowulanmak, oňatlanmak, düzelmek
+OŇLAMAK	v			Birini ýa-da bir zady makul bilmek, dogry tapmak, halatmak
+OŇLY				Gowy, idili, ýeterlikli, doly
+OŇURMAK	v			Gaňryp bognundan ýazdyrmak, gaňryp döwmek
+PAGTA	n			mata dokalýan ak, ýumşak süýümli ösümlik
+PAGTAÇY				Gowaça ösdürip ýetişdirmek bilen meşgul bolýan daýhany pagtaçylyk işgäri spesialist
+PAH				Geň galmagy, haýran bolmagy, ahmyr çekmegi we ş.m. aňladýan ümlük
+PAHAÝ				Käýinmegi, geň galmagy aňladýan ümlük
+PAK	adj			arassa
+PAKT				Halkara şertnamasy
+PAL				Könä ynanýanlar arasynda karta seredip, ýyldyzlary hasaplap, köne kitap sahypalaryny açyp we ş.m. esasynda ozal bolan ýa indi boljak wakany bilen bolmaklyk
+PALAK				Içi düşen, içi zaýalanan
+PALAS	n			ýere düşelýän tüýsüz haly
+PALTA	n			agaç çapmak üçin saply, ýiti demir gural
+PALTO				Dyzdan geçip duran daşky gyş geýimi
+PALÇY				Pal atýan adam
+PANEL	n			diwar üçin taýýar tekiz bölek; dolandyryş tagtasy
+PANY	adj			hemişelik däl, ötüp gidýän (dünýä hakda)
+PARA	n			işi bitirmek üçin bikanun berilýän pul
+PARAHAT	adj			urşy, dawasy bolmadyk, asuda
+PARASAT				Aň-düşünje, pähim, paýhas, akyl
+PARH	n			tapawut
+PARSLAR				Eýranyň ýerli halky, esasy ilaty
+PARÇA				Bir bitewi zadyň bölegi, bitewi zatdan kesilip ýa-da bölünip alnan bölek, tike
+PASYL	n			ýylyň dört böleginiň biri
+PATA	n			ak ýol dilelip berilýän doga; ölen adam üçin okalýan doga
+PATAÇY				Pata gelen adam, öleniň öýüne pata barýan adam
+PATLAK				Baldak ýaprakly, çal reňkli ösümlik
+PATLAMAK	v			Patdyldyly ses çykmak, patdyldyly seslenmek
+PAÇ				(köne) Bir ýurda getirilýän ýa-da başga welaýata äkidilýän harytlardan alynýan salgyt, gümrük haky, hyraç, şonuň ýaly-da bir döwletiň bakna ýurtlardan alýan salgydy
+PAÇAK				Gawun, garpyz we ş.m. önümleriň daşky gaty gabygy
+PAÝ	n			bölünen zadyň bir bölegi
+PAÝHAS	n			akyl, parasat
+PAÝRAMAK	v			Seçelendirip ýaýramak, dargap gitmek, pytramak
+PAÝTAGT	n			döwletiň baş şäheri
+PAÝYŞ				Hapa sögünç, gödek, ýaramaz (söz)
+PAŇ				Boş
+PAŇLAMAK	v			Gopbamsyrap çişmek, hondan bärsi bolan bolmak, güpläp öwünmek
+PAŞ				Äşgär, aýan
+PELTE	n			çyrada ýanýan ýüp
+PENA	n			howpdan goranylýan ýer
+PENAL				Galam, ruçka salynýan araç gap, araç gutujyk, galamdan
+PENT				Nesihat, wesýet, tabşyryk
+PER				Towugyň, käbir guşlaryň ýeleginiň aşagynda bolýan ownuk hem-de näzik ýelek
+PERDE	n			penjirä ýa-da sahna asylýan mata
+PERI	n			ertekilerdäki owadan, ganatly zenan
+PERIŞDE	n			dini ynanja görä, Hudaýyň ganatly gullukçysy
+PERMAN				(köne) Buýruk, höküm
+PERS				Görk, şekil, boluş
+PERZENT				Çaga, zürýat, nesil
+PES	adj			beýik däl, aşak
+PESELMEK	v			aşak düşmek, azalmak
+PET				Matany petlemek üçin ýörite taýýarlanylýan suwuk massa
+PETIR				Hamyr maýasyz ýugrulyp hem-de aldyrylman ýüzi dürtülip bişirilýän çörek
+PETLE				Gabsany, äpişgäni we ş.m. çarçuwa, söýä berkitmek üçin, iki eplenýän ýasy demir
+PETREMEK	v			Hanasyndan çykjak ýaly mölermek, alarmak (göz hakda)
+PEÝAN				(köne) Karar, durnuk
+PEÝNIR	n			süýtden taýýarlanýan gaty iýmit
+PEŞ				Uzyn in matadan kellä oralýan selle
+PEŞE				(şiwe) çybyn
+PEŞEMEK	v			Öň aýaklaryň bilen ýeri dörmek, dörjelemek, oýmak (Käbir haýwanlar hakda)
+PIL	n			ýer gazylýan saply gural
+PILE	n			ýüpek gurçugynyň örän gaby
+PIS				Ala-mula, ala-beder
+PISLEMEK	v			Erbet görmek, ýaman görmek, näletlemek, masgaralamak
+PITNE	n			dawa turuzyjy iş, bulagaýlyk
+PIŞE				Kär, hünär, iş
+PLAN	n			geljekki işiň öňünden düzülen tertibi
+PLANETA	n			ýyldyzyň daşynda aýlanýan uly asman jisimi
+POLAT	n			örän berk demir
+POS				Demriň okislenmegi netijesinde onuň ýüzünde emele gelýän we onuň iýlip gitmegine alyp barýan gyzylymtyl-goňur gatlak, zeň
+PROTEST				Üzül-kesil garşy çykmaklyk, düýbünden närazy bolmaklyk
+PYLAN				Näbelli zady, wagty, orny aňladýan çalyşma
+PYLÇAMAK	v			Bir zadyň ýüzüne bat bilen taşlamak, gazap bilen zyňmak, urmak, göterip ýere urmak
+PYTRAMAK	v			Her haýsy bir tarapa dagap gitmek, ýazylyp gitmek, seçelenmek, ýaýramak
+PYÇAK	n			kesmek üçin ýiti gural
+PÖK				pökgi
+PÝAN				Spirtli içgini köp içip, serhoş bolan
+RAGU				Ownuk dogralan etden ýa-da balykdan jazlanyp, buga ýatyrylyp bişirilýän ýiti tagamly nahar
+RAHAT	adj			asuda, aladasyz
+RAK	n			agyr çiş keseli
+RAM				Werdiş, endik, het, ýagdaý
+RANG				Harby we beýleki at bölünişigindäki dereje, çin
+RAST				(köne) Dogry, çyn, hakykat
+RAWY				(köne) Rowaýat aýdyjy, hekaýaçy, ertekiçi
+RAZY	adj			garşy däl, kaýyl
+RAÝAT	n			Urşyny başdan geçirýän Siriýadan has howply
+RELE				Belli bir üýtgetme peýda bolanda elektrik zynjyryny birikdirýän ýa-da ýazdyrýan awtomatik gural
+RELS				Demir ýolda şpallara berkidilen, üstünden parowoz, wagon tigirleri ýöreýän insizje polat düşek
+RENÇ				Azap, dert, güzap
+REPIDE				Tamdyra çörek ýapmak üçin ele geýilýän tegelek enjam
+REPS				Ýüzi düwür-düwür mata
+RET	n			kabul etmezlik, boýun gaçyrma
+REÝD				Portda, deňiz kenarynda we ş.m. gämileriň durmagy üçin amatly bolan suw giňişligi
+RIM	n			Italiýanyň paýtagty
+RING				Boks söweşi geçirilýän ýörite meýdança
+RITM				Haýsy hem bolsa bir elementiň (ses, söz we ş.m.)
+ROMAN				Çylşyrymly sýužetde ýazylan uly eser
+ROÝAL				Metal kirişli klawişli saz guraly
+RUH	n			jan; adamyň içki dünýäsi
+RUS	n			Russiýanyň esasy halky
+RYSAR				Feodal Ýewropada: harby-dworýan gatlagyna degişli adam
+RYSGAL	n			adamyň paýyna düşýän iýmit, eklenç
+RYSK	n			adamyň paýyna ýazylan zat, nesibe
+RYSWA				(köne) masgara
+RYÇAG				Az güýjüň kömegi bilen köp güýji deňagramlaşdyrmak üçin hyzmat edýän we daýanç nokadynyň üstünde ýerleşen agaç ýa-da metal
+SABYN	n			el-ýüz, kir ýuwulýan köpükli madda
+SAG	adj			çepiň garşylykly tarapy; sagdyn
+SAGALMAK	v			Saglygy gowulanmak, keselden gutulmak, keselden açylmak, gurat bolmak, daýanmak
+SAGT				Durk, ýasalyş, häsiýet, boluş
+SAGYLMAK	v			Malyň ýelninden süýt alynmak
+SAHAP				Kitabyň, depderiň we ş.m. galyň kagyzdan, kartondan edilen daşy, jilt
+SAHY	adj			eli açyk, jomart
+SAK				Hüşgärlik bilen gözegçilik edýän, işine pugta, berk, duýgur, eserdeň
+SAKA				Ýabyň derýanyň suwunyň bölünýän ýeri, taraz
+SAKGA				Garaşylmaz halatda, birden, dessine
+SAKGAL	n			erkek adamyň eňeginde ösýän tüý
+SAKY				(köne) Meýlisi alyp barýan, meýlise ýolbaşçylyk edýän, arak-şerap süzüp berýän adam
+SAKYNMAK	v			Sakawlap geplemek, sakynjyrap geplemek
+SALA	n			maslahat, geňeş
+SALAM	n			duşuşylanda aýdylýan sylag sözi
+SALGY	n			Hatyň, posylkanyň ýa-da başga poçta üsti bilen iberilýän zatlaryň ýüzünde barjak ýeriniň we şony aljagyň ady görkezilen ýazgy
+SALKYN	adj			biraz sowuk, ýakymly
+SALMA				Ene ýapdan bir-iki gulaklyk suw sowulýan kiçiräk ýap, aryk
+SALMAK	v			bir zady içine ýerleşdirmek
+SALPARMAK	v			Salpy bolmak, gowşap aşak sallanyp durmak
+SALPY				Aşak sallanyp duran
+SALYM				Wagt möçberi, wagt, pursat
+SALYR	n			türkmen taýpalarynyň biri
+SAMYR	n			gymmat bahaly sary-goňur tüýli ownuk haýwan
+SAN	n			mukdary aňladýan söz ýa-da belgi
+SANALMAK	v			Sany, mukdary jemi kesgitlenmek, hasaplanmak
+SANAMAK	v			Bir zadyň sanyny, mukdaryny, jemini hasaplamak, näçedigini bilmek
+SANAÇ				Deriden eýlenip edilýän halta, gap
+SANLY	adj			san bilen görkezilýän; azajyk
+SAP	n			guralyň elde tutulýan ýeri, tutawaç
+SAPA	n			göwnüň hoş bolmagy, lezzet
+SAPALY	adj			göwne ýakymly, lezzetli
+SAPAR	n			uzak ýere edilýän gezelenç, ýol
+SAPLAMAK	v			Sap etmek, sap oturtmak, tutawaç oturtmak (pil, palta we ş.m. hakda)
+SAPYLMAK	v			iňňeden geçirilmek (sapak hakda)
+SAR				Serçeler otrýadyndan bolan, gara-ala ýelekli uçup geçýän saýrak guş
+SARGALMAK	v			Bir ýumşy bitirtmek üçin haýyşedilmek, ýumuş buýrulmak, sargyt edilmek
+SARGY	n			ýara saralýan mata
+SARKMAK	v			Syrygyn akmak, syrykmak
+SARP	n			harç etme, ulanma
+SARPA	n			hormat, gadyr
+SARSMAK	v			Sarsgyn emele gelmek, yranmak, titremek
+SARY	adj			altyn ýa-da limon reňkindäki
+SARÇ				Her bir zada tezip durýan baş öwrenmedik, ele öwrenmedik, tez, ürkek
+SATMAK	v			puluna bermek
+SATRAP				Gadymy Eýranda: welaýat häkimi
+SAZ	n			owazlaryň ýakymly utgaşmasy, mukam
+SAÇ				Ynsanyň kellesine bitýän tüý
+SAÇMAK	v			Ýaýratmak, seçelemek, pytratmak
+SAÇYLMAK	v			Giň ýaýramak, seçelenmek, pytramak
+SAÝ	adj			çuň däl
+SAÝA	n			kölege, salkyn ýer
+SAÝLAN				Keçä, hala, kürtä, aýal geýimlerine we ş.m. salynýan nagyş
+SAÝMAK	v			Hasap etmek, hasaplamak
+SAÝT	n			internetdäki sahypalar toplumy
+SAÝY				Iri, uly, saýlama
+SEKI	n			oturmak üçin ýerden beýgeldilen ýer
+SEKIL	n			Käbir atyň, geçiniň, owlagyň aýaklarynyň dyzyndan aşakdaky ak ýeri
+SEKIZ	num			8 sifriniň ady we onuň mukdary
+SEKMEK	v			Bir ýere aýak basmak, barmak, görünmek, gelmek
+SELIN				Gumda bitýän pür ýaprakly köpýyllyk ösümlik
+SELJERMEK	v			Bir zady saýgaryp bilmek, bir zadyň aslyna düşünmek, bir zady ikinji bir zatdan parhlandyryp bilmek, aýyl-saýyl edip bilmek
+SELKI				Alakjap ýören, biagyry, ýalta, yrmandarak
+SELLE				(köne) Musulmanlarda: kellä oralýan uzyn bölek mata
+SEMIZ	adj			hor däl, etli-ýagly
+SEN	pron			gürleşilýän adam
+SENA	n			öwgi, taryp
+SENAT	n			käbir ýurtlarda parlamentiň ýokarky palatasy
+SENATOR	n			senatyň agzasy
+SENE	n			gün, aý we ýyl görkezilen wagt
+SENET	n			el bilen edilýän hünär
+SENETÇI	n			el hünäri bilen meşgullanýan adam
+SEPILMEK	v			dökülmek, pytradylmak
+SEPINMEK	v			Özüň üçin bir zat sepmek, öz üstüne sepmek
+SEPLEŞMEK	v			biri-birine birigip berkemek
+SEPLI				Biri-birine birikdirilip berkidilen, birikdirilen, seplenen
+SEPMEK	v			dökmek, pytratmak
+SER	n			nazar, garaýyş («ser salmak» — seretmek)
+SERE				Külbike bilen süýem barmagyň ýa-da başam barmak bilen süýem barmagyň gerlen aralygy we şoňa barabar bolan uzynlyk ölçegi
+SERESAP				Ätiýaçlylyk bilen, usul bilen, ýuwaşlyk bilen, ähtibar, ägä
+SERGI				Syn etmek üçin bir ýerde jemlenip goýlan zatlaryň toplumy we olaryň ýygnalyp goýlan ýeri
+SERILMEK	v			Guratmak üçin bir zadyň üstüne ýazylyp goýulmak
+SERMEK	v			Gutarmak üçin bir zady ýazyp goýmak, asyp goýmak, ýaýratmak
+SERT	adj			gaty, berk, ýowuz
+SES	n			gulak bilen eşidilýän zat
+SETIN				Ýüzi ýylmanak, syk dokalan nah mata
+SIAN				Ýiti ysy bolan reňksiz zäherli gaz
+SIL				Güýçli ýagyşdan ýa-da erän garlardan emele gelýän güýçli suw akymy
+SILKELEMEK	v			Eýläk-beýläk silkemek, birnäçe gezek silkemek, silkäp gozgamak, itelemek, çekelemek, yramak
+SILKEMEK	v			Eýläk-beýläk itip ýa-da çekip gymyldatmak, eýläk-beýläk gozgamak, itelemek, çekelemek, yramak
+SIM	n			metaldan edilen inçe sapak
+SINK				Gögümtil-ak reňkli himiki element
+SIZ	pron			gürleşilýän adamlar; hormat bilen: sen
+SOGAN	n			ajy ysly, gat-gat gök önüm
+SOGMAK	v			inçejik bolup süýnüp akmak (bal ýaly)
+SOKUR				Gözi gurap, kör galan
+SOKY				Içine galla önümlerini, gurt we ş.m. guýup, döwüp arassalamak üçin metal ýa-da agaçdan ýasalan içi köwük süýri gural
+SOL				çep
+SOMALMAK	v			Dim-dik bolup durmak, sömelmek
+SOMLAMAK	v			Bir zady somaldyp öňe uzatmak, hödürlemek
+SONA				Owadan ördek; ördegiň mäkiýany
+SONAR	n			suwuň astyny ses bilen barlaýan enjam
+SONET				Iki sany dörtleme we iki sany hem üçlemeden düzülen on dört setirli şygyr
+SORAGLAMAK	v			Soraşdyryp agtarmak, sorap gözlemek
+SORATMAK	v			Birinden bir zady sorag üsti bilen bildirmek
+SORT	n			harydyň ýa-da ösümligiň görnüşi, hili
+SOWA				Göni üstünden däl-de gapdalyndan birneme beýleräkden
+SOWAT	n			okap we ýazyp bilmek ukyby
+SOWGAT	n			birine hormat bilen mugt berilýän zat
+SOWUT				(köne) Uruşda ýaragdan goranmak üçin geýilýän tor demir köýnek
+SOŇKY				ahyrky
+SOŇRA				Birnäçe wagt geçenden soň, bir iş bolup geçenden soň, soňundan
+SPORT				Organizmi fiziki taýdan ösdürmek we berkitmek üçin bedenterbiýe maşklary we umuman bedenterbiýe işi
+SUR				Goňur, altyn reňk öwüsýän gymmat bahaly bagana we şol görnüşdäki reňk
+SURAT	n			çekilen ýa-da düşürilen şekil
+SUSMAK	v			Suwuk, ürgün we sepelenýän ownuk zatlary susak, susguç bilen susup almak
+SUW	n			içilen sey
+SUWAMAK	v			Suwag çekmek, suwag etmek
+SUWARYM				Suw berilme, suw goýberilme, suwa ýakylma (ekin hakda)
+SUWATMAK	v			Suwag etdirmek, suwag çekdirmek
+SUWOTY				Uzyn inçe ýaprakly, başy seçelenip duran däneli, suwluk ýerde ösýän ösümlik
+SYGMAK	v			Bir göwrümli gabyň içine ýerleşmek
+SYGYM				Bir zadyň ýerleşip bilijilik ukyby, göwrüm
+SYGYNMAK	v			Fantastik düşünje boýunça bir «gudratly» zada ynanmak, özüňi tabşyrmak, şondan kömek islemek
+SYGYR	n			süýt berýän iri mal
+SYHALMAK	v			Kesýän ýaragyň ýiti ýüzi ikinji bir zada süýkelmek
+SYHAMAK	v			syhalamak
+SYHATMAK	v			Kesýän ýaragyň ýiti ýüzüni ikinji bir zada süýketmek
+SYHLAMAK	v			Syh ýa-da çiş bilen dürtmek
+SYKYLMAK	v			Syk bolmak, biri-birine örän ýakyn durmak
+SYLAG	n			edilen iş üçin berilýän baýrak
+SYLAMAK	v			hormat goýmak
+SYLMAK	v			süpürmek
+SYN	n			üns bilen seretmek, gözden geçirmek
+SYNALMAK	v			Synag edilmek, barlanyp görülmek
+SYNAMAK	v			barlap görmek
+SYNLAMAK	v			Birine ýa-da bir zada syn etmek, bir zady gözden geçirmek
+SYPAL				Bugdaý, arpa we ş.m. ösümlikleriň iri baldagy, pahal
+SYPALAMAK	v			eliňi ýuwaşja degrip geçirmek
+SYPAMAK	v			eliňi bir zadyň üstünden ýuwaşja ýöretmek
+SYR	n			başgalara aýdylmaýan zat
+SYRA	n			biri-biriniň yzyndan gelýän hatar
+SYRAMAK	v			Güýçli şemal zerarly sowrulmak, sowrulyp bir ýere üýşmek (gar, çäge we ş.m)
+SYRAT				Biriniň ýa-da bir zadyň daş görnüşi, daş keşbi, görki, figurasy
+SYRDALMAK	v			Syralyp gutarylmak, syralyp bolmak
+SYRKAW				Haýsy-da bolsa bir kesel bilen kesellän, sag däl, nähoş, hassa
+SYRLY				Içi gizlin zatly, ýaşyryn ýagdaýly
+SYRMA				Gabyndan sogrulyp çykarylýan ýiti gylyç
+SYRY				16, 2 gramdan bir gadaga çenli we ondan ýokary bolan agyrlyk ölçegi
+SYRYK				Öýüň serpigini açyp-ýapmak we ş.m. üçin ulanylýan uzyn göni agaç
+SYRÇALY				Syrça çalnan, syrça bilen örtülen
+SYÇAN	n			uzyn guýrukly, ownuk gemriji haýwan
+SYÝ				Don, çäkmen, palto we ş.m. geýimleriň öň tarapky etegi, etegiň burçy
+SYÝA				Hat ýazmak üçin reňk berip, yz galdyrýan suwuklyk
+SYÝAHAT	n			başga ýerleri görmek üçin edilýän gezelenç
+SYŇRAK				Goşa toýnakly haýwanlaryň toýnagynyň arasy we toýnagy
+SÖK				Gawun-garpyzyň çigidi aýrylan lötüne gowrulgy un goşulyp, köp wagtlap gaýnadylyp taýýarlanylýan önüm, garaköke
+SÖZ	n			manysy bolan ses toplumy, diliň birligi
+SÖZLÜK	n			sözleriň manysy düşündirilýän kitap
+SÜLE				Iýmlik we ýarmalyk üçin ekilýän däneli ýazlyk ekini
+SÜRGÜN				Tussag edilenleri uzak ýerlere iberip, jeza bermegiň bir görnüşi
+SÜÝ	v			çekip uzaltmak, sozmak
+SÜÝR				Dik, çür, edil, tüýs
+SÜÝT	n			ene malyň ýelninden sagylýan ak suwuklyk
+SÜÝTHOR				Hetdenaşa artyk prosenti bilen almak üçin karz pul berýän baý, göterimine pul berýän, peýdahor
+TABA				(şiwe) Et, kartoşka, ýumurtga gowurmak, gutap, gyzzyrmaç we ş.m. bişirmek üçin metal gap, saç
+TABAMAK	v			Ösüp başlamak, çykyp ugramak (sakgal, murt hakynda)
+TABOR				Göçüp-gonup ýören sygan maşgalalarynyň bilelikde ýaşaýan topary
+TABU				Gadym wagtlarda: käbir sözleri aýtmaklygy, belli bir işi ýerine ýetirmekligi dini taýdan gadagan ediş
+TAGAN	n			Üstünde gazan, tüňçe goýlup nahar bişirilýän üç aýakly demir gural
+TAGAT	n			sabyr, çydam
+TAGSYR				Günä, ýazyk, etmiş
+TAGT	n			patyşanyň oturýan ýeri
+TAGTA	n			agaçdan dilnen ýasy bölek
+TAGÇA				Dürli predmetler: gap-gaç, kitap we ş.m. goýulýan diwar şkafjygy
+TAHÝA	n			başa geýilýän, keşdeli milli baş geýim
+TAKAL				Manysyz, boş, ugursyz gürrüň
+TAKDYR	n			ykbal, maňlaýa ýazylan
+TAKLAMAK	v			Gysgançlyk zerarly bar hem bolsa ýok diýmek, gabşyrmak
+TAKSI	n			ýolagçyny pul alyp gatnadýan maşyn
+TAKT				Saz eserleriniň ölçegi
+TAKWA				Namazhon, dindar
+TAKYR	n			hiç zat ösmeýän tekiz toýunly ýer
+TAL				söwüt
+TALAK	n			är-aýalyň aýrylyşmagy
+TALAMAK	v			zorluk bilen elinden almak
+TALANMAK	v			zady zorluk bilen elinden alynmak
+TALANT				Aýratyn zehin, özboluşly ukyp
+TALAP	n			ýerine ýetirilmeli diýlip soralýan zat
+TALATMAK	v			Talaň etdirmek, zorluk bilen zadyny aldyrmak
+TALH				Ne ajy, ne-de süýji, tagamsyz
+TAM				Kerpiç, agaç we ş.m. gurluşyk materiallaryndan gurlan jaý
+TAMA				Bir zadyň amala aşmagyna, ýerine ýetirilmegine bolan umyt, isleg, arzuw, ynam
+TAMDYR				Çörek bişirmek üçin toýun palçykdan salynýan ojak
+TAMY	n			dini ynanja görä, günäkärleriň jeza çekýän ýeri
+TANAMAK	v			öň görenini bilmek
+TANAP	n			ýogyn, berk ýüp
+TANGO				Ýuwaş temp bilen oýnalýan tans we onuň sazy
+TANK	n			ýarag oturdylan zynjyrly söweş maşyny
+TANS				Saz eserlerine we sazyň özüne laýyklykda aýratyn temp we formada ýerine ýetirilýän aýak oýny
+TAPBA				Birden, birdenkä, duýdansyz
+TAPLAMAK	v			metaly gyzdyryp we sowadyp berkitmek
+TAPLANMAK	v			Taba gelmek, sürüme mylaýym bolmak (ýer hakda)
+TAPMAK	v			Gözegçilik ýa-da agtaryş netijesinde bir zady ele salmak, nirededigini bilmek
+TAR	n			kirişli saz guraly
+TARA				Ýüpek, nah mata dokamak üçin ulanylýan dokmaçylyk senetiniň ýönekeý stanogy, guraly
+TARAP	n			bir zadyň gapdaly, ugry
+TARP	adj			öň ekilmedik (ýer)
+TARPA				Garaşylmadyk ýerden, bir bada, birden, çalt, tarsa
+TARTMAK	v			Çekip özüňe tarap süýşürmek, güýç bilen çekmek
+TARYH	n			geçmişde bolan wakalar we olar hakdaky ylym
+TARYP	n			öwgi, magtaw
+TAS				Birden, tasdan
+TASSYK				Makul, kabul
+TAWUS				Sülgünler maşgalasyndan bolan örän owadan ýelekli guş
+TAZ				Kir ýuwmak, hamyr ýugurmak we ş.m. üçin ulanylýan metal gap, legen
+TAZY				Uzyn inçe tumşukly, inçe uzyn aýakly aw iti
+TAZYKMAK	v			Ürküp gaçmak, ürküp baş etdirmän gitmek
+TAÝ	n			jübütiň biri; ýaş at
+TAÝAK	n			elde göterilýän uzyn agaç
+TAÝGA				Demirgazyk Ewropada we Aziýada biten, içinden geçip bolmaýan tokaýlyk
+TAÝLAMAK	v			Ilki taýyny deňlemek, taý etmek, sazlamak (ýük barada)
+TAÝPA				Garyndaşlyk obşinalaryň birligi, urug, tire
+TAÝPY				Alçysy we towhasy sürlüp ýylmanan aşyk
+TAÝÝAR				Ulanylmaga, peýdalanylmaga häzirlenen, taýyn bolan
+TAŇ				geň
+TAŞA	n			Ýel-guzdan, sowukdan goranar ýaly edilýän agyl ýa-da kölegelär ýaly wagtlaýyn telär
+TEBLE				Ýabynyň eşegiň bagynyň ujuna berkidilýän ujy halkalyja, metaldan edilen kiçijik gazyk
+TEKE				Geçiniň erkek jynsy
+TELBE				Kemakyl, däli, samsyk, tentek
+TELIM				Birnäçe, ençeme, köp
+TELKI				Dogry däl, telkerip duran, laýyk däl, gyşyk
+TEMA	n			gürrüňiň ýa-da eseriň esasy mowzugy
+TEN	n			beden
+TENHA				Ýeke, ýalňyz, täk, bir
+TENMEK	v			Yssy zerarly endamyň bişmek, ownujak düwürtik örmek
+TENNIS				Kiçijik topy gözenekli algyç bilen meýdançany iki bölýän toruň üstünden urup, geçirilip oýnalýan oýun
+TER	adj			täze, solmadyk
+TERK	n			taşlap gitme
+TERMIK				Tehnikada ýyllyk energiýasyny ulanmaklyga degişli
+TERMIN				Ylymda, tehnikada belli bir düşünjäniň adyny aňladýan söz, adalga
+TERNE				Bişmedik kiçijik gawun, tüwelek
+TERPENMEK	v			Gymyldamak, gozganmak
+TERZ				Keýp, ugur, ýagdaý, boluş
+TEZMEK	v			Ürküp gaçmak, ürkmek
+TIKE				Bir zadyň kiçijik, ownujak bölegi
+TIKEN	n			ösümligiň ýiti, sanjylýan ujy
+TIKIN	n			iňňe-sapak bilen edilýän iş
+TIKMEK	v			Biçilen mata böleklerini we ş.m. zatlary biri-biri bilen sapak arkaly birleşdirip belli bir forma getirmek
+TIN	n			(şiwe) köpük, ownuk pul
+TIR	n			ok atmak öwrenilýän ýer
+TIRE				Urug içindäki garyndaşlyk tarapyndan bölünen topar
+TIRIŞMEK	v			(şiwe) ýygyşmak
+TIRME				Iki gyrasy seçekli we gaýmaly ýüpekden dokalýan guşak
+TIRMEK	v			ýygmak
+TIRT				Ownuk somana kepek, paçak we ş.m. zat garylyp edilýän mal iými
+TOBA	n			günäsine ökünip, gaýtalamazlyga söz berme
+TOHUM	n			ekilip, täze ösümlik gögerdilýän däne
+TOKA				Guşagyň, çekiniň ujundaky tasma berkidilýän demir halka
+TOKAR				Beýlekilere garanda iri, uly
+TOKAÝ	n			Her hili gyrymsy ýa-da uly agaçlar gögerip oturan giň meýdan, ýer
+TOKLY				Bir ýaşyny dolduran guzy
+TOL				Smola çalnan yzgar geçirmeýän gaty karton
+TOM				Eseriň, neşiriň aýratynlykdaky bir kitaby
+TOMAŞA				Garaýşyňy, ünsüňi özüne çekýän gyzyklandyrýan (oýun, peýzaž, waka we ş.m.)
+TOMZAK				Gaty ganatlylar otrýadyndan bolan gara möjek
+TOP	n			oýnalýan togalak zat
+TOPLAMAK	v			Bir ýere ýygnamak, ýygnap jemlemek, üýşürmek
+TOR	n			ýüpden gözenek edilip örülen zat
+TORBA				Içine dürli zat salmak üçin ýörite dokalýan gap
+TORUM				Alty aýdan bir ýaş aralygynda bolan uly köşek
+TOSLAMAK	v			Ýalandan oýlap tapmak, bir zat hakynda ýalan, ugursyz sözlemek
+TOST				Biriniň şanyna ýa-da bir zadyň şowly bolmagy üçin şerap içmek teklip edilip, gysgaça aýdylýan söz
+TOWUSMAK	v			Uzynlyga beýiklige bökmek, bir ýerden böküp geçmek
+TOWUŞ				(şiwe) ses
+TOZ	n			owunjak gury toprak
+TOZAMAK	v			Tozan turmak, ýel zerarly gum, gar syrap durmak, sowrulmak
+TOZAN	n			howada uçýan owunjak toprak
+TOÝ	n			Biriniň ýa-da bir zadyň hatyrasyna edilýän baýram, toý-tomaşa
+TOÝNAK	n			atyň aýagynyň gaty uçky bölegi
+TOÝRY				Düýe münülende ulanylýan, çig hamdan örülen ýogyn gamçy
+TOÝUN				Çägesöw bolmadyk toprak, şykgy
+TRIO				Üç sany saz guraly ýa-da üç ses üçin ýazylan saz eseri, şonuň ýaly-da şu hili eseri ýerine ýetirýän üç sazanda ýa-da aýdymçy
+TROS				Kenep süýüminden ýa-da polat simden işilip edilen tanap, urgan
+TUG				(köne) Baýdak
+TUT				Ýapragy ýüpek gurçuklaryna berilýän, böwürsleniň miwesi ýaly miwe berýän agaç
+TUZ				Bir sanly oýun karty
+TUŞ				Çyzgy çyzmak, surat çekmek ýa-da hat ýazmak üçin ulanylýan gara ýa-da reňkli boýag
+TYL				Frontuň yz tarapy, uruş meýdanyndan yzda galan territoriýa
+TYPMAK	v			taýmak
+TYRPMAK	v			typmak
+TÖR				Öýüň hatyraly hasaplanýan düýp tarapy, düýp
+TÖRE	n			wezipeli adam, emeldar
+TÜRK	n			Türkiýe Respublikasynyň ilatynyň köpçüligini emele getirýän, türk dilinde gürleýän halka degişli adam
+TÜRKÇE	n			Türkiýe döwletiniň resmi dili
+TÜRME	n			jenaýatçylar saklanýan jaý
+TÜÝ	n			bedende ösýän inçe gyl
+TÜÝS				Hakyky, hakykatdan, baryp ýatan, edil, hut
+UGRADYLMAK	v			Ýola salynmak, bir ýana iberilmek, bir ýana ýollanmak
+UGRAMAK	v			ýola düşmek
+UGUR	n			barylýan tarap
+UKLAMAK	v			uka gitmek
+UKLAŞMAK	v			Hemmesi ukuly halda bolmak, barysy ukuly halda bolmak, ýatyşmak, irkilişmek
+UKY				Belli bir wagt aralygynda aňyň işlemän rahatlyk halda bolup geçýän fiziologik ýagdaýy
+ULAG	n			adam we ýük daşaýan serişde
+ULAMAK	v			birleşdirip uzaltmak
+ULANMAK	v			Bir zatdan peýdalanmak, zadyň haýryny görmek, haýyrlanmak
+ULAŞMAK	v			biri-birine goşulyp birikmek
+UN				Arpa, bugdaý we ş.m, galla dänelerinden üwelip alynýan poroşok görnüşindäki önüm
+UNAMAK	v			Dogry bilmek, makul bilmek, dogry tapmak
+UNAŞ				Ýuka ýaýylan hamyrdan uzyn-uzyn kesilen hamyr we ondan bişirilen nahar
+UNLAMAK	v			Un goşmak, un sepmek, un garmak
+URAN	n			radioaktiw metal; Gün ulgamyndaky planeta
+URKAÇY				Enelik jynsy bolan, ene jynsly
+URMAK	v			zarba bermek
+URNA	n			býulleten ýa-da hapa atylýan gap
+URUG				Bir ata-babadan emele gelen nesiller topary, şonuň ýaly-da umuman nesil
+URUŞ	n			ýaragly söweş
+URY				Bugdaý, arpa we ş.m. däne saklanýan çukur
+UTMAK	v			Oýunda, göreşde, jedelde we ş.m. garşydaşyňdan üstün çykmak, garşydaşyňy ýeňmek
+UZ				(köne) Owadan, gelşikli, gowy şekilli, görmegeý, näzenin
+UZALMAK	v			uzyn bolmak, dowam etmek
+UZAMAK	v			uzyn bolmak
+UÇ				Bir zadyň haýsy hem bolsa bir gutaran ýeri, çowy
+UÇAR	n			howada uçýan ulag
+UÇGUR				Balagyň we ş.m. zadyň çermeginiň içinden geçirilip daňylýan bag, ýüp
+UÇKY				Ýerleşişi boýunça iň uçdaky, iň gyradaky, çetki
+UÇMAK	v			ganat bilen howada hereket etmek
+UÇUK				Gyzzyryp syrkawlamak we bir zatdan gaty gorkmak zerarly dodaga çykýan suwly gabarçyk
+UÝA	n			özüňden kiçi gyz dogan
+UÝALMAK	v			utanç duýmak
+UÝAN				Gaýyşdan tikilip, atyň kellesine geýdirilýän esbap
+UÝDURMAK	v			Biriniň yzyna eýertmek, boýun egdirmek, tabyn etdirmek, ynandyrmak, yrdyrmak
+UÝGUR	n			Merkezi Aziýada we Hytaýyň demirgazyk-günbatarynda ýaşaýan türki halk
+UÝMAK	v			Biriniň yzyna eýermek, boýun egmek, tabyn bolmak, ynanmak, yrylmak
+UŞAKLAMAK	v			ownuklamak
+UŞAMAK	v			ownamak
+UŞATMAK	v			ownatmak
+WADA	n			berlen söz, äht
+WAGT	n			sagat, gün, ýyl bilen ölçenýän dowamlylyk
+WAH				Adamyň içki duýgularyny, ýagny armanly galmagy; gynanjy, ökünji, gahary we ş.m. aňladýan ümlük
+WAHA				Gylýallarda bolýan kesel
+WAKA				Bolup geçen ýa-da bolup duran hadysa, ýagdaý
+WARAK				Hatardan çykan, ulanmadan galan, könelen, çagşan, haraplanan, zaýalanan döwük
+WAZLAMAK	v			Wazzyldyly ses etmek, wazzyldyly seslenmek, wazyrdamak
+WAÝ				Geň galmaklygy, gynanjy, gorky, agyry duýgularyny aňladýan ümlük
+WOKAL				Aýdyma degişli bolan, aýtmaklyga niýetlenen
+YGAL	n			gökden düşýän suw: ýagyş, gar
+YHLAS	n			ýürekden edilýän tagalla
+YKBAL	n			takdyr, adamyň durmuş ýoly
+YKGYN				Ýeliň ygyna ýygnanan maýda saman
+YKLAMAK	v			Ýelden sowa durmak, ýelden gizlenmek, özüňi yk ýere çekmek
+YKLATMAK	v			Yk ýerde ýelden gorandyrmak
+YKLAŞMAK	v			Yk ýerde ýelden goranyşyp durmak, yk tarapa geçişmek
+YKLYM	n			ýer ýüzüniň iň uly gury ýer bölekleriniň biri
+YKMALAMAK	v			Ýuwaş, ýöräp gezim etmek, boş gezmelemek, iki baka ýöremek
+YLGAMAK	v			ýöremekden has çalt gitmek
+YLGATMAK	v			Ylgaw etdirmek, ýüwürtmek, çapdyrmak
+YLGAÝYŞ				Ylgamaklyk prosesi
+YLGAŞMAK	v			birnäçe bolup ylgamak
+YLLA				(şiwe) Edil, hut, agyn, tüýs
+YLMY	adj			ylma degişli bolan
+YLYM	n			tebigat we jemgyýet hakdaky bilimler
+YMAM	n			metjitde namaza ýolbaşçylyk edýän adam
+YMGYR				Giden, uly, giň çäksiz, ummasyz, örän
+YMYKLY				Çynlakaý, düýpli, pugta, mazaly, bütinleý
+YNAM	n			birine ýa-da bir zada ynanmak duýgusy
+YNAMLY	adj			özüne ýa-da başga birine ynanýan
+YNHA	part			ýakyndaky zady görkezende ulanylýan söz
+YRAK	adj			uzak, daş
+YRALAMAK	v			Birini ýa-da bir zady eýläk beýläk, çalaja itelemek, hereket etdirmek, silkelemek, ýaýkamak
+YRAMAK	v			Birini ýa-da bir zady silkeläp gymyldatmak, eýläk-beýläk itelemek, ýaýkamak
+YRYM				Gadymdan gelýän däp-dessur, bir zada niýet edilip tutulan däp
+YS				Bir zadyň ýa-da bir jisimiň ys alyş organyna täsir edýän häsiýetli aýratynlygy
+YSAÇ				Bir zady gapjap tutmak, gysmak üçin atagzy görnüşli gural
+YSGAMAK	v			burny bilen ysyny almak
+YSGATMAK	v			yslamaga bermek
+YSGYN	n			güýç, kuwwat
+YSLAM	n			musulman dini
+YSLANMAK	v			ys bermek
+YSLY				Ýiti ysy bolan, kükeýän
+YZ	n			ýöräniň ýerde galdyran alamaty; arka tarap
+YZA	adv			arka tarapa
+YZALY	adj			yzasy bar bolan, agyryly
+YZKY				Yz tarapdaky, art tarapky, soňundaky
+YZLAMAK	v			yzyndan gitmek
+YZÇY	n			yz yzarlap tapýan adam
+YŞANMAK	v			ynanmak
+YŞARAT	n			el, göz ýa-da baş bilen berilýän alamat
+YŞK	n			güýçli söýgi
+YŞLAMAK	v			yşyklamak
+YŞYK	n			ýagty, şöhle
+ZAG	n			(zool.) Gara garga
+ZAL	n			köp adam ýygnanýan uly otag
+ZALYM	n			Hiç bir kanuny äsgermän, adamlary ezýän, adamkärçilik sypatyny yitiren, ejizlere ganym, rehimsiz hökümdar
+ZAMAN	n			Döwür, zamana, eýýam
+ZAMANA	n			(ser.) Zaman 1
+ZANT	n			Päl, hyýal, niýet
+ZAR	n			Ahy-nala, zeýrenç, nalyş, dat-perýat
+ZARBA	n			Urulýan urgy, edilýän hüjüm, çozuş, zarp
+ZAT	n			Her dürli materiallar, harytlar, aýratyn predmet, önüm we ş.m
+ZAW	n			Dagda deräniň gutaran ýerindäki uçut, kert ýer
+ZAWOD	n			Çig maly mehaniki işläp çykarýan senagat kärhanasy, şonuň ýaly-da iri senetçilik kärhanasy
+ZAÝA	n			Harap bolan, ynjamak netijesinde derde ýaramaýan, hatardan çykan, isrip bolan, yrýa
+ZAÝALAMAK	v			bozmak, harap etmek
+ZAÝALANMAK	v			hilini ýitirmek, bozulmak
+ZAŇ	n			Jaň, zok
+ZEHIN	n			Akyl ýetirmeklik taýdan adamda bar bolan tebigy ukyp, talant
+ZEHINLI	n			Zehini güýçli bolan, ýiti zehini bar bolan, talantly, ukyply
+ZEPER	n			Şikes, zelel
+ZER	n			(kön. s.) Altyn, tylla, gyzyl
+ZIKIR	n			Hudaýyň adyny gaýtalap aýtmak dessury
+ZIRK	n			(bot.) Sarytikeniň gyzylja turşy miwesi
+ZOK	n			Signal bermek üçin mehaniki gurlan enjam, gudok
+ZOL	n			(ser.) Zolak
+ZOM	adv			Ämärt, gödeksi, dyzmaç, gödek güýç bilen dyzaýan
+ZONA	n			aýratyn häsiýetli ýer bölegi
+ZOR	adv			Güýç, kuwwat, gujur
+ZUT	adv			(ser.) Zut gitmek
+ZUWALA	n			(dial.) (ser.) Zowala
+ZYK	v			(ser.) Zyk etdirmezlik
+ZYM	n			Şar görnişli uçurylýan oýnawaç
+ZYNA	n			Keseki maşgalasyna ýakynlyk etmeklik azgynlygy, bozuklyk
+ZYNDAN	n			Tussag saklanýan jaý, türme
+ZYR	adv			Zyr däli
+ÄDIK				Uzyn gonçly aýakgap
+ÄKIDILMEK	v			bir ýerden başga ýere eltilmek
+ÄRSARY	n			türkmen taýpalarynyň biriniň ady
+ÇAG	n			wagt, döwür
+ÇAGA	n			kiçi ýaşly adam; ogul ýa-da gyz
+ÇAGALYK	n			adamyň çaga wagty
+ÇAGYL	n			ownuk daşjagazlar
+ÇAGYRMAK	v			ýanyňa gelmegini haýyş edip seslenmek
+ÇAGYRYŞ	n			çagyrmaklyk, ýüzlenme
+ÇAK	n			çen, güman
+ÇAKLAMAK	v			güman etmek, takmyn etmek
+ÇAKNYŞMAK	v			biri-birine batly degmek
+ÇAKYR	n			üzümden taýýarlanýan içgi, şerap
+ÇAL	adj			ak bilen garanyň arasyndaky reňk
+ÇALA	adv			birneme, doly däl
+ÇALARMAK	v			çal reňke öwrülmek
+ÇALASYN	adj			çalt hereket edýän, çakgan
+ÇALGY	n			ot orulýan uzyn saply gural
+ÇALMAK	v			saz guralyny seslendirmek
+ÇALY				Çerkeziň bir görnüşi
+ÇALYM	n			azajyk meňzeşlik
+ÇALYNMAK	v			(saz) ýerine ýetirilmek
+ÇALYŞMAK	v			bir zady berip, ýerine başga zat almak
+ÇALŞYLMAK	v			ýerine başgasy goýulmak
+ÇAP				Tipografiýada ýygnalan harplaryň, klişeleriň alnan nusgasy
+ÇAPAR				Ýörite iberilýän habar ýetiriji atly (adam)
+ÇAPYLMAK	v			ýiti zat bilen kesilmek
+ÇAR	num			dört (çar tarap)
+ÇARAMAK	v			Öz-özüňi oňarmak, ýaşamagy başarmak, her bir kynçylykdan başyňy çykarmak, oňşuk etmek
+ÇARHLAMAK	v			çarh bilen ýitileşdirmek
+ÇARWA	n			mal bakyp, göçüp-gonup ýaşaýan adam
+ÇARYK				Düýe we sygyr hamyndan, gaýyşdan, teletinden tikilýän ökjesiz aýakgap
+ÇASLAMAK	v			Tizleşmek, çaltlaşmak
+ÇAT				Edil garşysynda, edil öňünde
+ÇATMAK	v			biri-birine birikdirip daňmak
+ÇAÝ	n			gyzgyn suwa demlenip içilýän ösümlik ýapragy
+ÇAÝLAMAK	v			Çaý bermek, çaý içdirip suwsuzlygyny gandyrmak
+ÇAÝMAK	v			metalyň ýüzüni başga metal bilen örtmek
+ÇAÝYLMAK	v			ýüzi başga metal bilen örtülmek; deň ýaýramak (suw, ýagtylyk hakda)
+ÇAŞYK				Çaşyp ýatan, dargap ýatan
+ÇEKE	n			kelläniň gapdaly, gulagyň öňi
+ÇEKI				Eýerdir gaňňa salynýan mallaryň bilinden alnyp, çekilýän gaýyş, ýa-da ýüp
+ÇEKILMEK	v			yza süýşmek, çetleşmek
+ÇEKINMEK	v			gorkup ýa-da utanyp saklanmak
+ÇEKMEK	v			özüňe tarap süýşürmek
+ÇELEK	n			suwuklyk guýulýan agaç ýa-da demir gap
+ÇELTIK	n			gabygy aýrylmadyk tüwi
+ÇEM				Ýagdaý, pursat, maý
+ÇENEMEK	v			çen bilen kesgitlemek, çaklamak
+ÇENLI	prep			wagtyň ýa-da ýeriň çägini görkezýän kömekçi söz
+ÇERIM				Işlenen ýuka deri, gaýyş, teletin
+ÇET	n			gyra, bir zadyň iň daşky tarapy
+ÇETIN	adj			kyn, agyr
+ÇETKI	adj			çetde ýerleşýän
+ÇIG	adj			bişmedik
+ÇIGIN				Tirsek bilen gerdeniň aralygy, egin
+ÇIGMEK	v			Çiginläp düwmek, çigin salmak
+ÇIL				Ekin meýdanlarynda peliň gyrasyna çekilýän uzap giden beýiklik, çäk
+ÇILE	n			gyşyň iň sowuk ýa-da tomsuň iň yssy kyrk güni
+ÇILIK				Ujy egri taýak bilen süňk urlup oýnalýan oýun we şol togalak süňk
+ÇIT				Gülli ýukajyk nah mata
+ÇITMEK	v			Çitim etmek, çitim çitip dokamak
+ÇIŞ				Beden dokumalarynyň şikes ýetmek zerarly ýellenmegi, agyryly dömme
+ÇLEN	n			guramanyň agzasy
+ÇOLA	adj			adamy az, boş
+ÇOLAK	adj			eli ýa-da aýagy maýyp
+ÇOR				El-aýakda gatap galan kir
+ÇOW				Gyňaç, geýim we ş.m. tikmek üçin mata gyýlanda emele gelýän ýiti üç üçburçlyk
+ÇOÝMAK	v			gyzgyna tutup ýylatmak
+ÇUKUR	n			ýeriň oýulan, çuň ýeri
+ÇUS				Gaty we çalt ýöreýän (mal hakynda)
+ÇYDAMLY	adj			kynçylyga döz gelýän
+ÇYG	adj			suw siňen, gury däl
+ÇYGAR				Gury däl, çygly, öl, guramadyk (sazak, gandym, çerkez we ş.m. agaçlar hakda)
+ÇYGYR				Belli bir çäk, serhet
+ÇYKALGA	n			kyn ýagdaýdan çykmagyň ýoly
+ÇYKAMAK	v			Odun-çöp ýaly zatlary mala ýüklemek üçin ykjam edip daňmak
+ÇYKAN	n			daýzaň çagasy
+ÇYKARMAK	v			içinden daşyna almak
+ÇYKYL	v			daşary ýa-da ýokary gidilmek
+ÇYM				Sypaty güýçlendirýän ownuk bölek
+ÇYN	adj			hakyky, ýalan däl
+ÇYNLAMAK	v			Çynyňa tutmak, çynyňy etmek
+ÇYP				Sypaty güýçlendirýän ownuk bölek
+ÇYPLAK	adj			eşiksiz, ýalaňaç
+ÇYRA	n			ýagtylyk berýän enjam
+ÇYRLAMAK	v			Çirkin sesli aglamak (çaga hakda)
+ÇYTMAK	v			gaşyňy ýygyrmak
+ÇYZYK	n			çyzylan yz, liniýa
+ÇYZYKLA	v			bir zady çyzyk bilen bellemek
+ÇÄK	n			serhet, araçäk
+ÇÖKMEK	v			aşak gitmek, düýbe düşmek
+ÇÖKÜNDI				Suwuň suwuklygyň özünden başga çöküp galan galyndysy
+ÇÖR				Geçi, goýun ýaly ownuk mallaryň tezegi, gumalaklary
+ÇÖREK	n			undan bişirilýän esasy iýmit
+ÇÜNKI				«Sebäbi şoňa görä» we ş.m. manyda gelýän kömekçi söz
+ÇÜRI				Depesi ýa-da aşagy çowly, aşak ýa-da ýokary tarapy inçe
+ÇÜRTMEK	v			Ujuny ýolmak, ujundan ýolup almak (ot, agaç we ş.m. hakynda)
+ÖGEMEK	v			Ýürek bulanyp, düwnüp gaýtarasyň gelmek
+ÖGETMEK	v			Ýüregini bulap, düwündirip gaýtarjak bolmak
+ÖGI				Ýürek bulanyp gaýtarasyň gelmeklik, ögemek islegi peýda bolýan ýagdaý
+ÖKÜNMEK	v			Öz eden nädogry işiň üçin ahmyr çekmek gynanmak, puşman etmek, nebsiň agyrmak
+ÖKÜNÇ				Nädogry edilen iş, hereket üçin bildirilýän gynanç, çekilýän ahmyr
+ÖKÜZ	n			erkek iri şahly mal
+ÖLMEK	v			ýaşamagyny bes etmek
+ÖLÜM	n			Ýaşaýyşyň gutarmagy, wepat boluş
+ÖRDEK				Köplenç suwda ýaşaýan ýasy çüňkli, gysga aýakly guş
+ÖRE				Öýüň, çatmanyň içinden urulýan sütün
+ÖRGÜN				Käbir kesellerde temperatura galmak zerarly bedene örýän ownujak düwürtikler
+ÖRI				Mal bakylýan otluk meýdan, ýer, otlag, ýaýla
+ÖRK				Daňy, bag
+ÖRKLI				Otarylmak üçin otluk ýerde daňlan
+ÖRTEMEK	v			Bir zada gynandyryp azap çekdirmek, gün ýamanyny görkezmek, horlamak
+ÖTE				Çakdanaşa, hetdenaşa, artyk, beter, aşa, gaty
+ÖWGI				taryp
+ÖWMEK	v			Taryp etmek, öwgüsini ýetirmek, taryplamak
+ÖWRE				Sowa, öwrümli
+ÖWÜNMEK	v			Öz-özüňi öwmek, öz-özüňi taryp etmek, magtanmak
+ÖZGERMEK	v			Başga görnüşe girmek, owalky boluşdan başga hala geçmek üýtgemek
+ÖÇGÜN	adj			Şöhlesi onçakly ýiti bolmady, solgun bolan, öçgüsi
+ÖÇÜK				Örän hor görnüşde bolan, gany gaçyk
+ÖÝ	n			adam ýaşaýan jaý
+ÖÝERMEK	v			öýlendirmek
+ÖÝERTMEK	v			Gelin, aýal, aldyrtmak, öýli-işikli etdirmek
+ÖÝTMEK	v			Güman etmek, çak etmek, pikir etmek
+ÜLE				Paý, bölek
+ÜLEŞMEK	v			Özara paýlaşmak, bölüşmek
+ÜLÜŞ				Käbir ösümlikleriň hasylynyň ýa-da tohumynyň bir görnüşi
+ÜME				Tiz tikip gutarmak maksady bilen aýal-gyzlaryň üýşüp, kömek hökmünde birine edip berýän tikiň işi
+ÜMÜR				Bug bilen örtülen tutuk howa, duman
+ÜNS				Bir zat barada edilýän çuňňur oý, pikir, alada, dykgat, agyry
+ÜRE				Misiň galaýy we sink bilen birlikdäki splawy, gurşuna meňzeş çal metal
+ÜRKI				Howp, gorky
+ÜRKMEK	v			birden gorkup gaçmak
+ÜSGÜRMEK	v			bokurdakdan ses bilen howa çykarmak
+ÜST	n			bir zadyň ýokarky tarapy
+ÜTMEK	v			Garşydaşyň pirimine, aldawyna gitmän, ynanman, ondan hem ökde çykmak
+ÜWEMEK	v			däneden un etmek
+ÜWREMEK	v			çagany yralap ýatyrmak
+ÜÇ	num			ikiden soň gelýän san, 3
+ÜÇEK	n			jaýyň ýokarky örtügi
+ÜÇIN	prep			sebäp ýa-da maksat aňladýan kömekçi söz
+ÜÝRMEK	v			haw-haw edip ses çykarmak (it hakda)
+ÜŞEK				Sowuga dözümsiz, sowuga çydamsyz, tiz üşeýän, üşegen
+ÜŞEMEK	v			sowugy duýmak, doňmak
+ÝABA	n			ot-saman ýygnalýan uzyn saply gural
+ÝABAN	n			adam ýaşamaýan meýdan, çöl
+ÝABY				Iş maly hökmünde ulanylýan ýeke toýnakly iri öý haýwany, gylýal
+ÝABŞYNMAK	v			Yzyndan galman üýrmek, topulyp üýrmek (it hakda)
+ÝADAMAK	v			güýçden galmak
+ÝAG	n			süýtden ýa-da ösümlikden alynýan, nahar gowrulýan önüm
+ÝAGLAMAK	v			ýag çalmak
+ÝAGLY	adj			düzüminde ýagy köp
+ÝAGNY				Özünden öň gelýän sözlemi ýa sözi anyklamaga ýa-da öň aýdylanlary düşnükli etmek, aýdyňlandyrmak üçin ulanylýan baglaýjy
+ÝAGTY	adj			garaňky däl
+ÝAGY	n			duşman
+ÝAGYN	n			gökden ýagýan suw, ýagyş
+ÝAGYR				Howut, gaňňa, eýer we ş.m. degmegi netijesinde düýe, at, eşek ýaly iş malynyň arkasynda emele gelýän ýara
+ÝAGYŞ	n			bulutdan damja-damja düşýän suw
+ÝAGYŞLY	adj			ýagyş ýagýan (howa)
+ÝAGŞY	adj			gowy, oňat
+ÝAKA	n			eşigiň boýna aýlanýan bölegi
+ÝAKAL				Adamyň ýüzüne düşýän tegmil, menek
+ÝAKDYRMAK	v			birine ýakmagy buýurmak
+ÝAKMAK	v			ot bermek
+ÝAKYLMAK	v			ot berilmek
+ÝAKYM	n			göwne ýaramlylyk, lezzet
+ÝAKYŞMAK	v			Ýakmaga kömek etmek, otlamaga kömekleşmek
+ÝAL	n			atyň boýnundaky uzyn gyl
+ÝALAK				Ite ýal, suw berilýän gap
+ÝALAMAK	v			dilini degrip geçirmek
+ÝALAN	n			hakykata laýyk gelmeýän söz
+ÝALAZY				Tekiz, düz, boş, açyk (giden giňişlik boş meýdan hakda)
+ÝALKAMAK	v			Beladan halas etmek, garaşyk etmek; günäsini geçmek
+ÝALKYM	n			ýalpyldaýan ýagtylyk, şöhle
+ÝALMAMAK	v			Berlen nahardan zat goýman iýmek, berlen zadyň hemmesini iýmek, açgözlülik bilen iýmek
+ÝALTA				Iş ýakmaýan, işlemegi söýmeýän adam, temmel
+ÝALY	prep			meňzeşligi görkezýän kömekçi söz
+ÝALYN	n			oduň dili, şöhlesi
+ÝALÇY				Emgenmegi, işlemegi söýmeýän, ýal ýagysy, mugt iýýän
+ÝALŇYZ				Diňe bir, ýeke, täk, ýekeje
+ÝAMA	n			ýyrtyk ýere tikilýän mata bölegi
+ÝAMALMAK	v			Ýama salynmak, ýama salnyp tikilmek
+ÝAMAMAK	v			Ýama salmak, ýyrtylan ýerini ýama salyp tikmek
+ÝAMATMAK	v			Özüň üçin ýamamak, öz geýim-gejiminiň ýyrtygyny ýamamak
+ÝAN	n			gapdal tarap
+ÝANAŞYK				Biri-birine golaý biri-birine ýakyn bolan, gapdalynda ýerleşýän, bile
+ÝANBAŞ				But süňküniň çanaklyk bilen birleşýän gapdal tarapy, gapdal, ýan
+ÝANDAK	n			çölde ösýän tikenli ösümlik
+ÝANGYN	n			ýaýrap, zyýan ýetirýän ot
+ÝANGYÇ				Dwigatelleri herekete getirmek üçin peýdalanylýan suwuk haldaky madda (nebit, benzin we ş.m.)
+ÝANYN				Bir gapdalyna, bir ýanyna, bir tarapyna
+ÝAP	n			ekine suw berilýän inçe akar
+ÝAPGYT	n			aşak tarap gyşaryp gidýän ýer
+ÝAPY	n			dagyň ýa-da depäniň ýapgydy
+ÝAPYK	adj			açyk däl
+ÝAPYNMAK	v			Üstüňi ýapmak, üstüňi örtmek, bürenmek, basyrynmak
+ÝAR	n			söýgüli adam
+ÝARA	n			bedeniň şikes ýeten ýeri
+ÝARADAN				Hudaý, Alla
+ÝARAG				Pyçak, gylyç we ş.m. ýaraglar
+ÝARAK				Ýarmak häsiýeti bolan, dişlek (it hakda)
+ÝARALAMAK	v			Ýara salmak, ýaraly etmek
+ÝARAN				Ýakyn ýoldaş, wepaly ýoldaş, tarapyňy tutýan adam, tarapdar
+ÝARD	n			iňlis uzynlyk ölçegi, 91 santimetr çemesi
+ÝARDAM	n			kömek, goldaw
+ÝARMA	n			döwlen däneden edilýän iýmit
+ÝARNA				Bir zada ýetne, goşant bolar ýaly zat, urna
+ÝARTY	n			deň iki bölegiň biri
+ÝARY	n			deň iki bölegiň biri
+ÝARYK	n			ýarylan ýer, jaýryk
+ÝARYM	n			bir zadyň deň iki böleginiň biri
+ÝAS	n			ölen adam üçin çekilýän gynanç
+ÝASAMAK	v			bir zady taýýarlamak, döretmek
+ÝASANMAK	v			Özüň üçin ýasamak, özüň üçin bejerip taýýar etmek
+ÝASATMAK	v			Bejerdip häzirletmek, bejerip taýyn etdirmek
+ÝASY	adj			tekiz we giň, galyň däl
+ÝAT	adj			nätanyş, keseki
+ÝATA	adj			akman duran (suw hakda)
+ÝATAK				Mallaryň gijesine ýatýan, saklanýan ýeri, agyl
+ÝATAKLAMAK	v			Guzlajak bolmak, guzlamak üçin ýer gözlemek (goýun-geçi we ş.m. hakda)
+ÝATDYRMAK	v			uka goýmak
+ÝATGY				Aýallarda, guzlaýan haýwanlarda nesliň döräp we ösüp başlaýan ýeri bolan içki organizm
+ÝATLAMAK	v			Ýadyňa düşürmek, ýada salmak, hakydaňa getirmek, göz öňüne getirmek
+ÝATMAK	v			uklamak ýa-da dynç almak üçin uzanmak
+ÝAZ	n			gyşdan soň gelýän pasyl
+ÝAZDYRMAK	v			Ýazmaga mejbur etmek, biriniň ýazyp bermegini gazanmak (hat, ýazuw hakda)
+ÝAZGY				Ýazylyp goýlan hat, bir zadyň ýüzüne ýazylan gysgajyk tekst
+ÝAZLAMAK	v			ýazy bir ýerde geçirmek
+ÝAZYLMAK	v			kagyza geçirilmek
+ÝAŇ				Ýaňlanyp çykýan ses
+ÝAŞ	adj			garry däl; ömrüň ýyl sany
+ÝAŞMAK	v			Gözýetimden aňryk inmek, batmak (gün hakda)
+ÝAŞYL	adj			otuň, ýapragyň reňki
+ÝAŞYNMAK	v			Özünden ýaşy uly bolan adamlara, gaýynlara hormat goýup, ýaşmagy agzyň üstüne çekmek, ýaşmak bilen agzyňy örtmek (ýaş gelinler hakda)
+ÝEDI	num			7 sifriniň ady we onuň mukdary
+ÝEKE	adj			ýalňyz, bir
+ÝEL	n			howanyň akymy, şemal
+ÝELE				Ýeliň ösýän tarapy, şemal öwüsýän tarap
+ÝELEK	n			guşuň bedenini örtýän ýeňil zat
+ÝELIN				Ene jynsly süýdemdirijileriň süýt işläp çykarýan emzikli organy
+ÝENE				Ýene-de bir wagtlar, geljekde
+ÝER	n			biziň ýaşaýan planetamyz; toprak
+ÝERI				Geň galmagy aňladýan giriş söz
+ÝETIMEK	v			Ýetim galan, enesiz-atasyz
+ÝIGRENMEK	v			Ýigrenji görmek, erbet görmek, ýaman görmek, nepis görmek
+ÝIRMEK	v			Gyrasyny dilip ýyrtmak, ýirik etmek, dilmek
+ÝIT				Iti kowmak üçin aýdylýan söz
+ÝITI	adj			gowy kesýän, kesgir
+ÝODA				Adamyň ýa-da haýwanyň köp gatnaw etmegi netijesinde emele gelen inçejik ýoljagaz
+ÝOGALMAK	v			ölmek, aradan çykmak
+ÝOK	int			inkär jogaby, «hawa» däl
+ÝOKNA				Bir zatda galýan ýok, ýokundy, galyndy
+ÝOL	n			gidip-gelinýän ýer
+ÝOLAGÇY	n			ulagda ýa-da ýolda barýan adam
+ÝOLDAŞ	n			bile ýola ýörän adam, dost
+ÝOLÇY				Ýol gurluşygynyň spesialisti, ýol gurluşygynda işleýän adam
+ÝONA				Gaňňanyň ýa-da eýeriň aşagyna goýmak üçin gat-gat edilip tikilýän keçe, teletin
+ÝORKA				Ýukajyk barda, perde
+ÝORTMAK	v			Ylgap gitmek, ýüwürmek, çalt ýöremek
+ÝOŇ				Näsaglama, dümew, üşeme we ş.m. netijesinde peýda bolýan ýeňil syrkawlyk
+ÝOŇLAMAK	v			Ýaramazlyk tapynmak, dümewlemek
+ÝUGURMAK	v			Bir zady basyp, gysyp, garjaşdyryp, owkalap ýumşak massa öwürmek, ýumşak etmek
+ÝYGNANMAK	v			Bir ýere toplanmak, bir ýere jemlenmek, üýşmek
+ÝYGRA				Utanjaň, çekinjeň, uýaljaň
+ÝYGY	adj			arasy az; tiz-tizden gaýtalanýan
+ÝYGYN	n			bir ýere ýygnanan märeke, mähelle; (göçme) goşun
+ÝYGYŞMAK	v			Ýygmaga kömek etmek, ýygmaga kömekleşmek, bile ýygmak, tirişmek
+ÝYKMAK	v			dik duran zady agdarmak
+ÝYL	n			on iki aýlyk wagt
+ÝYLAK				Gumda bitýän çylgam-çylgam baldakly, ýumşak ýaz oty
+ÝYLAMAK	v			ýyly bolmak
+ÝYLAN	n			aýaksyz, uzyn süýreniji jandar
+ÝYLATMAK	v			ýyly etmek, gyzdyrmak
+ÝYLGYN	n			çölde ösýän gülgüne gülli gyrymsy agaç
+ÝYLKY				Gylýal sürüsi, gylýal
+ÝYLMAMAK	v			Zadyň ýüzüniň büdür-jüdür ýerini gyrdap ýonup ýylmanak etmek, endigan tekizlemek
+ÝYLY	adj			sowuk däl, gyzgyn hem däl
+ÝYLYNMAK	v			Üşäniňde öz bedeniňi gyzdyrmak, normal ýagdaýa gelmek, çoýunmak
+ÝYRAK				uzak
+ÝYRTMAK	v			kagyzy ýa-da matany çekip bölmek
+ŞABRAMAK	v			Seçelenip dökülip durmak, seçelenmek (saç, seçek we ş.m. hakda)
+ŞABRATMAK	v			Seçelendirip goýbermek, seçelendirmek
+ŞAGAL	n			möjege meňzeş, ondan kiçi ýyrtyjy haýwan
+ŞAGGA				Birden, batly
+ŞAGRAMAK	v			Guraşyp ýatmak, guramak
+ŞAH	n			patyşa; haýwanyň kellesindäki gaty ösüntgi
+ŞAHA	n			(botanika) agaçlaryň ýapragy, tohumy we miwesiniň ösýän ýerleri
+ŞAHALAMAK	v			Şaha emele gelmek, şaha çykarmak, şaha ýaýratmak
+ŞAL				Gap-gaçlyk üçin dokalýan irimçik ýüň mata
+ŞALHA				Ýyrtyk geýim
+ŞALMAN				Kesilen uly ýogyn agaç, pürs
+ŞALY	n			suwly ýerde ösdürilýän tüwi ekini
+ŞAMAN				Käbir Demirgazyk Aziýa halklarynda: jadygöý, porhan
+ŞAMLAMAK	v			Garaňkyramak, şam wagty bolmak
+ŞAN				(köne) Şöhrat, dabara, hatyra
+ŞANLY				Şöhratly, dabaraly, meşhur
+ŞAR	n			togalak jisim, top
+ŞARA				Eti ownuk böleklere bölüp duzlap, közüň üstüne atyp bişirilýän nahar
+ŞARATMAK	v			Şaramak ýagdaýyna düşürmek, at bilen küşt berip, şaryk emele getirtmek
+ŞARLAMAK	v			(suw) sesli, güýçli akmak
+ŞART				Bir zadyň döwülmegi, ýarylmagy netijesinde çykýan batly ses
+ŞARTA				Şartyldyly ses edip, birden
+ŞARYK				At bilen küşt berlende, atyň şa bilen bir wagtda ýene bir mala düşmegi
+ŞAT	adj			begençli
+ŞATLANMAK	v			Şadyýan bolmak, begenmek, guwanmak
+ŞATLYK	n			begenç
+ŞAÝ	n			enjam, gural; bezeg zady
+ŞAÝY	n			bäş köpüklik ownuk pul
+ŞEK				Şübhe, müňkürçilik, güman; şyltak, garalyk, günä, şek-şübhe
+ŞELPE	n			aýallaryň dakynýan asylýan şaýy
+ŞEM	n			Ýagly jisimden taýajyk görnüşli ýasalan, içi ýüplük pelteli yşyk beriji enjam
+ŞEPE				(şiwe) «Dost, ýoldaş, halypa» diýen manyda ulanylýan söz
+ŞER	n			ýamanlyk, erbetlik
+ŞERIGAT	n			musulman dininiň kanunlary
+ŞERT	n			bir işiň bolmagy üçin zerur talap
+ŞEÝTMEK	v			Şeýle etmek, şunuň ýaly etmek, şu hili etmek
+ŞINE				Agaja, piliň, paltanyň sapyna berklik üçin kakylýan bir ujy inçeldilen ýasyja agaç bölegi ýa-da demir, pana
+ŞIR	n			arslan
+ŞIRE	n			miweden sykylyp alynýan suwuklyk
+ŞIWE				Umumy halk diliniň bir pudagy bolan ýerli gepleşik, dialekt
+ŞOL	pron			öň aýdylan ýa-da uzakdaky
+ŞOLARA	pron	şol		öň aýdylan ýa-da uzakdaky zatlara
+ŞOR	adj			duzy köp, duzly
+ŞORA				Köplenç şorlukda bitýän pür ýaprakly we baldagy şorumtyk suwluja ot
+ŞORLAMAK	v			Bir zadyň şory ýa-da duzy ýüzüňe çykmak, şor emele gelmek, şor çykmak
+ŞOW				Işiň gowy netijesi, üstünlik, oňat, ugruna
+ŞUGLA	n			şöhle, nur
+ŞYGLAMAK	v			Şyggyldyly ses çykmak, şyggyldyly seslenmek
+ŞYGYR	n			kapyýaly setirlerden ybarat eser, goşgy
+ŞYKGY				Toýun, toýun palçyk
+ŞYPA	n			kesele peýda berýän zat, em
+ŞYR				Düp-düz, tep-tekiz, takyr
+ŞYRLAMAK	v			Şyrrydyly ses çykmak, şyrryldyly seslenmek
+ŞÄRIK	n			bile iş edýän, paýly adam
+ŞÄRIKLI	adj			bile ulanylýan
+ŞÜLE				Palawa görä suwugrak edilip tüwüden bişirilýän nahar

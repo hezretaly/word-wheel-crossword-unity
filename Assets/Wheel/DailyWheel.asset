@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WheelTable
   slices:
   - kind: 0
-    amount: 25
+    amount: 10
     weight: 30
   - kind: 0
     amount: 100

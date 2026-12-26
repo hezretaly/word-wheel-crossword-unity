@@ -1414,45 +1414,45 @@
    "words": [
     {
      "word": "ПИЩАТЬ",
-     "row": 0,
-     "col": 5,
-     "across": false
-    },
-    {
-     "word": "ЩИПАТЬ",
-     "row": 5,
-     "col": 0,
-     "across": true
-    },
-    {
-     "word": "ЩИТ",
-     "row": 0,
-     "col": 1,
-     "across": false
-    },
-    {
-     "word": "ПИЩА",
      "row": 2,
-     "col": 3,
-     "across": false
-    },
-    {
-     "word": "ТИП",
-     "row": 2,
-     "col": 1,
+     "col": 2,
      "across": true
     },
     {
      "word": "ПИТЬ",
      "row": 0,
-     "col": 7,
+     "col": 6,
      "across": false
     },
     {
-     "word": "ИПАТЬ",
-     "row": 3,
-     "col": 3,
+     "word": "ПИЩА",
+     "row": 0,
+     "col": 0,
      "across": true
+    },
+    {
+     "word": "ЩИТ",
+     "row": 2,
+     "col": 4,
+     "across": false
+    },
+    {
+     "word": "ЩИПАТЬ",
+     "row": 0,
+     "col": 2,
+     "across": false
+    },
+    {
+     "word": "ПАТ",
+     "row": 4,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ТИП",
+     "row": 2,
+     "col": 0,
+     "across": false
     }
    ]
   },
@@ -7638,56 +7638,56 @@
    "words": [
     {
      "word": "УПИРАТЬ",
-     "row": 4,
-     "col": 0,
-     "across": true
-    },
-    {
-     "word": "ПАРИТЬ",
-     "row": 2,
-     "col": 3,
-     "across": false
-    },
-    {
-     "word": "ПАРИ",
-     "row": 0,
-     "col": 3,
-     "across": true
-    },
-    {
-     "word": "ТРАП",
-     "row": 1,
-     "col": 1,
-     "across": false
-    },
-    {
-     "word": "ПРУТ",
-     "row": 6,
+     "row": 5,
      "col": 0,
      "across": true
     },
     {
      "word": "ТРУП",
-     "row": 4,
-     "col": 5,
-     "across": false
+     "row": 3,
+     "col": 0,
+     "across": true
+    },
+    {
+     "word": "ПАРИ",
+     "row": 0,
+     "col": 0,
+     "across": true
     },
     {
      "word": "ПИРАТ",
-     "row": 2,
+     "row": 3,
+     "col": 3,
+     "across": false
+    },
+    {
+     "word": "ТРАП",
+     "row": 7,
      "col": 3,
      "across": true
     },
     {
-     "word": "ПРИ",
-     "row": 7,
-     "col": 5,
+     "word": "ПАРИТЬ",
+     "row": 0,
+     "col": 6,
+     "across": false
+    },
+    {
+     "word": "ПРУТ",
+     "row": 0,
+     "col": 0,
+     "across": false
+    },
+    {
+     "word": "ТУР",
+     "row": 2,
+     "col": 4,
      "across": true
     },
     {
-     "word": "ИПАТЬ",
-     "row": 0,
-     "col": 6,
+     "word": "ПРИ",
+     "row": 5,
+     "col": 1,
      "across": false
     }
    ]
